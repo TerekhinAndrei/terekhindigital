@@ -173,23 +173,17 @@ External journalists cite us when we deliver one of four things. The weekly retr
 
 ---
 
-## 9. Technical Floor (Google News) and AI Assistance
+## 9. Technical Floor (Google News)
 
 These are the conditions for Publisher Center admission and Top Stories eligibility. They are enforced in the pre-publication checklist.
 
 - `NewsArticle` JSON-LD on every material, with `datePublished`, `dateModified`, `author` (resolving to the author page), `publisher`, `headline` ≤ 110 characters.
 - `/sitemaps/news.xml` listing every material published in the last 48 hours.
 - Canonical URLs are stable, slugs do not change, and renames carry a 301 redirect.
-- Public pages exist for: About, Editorial Standards (this document), Ownership & Funding, Masthead, Contact, Corrections, AI Use (`/editorial/ai-use`).
-
-### 9.1 AI Assistance
-
-The publication uses AI assistance in drafting and research. Google's own guidance on `Automatically-generated content` permits this when the material is helpful, original, and does not mislead the reader about authorship. The rules below operationalise that permission without cluttering each article with disclosure UI.
-
-- **Single public page, not per-article plaques.** `/editorial/ai-use` states, in plain language: which AI models are used, which parts of the workflow (drafting, research, image selection) they handle, what the editor verifies, and how a reader flags an error. Individual articles carry no AI banner; the public page is the transparency instrument.
-- **Editor of record.** Every issue is approved by the Editor-in-Chief or a named deputy. Approval may be in batch at the issue level, recorded in the commit message with a `Reviewed-by:` trailer.
-- **Verification obligation.** Every number, named person and named company resolves to a primary source before an issue ships. The editor carries this responsibility, not the model.
-- **No fabrication.** Invented quotes, people, companies or numbers are forbidden. A material that cannot be verified is dropped, however well it reads.
+- Public pages exist for: About, Editorial Standards (this document), Ownership & Funding, Masthead, Contact, Corrections.
+- Every issue is approved by the Editor-in-Chief or a named deputy editor before it ships.
+- Every number, named person and named company in Lead and Secondary resolves to a primary source before the issue ships.
+- Invented quotes, people, companies or numbers are forbidden. A material that cannot be verified against a primary source is dropped, however well it reads.
 
 ---
 
