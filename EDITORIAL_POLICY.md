@@ -180,22 +180,16 @@ These are the conditions for Publisher Center admission and Top Stories eligibil
 - `NewsArticle` JSON-LD on every material, with `datePublished`, `dateModified`, `author` (resolving to the author page), `publisher`, `headline` ≤ 110 characters.
 - `/sitemaps/news.xml` listing every material published in the last 48 hours.
 - Canonical URLs are stable, slugs do not change, and renames carry a 301 redirect.
-- Public pages exist for: About, Editorial Standards (this document), Ownership & Funding, Masthead, Contact, Corrections, **AI Use** (`/editorial/ai-use`).
+- Public pages exist for: About, Editorial Standards (this document), Ownership & Funding, Masthead, Contact, Corrections, AI Use (`/editorial/ai-use`).
 
-### 9.1 AI-Assisted Production
+### 9.1 AI Assistance
 
-The publication uses AI assistance in drafting, research and layout. Google's own guidance on `Automatically-generated content` permits AI-assisted material when it is helpful, original, and does not deceive the reader about authorship. The following rules operationalise that permission.
+The publication uses AI assistance in drafting and research. Google's own guidance on `Automatically-generated content` permits this when the material is helpful, original, and does not mislead the reader about authorship. The rules below operationalise that permission without cluttering each article with disclosure UI.
 
-- **Disclosure field.** Every `Article` carries an `ai_assisted: true | false` field. When `true`, the article renders a one-line disclosure in the footer: *"This article was drafted with AI assistance under the editorial oversight of the named author. See `/editorial/ai-use`."*
-- **Named human accountability.** Every `ai_assisted: true` material still carries a real byline. The byline is the person who is accountable for the material — not a fiction. Pen names are permitted only when the pen name's public author page states the real editor it refers to.
-- **Editor-of-record approval.** No `ai_assisted: true` material ships without being approved by the Editor-in-Chief or a named deputy editor. Approval may be in batch at the issue level, recorded in the commit message (`Reviewed-by:` trailer); it does not have to be line-by-line.
-- **Verification obligation.** Every quantitative claim, named person and named company in an `ai_assisted: true` material is verified against the primary source before approval. The verification is the editor's responsibility, not the model's.
-- **Public AI-use page.** `/editorial/ai-use` states, in plain language: what AI models are used; which parts of the workflow (drafting, research, image selection, headline iteration) they are used for; what the human editor verifies before publication; and how the reader can flag an error.
-- **No fabrication, ever.** AI assistance does not authorise invented quotes, people, companies or numbers. A material that cannot be verified against a primary source is dropped, regardless of how well it reads.
-
-### 9.2 Byline Transparency
-
-Where a byline is a pen name, the corresponding `/authors/<slug>` page states the real editor the pen name refers to and the AI-assistance policy under which the material was produced. This preserves the literary convenience of a stable byline while meeting Google Publisher Center's requirement that readers can identify who stands behind the material.
+- **Single public page, not per-article plaques.** `/editorial/ai-use` states, in plain language: which AI models are used, which parts of the workflow (drafting, research, image selection) they handle, what the editor verifies, and how a reader flags an error. Individual articles carry no AI banner; the public page is the transparency instrument.
+- **Editor of record.** Every issue is approved by the Editor-in-Chief or a named deputy. Approval may be in batch at the issue level, recorded in the commit message with a `Reviewed-by:` trailer.
+- **Verification obligation.** Every number, named person and named company resolves to a primary source before an issue ships. The editor carries this responsibility, not the model.
+- **No fabrication.** Invented quotes, people, companies or numbers are forbidden. A material that cannot be verified is dropped, however well it reads.
 
 ---
 
