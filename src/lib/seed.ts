@@ -4257,7 +4257,210 @@ The clearing price sets a benchmark for the remainder of the compute-infrastruct
   source: "seed",
 }
 
+// ─── ISSUE 210 — WEDNESDAY, 9 DECEMBER 2026 ──────────────────────────────────
+
+const i210_lead: Article = {
+  slug: "cognition-baseten-six-billion-agents-inference-december-2026",
+  title: "Cognition and Baseten Raise $6 Billion in a Day — the AI-Coding Stack Is Now Priced at $108 Billion",
+  teaser: "Cognition said on 3 December it raised more than $3 billion at a $78 billion valuation; Baseten announced a $3 billion Series G at $30 billion the same day. Cognition reports run-rate revenue up from nearly $900 million to over $1.4 billion in three months, an implied multiple of about 56 times.",
+  publishedAt: "2026-12-09T06:00:00.000Z",
+  imageUrl: UNSPLASH("photo-1518770660439-4636190af475"),
+  imageAlt: "Circuit board close-up — the compute layer beneath the AI-coding agents that Cognition and Baseten financed on 3 December",
+  keywords: ["Cognition", "Baseten", "Devin", "AI coding agents", "AI inference", "venture capital", "valuation", "Founders Fund", "Altimeter", "Series G"],
+  url: "/articles/cognition-baseten-six-billion-agents-inference-december-2026",
+  content: `Two companies at opposite ends of the AI-coding stack announced rounds of roughly $3 billion each on 3 December. Cognition, which builds the Devin software-engineering agent, said it had raised more than $3 billion at a valuation of $78 billion, from investors including Founders Fund, General Catalyst, Lightspeed Venture Partners, Khosla Ventures and Avenir. Baseten, an inference platform that serves models for other companies, announced a $3 billion Series G at $30 billion, co-led by Sands Capital and Altimeter Capital, with Nvidia, CapitalG, General Atlantic, Greylock, IVP and Spark Capital among the participants. Taken at face value, the two financings put more than $6 billion into one corner of the market in a single day and attach a combined headline valuation of $108 billion to it.
+
+The more useful number is Cognition's own. In its announcement the company said its annualised revenue run-rate had risen from nearly $900 million at its previous financing in September to more than $1.4 billion. That is growth of more than 55 per cent in roughly three months. The valuation rose faster: $78 billion is 62.5 per cent above the $48 billion at which the September round was reported to have priced, according to Reuters. A simple division gives the multiple. At September's terms the company was valued at about 53 times run-rate revenue; at December's it is valued at no more than 56 times, because the revenue figure is a floor ('over $1.4 billion'). Revenue growth of 55 per cent has therefore been met by multiple expansion of a few points on top of an already high base. The figures are the company's own and unaudited, and a run-rate extrapolates the latest period rather than reporting collected cash.
+
+Cognition's customer list is as notable as its multiple. The company names Nvidia, Goldman Sachs, Citi, Mercedes-Benz, GE Aerospace, Elevance Health, NASA and the US Navy among its customers, alongside Gap, Decagon and Mercor. A buyer base that mixes regulated banks, a health insurer and two government agencies suggests the product is being procured as an enterprise engineering tool rather than as a developer subscription, which matters for the durability of the revenue. It also means Cognition's growth is exposed to a small number of large procurement cycles rather than to the churn pattern of self-serve software, a distinction that will become visible only if the company publishes retention figures. It has not done so.
+
+Baseten supplies the other half of the picture. Its announcement, written by chief executive Tuhin Srivastava, reports that annualised revenue has tripled since the previous round, that net dollar retention has exceeded 400 per cent over the past twelve months, and that its enterprise business grew six-fold quarter on quarter. It disclosed no absolute revenue, so no multiple can be calculated; the $3 billion raised equals 10 per cent of the $30 billion post-money valuation, which is the one ratio the figures permit. Bloomberg reported that the round closed in two tranches, at $26 billion and $30 billion. Baseten says that companies moving workloads to open models on its platform save up to 70 per cent in total cost of ownership, and that it draws compute from more than 20 clouds and over 100 clusters while maintaining 99.99 per cent uptime. These are marketing claims, not audited results, and the 70 per cent figure is a ceiling rather than an average.
+
+Customers quoted in the announcement give the claim some texture. Brian LaMattina, vice president of engineering at HubSpot, said the platform gives the company 'the ability to serve different types of models'. Satya Narayan Shukla, a staff research scientist at Datadog, said that Baseten Loops helps the company 'test new ideas in multi-turn agentic RL'. Greg Roodt, principal engineer at Canva, said Baseten 'gives Canva the confidence to launch AI features to hundreds of millions of people'. Baseten also names Cognition and Coinbase as customers. Cognition, in turn, lists Nvidia, which invested in Baseten, as a customer of its own. The loop is not improper, but it is the sort of reciprocal exposure that investors should map before treating the two valuations as independent evidence of demand.
+
+The structure of the stack explains why both rounds are large at once. An agent that takes many model calls to finish a task generally consumes more inference than a single chat exchange, so growth at the application layer converts directly into demand at the inference layer. Cognition's revenue is, in part, Baseten's workload; Baseten's pitch, in turn, is that its customers can lower the cost of that workload by moving to open models. The two companies are therefore both complements and potential adversaries: if Cognition or its peers train or fine-tune cheaper models of their own, the margin they pay to a platform becomes a target, and if platforms succeed in cutting costs by 70 per cent, the savings accrue first to the application company and only later to its customers.
+
+Three questions follow for readers who allocate capital or budget. The first is whether run-rate revenue at 56 times is defensible once the company reports gross margin, a figure neither announcement discloses and the one most sensitive to inference prices. The second is whether the enterprise customers named by Cognition are on committed contracts or on usage-based plans that can contract as quickly as they expanded. The third is whether Baseten's reported net retention above 400 per cent reflects a handful of very large accounts. A retention rate of that size can be produced by one or two customers scaling an agent product, and it says little about the median account.
+
+For product and marketing leaders, the practical reading is narrower. Spending on AI engineering tools is moving from pilot to line item at large organisations, and the vendors are now capitalised to subsidise that adoption for several quarters. For venture investors, the pair of rounds sets a reference price for the next cohort of agent and inference companies: roughly 50 times run-rate for the application layer, and a valuation of $30 billion for a platform whose revenue is still undisclosed. Both reference points will be tested the first time either company files a prospectus.
+
+Sources: Cognition announcement, cognition.com/blog/cognition-at-78b (3 December 2026); Baseten, 'Announcing our Series G', baseten.co/blog/announcing-our-series-g (3 December 2026); Reuters, via Investing.com, on Cognition's September valuation; Bloomberg on Baseten's two tranches. Multiples are Terekhin Digital calculations from the companies' stated figures.`,
+  category: "Venture",
+  author: "P. Castellan",
+  size: "xl",
+  source: "seed",
+}
+
+const i210_ads: Article = {
+  slug: "google-ads-ai-overviews-exact-phrase-match-live-december-2026",
+  title: "Google Confirms Exact- and Phrase-Match Ads Inside AI Overviews — With No Way to Opt Out Separately",
+  teaser: "Google confirmed on 4 December, according to Search Engine Roundtable, that exact- and phrase-match Search ads now serve inside AI Overviews on commercial queries. The change is live, not a test, in English in 12 countries. Advertisers cannot see AI placements as a separate line in standard reports.",
+  publishedAt: "2026-12-09T06:30:00.000Z",
+  imageUrl: UNSPLASH("photo-1551288049-bebda4e38f71", 600),
+  imageAlt: "Analytics dashboard on a screen — the reporting view in which Google's AI Overview ad placements are not broken out separately",
+  keywords: ["Google Ads", "AI Overviews", "AI Mode", "exact match", "phrase match", "Search ads", "GEO", "paid search", "zero-click"],
+  url: "/articles/google-ads-ai-overviews-exact-phrase-match-live-december-2026",
+  content: `Google has extended Search ads built on exact- and phrase-match keywords to AI Overviews, the generated summaries at the top of results pages, and confirmed on 4 December that the change is live rather than an experiment, according to Search Engine Roundtable, as relayed by The Keyword. These match types already served in AI Mode, Google's conversational search tab; the Overview itself had been reached through broad match, AI Max, Shopping and Performance Max. The eligibility rule is written on Google's Ads Help page for ads in AI-powered experiences: the keywords qualify when the user's query expresses 'direct commercial intent'.
+
+The limits matter as much as the extension. Exact- and phrase-match keywords are not eligible for what Google calls contextual matching on exploratory questions; those placements remain the preserve of broad match, AI Max, Shopping and Performance Max, which are eligible by both routes. Ads above or below an AI Overview run in every country and language where AI Overviews are available. Ads inside AI Overviews and AI Mode run in English in 12 countries, among them the United States, Australia, Canada and India. Google rewrote the help page on 28 October, the same day it expanded ads in AI Mode to ten markets outside the United States, and an advertiser reported seeing Search ads inside AI Overviews on 3 December, a day before Google's confirmation.
+
+For advertisers the notable feature is what cannot be done. Placements in AI Overviews and AI Mode cannot be targeted or excluded separately from Search. Negative keywords, brand exclusions and asset pinning still apply, but impressions and clicks from the AI surfaces are included in aggregate in standard campaign reports and in the search terms report rather than reported on their own line. A buyer who wants to know what a click inside a generated answer cost, and whether it converted, has no native way to find out. Reporting a surface separately is the precondition for pricing it, and Google has so far declined to supply it.
+
+The change belongs in a GEO column because it alters who occupies the generated answer. Organic brands have spent two years trying to be cited inside AI Overviews. Paid placement now sits in the same frame under a keyword type, exact match, that advertisers use for their highest-intent, most tightly controlled terms. A brand that wins a citation and also buys the phrase will appear twice in one answer; a competitor that buys the phrase but is never cited will appear once, in the paid slot. Citation share and paid share are becoming two separate measures of the same screen, and neither Google nor most analytics stacks reports them together.
+
+Two independent data points sharpen the picture. David Konitzny of Peec AI tracked the position of the first inline link in AI Overviews between 21 September and 20 November and found that the share with that link in the opening third of the answer fell from 76.8 per cent to 51.8 per cent, a drop of 25 percentage points (sample size not stated; Google did not respond, according to PPC Land). Links are moving down the page at the same time as ads are moving in. The two changes are not shown to be causally connected, and no source in this report claims that they are, but they point in the same direction for any publisher whose traffic depends on a click from the top of a generated answer.
+
+What to do with this is a matter of measurement rather than tactics. Marketers should separate brand and non-brand exact-match campaigns now, so that any change in cost per click or conversion rate after the rollout can be isolated; they should record the Overview citation status of their own priority queries weekly; and they should ask account representatives in writing whether a separate AI placement report is planned. Google has published no date for one. Until it does, paid search teams will be buying a surface they cannot observe, which is the arrangement the open-web advertising market spent a decade trying to leave.
+
+Sources: Google Ads Help, support.google.com/google-ads/answer/18826097; The Keyword, 7 December 2026, citing Search Engine Roundtable; PPC Land on Peec AI data.`,
+  category: "MarTech",
+  author: "H. Terekhin",
+  size: "md",
+  source: "seed",
+}
+
+const i210_muse: Article = {
+  slug: "meta-muse-ember-1-1-price-cut-agent-benchmarks-december-2026",
+  title: "Meta Cuts Muse Ember Pricing by 30 Per Cent With Version 1.1 — and Prices Agent Work at $0.077 a Task",
+  teaser: "Meta's 8 December release lists input at $0.07 and output at $0.35 per million tokens, about 30 per cent below Ember 1.0. On Artificial Analysis's index it scores 41 against 37 for Claude Haiku 5.5 and 28 for GPT-6 Luna, by Meta's account. The model is free through 15 December.",
+  publishedAt: "2026-12-09T07:00:00.000Z",
+  imageUrl: UNSPLASH("photo-1677442135703-1787eea5ce01", 600),
+  imageAlt: "Abstract neural network visualisation — Meta's Muse Ember 1.1, a low-cost model aimed at agentic and coding workloads",
+  keywords: ["Meta", "Muse Ember", "LLMs", "AI pricing", "Artificial Analysis", "agents", "coding models", "inference economics"],
+  url: "/articles/meta-muse-ember-1-1-price-cut-agent-benchmarks-december-2026",
+  content: `Meta published Muse Ember 1.1 on 8 December, a point release of its small, low-cost model family that cuts list prices by about 30 per cent and, by the company's own account, raises measured capability. The post on research.meta.ai prices input at $0.07 and output at $0.35 per million tokens, with cached input reads at $0.002 and no premium for long prompts. Inference is free through 15 December. If the 30 per cent reduction is measured against both rates, version 1.0 stood at roughly $0.10 and $0.50, a figure that is an inference from Meta's statement rather than a published price.
+
+The capability claims rest on the Artificial Analysis index. Meta reports a score of 41 for Ember 1.1, up from 36 for version 1.0, against 37 for Anthropic's Claude Haiku 5.5 and 28 for OpenAI's GPT-6 Luna. At maximum reasoning effort, on version 5.0.2 of the index, the model scores 40.8 at a cost of $0.077 per task. On agentic benchmarks the gains over version 1.0 are uneven: Terminal-Bench 4.1-AA rises from 41.9 to 54.0, a gain of 12.1 points, while AutomationBench-AA moves from 37.8 to 42.2, a gain of 4.4. Against Haiku 5.5 Meta cites a Coding Agent Index score of 46 against 30, and says Ember 1.1 leads GPT-6 Luna on every agent, coding and multimodal benchmark it lists. These are the vendor's selections from a third-party index, and the post names no individual author.
+
+Two technical specifications bear on cost. The model offers a context window of one million tokens and up to 512,000 tokens of output. A long context at a low price is the combination that agent builders need, because an agent that re-reads its history on each step pays for the same tokens many times; the $0.002 cache-read rate is therefore arguably more relevant to total spend than the headline input price. At that rate a million cached tokens cost a fifth of a cent, 35 times cheaper than uncached input.
+
+Distribution is wide. The model is available through Muse Code and the Meta Model API as muse-ember-1.1, and through Google Cloud, Cloudflare, Oracle, OpenCode, OpenRouter, Vercel and Box. For a company whose frontier models have not been sold primarily as an API, listing on three hyperscaler-adjacent platforms on the day of release is a deliberate attempt to put Ember in front of procurement teams that already hold cloud commitments.
+
+The caution is that a score on a composite index is not a measurement of a buyer's workload. The 4-point lead over Haiku 5.5 is the difference between two figures that a different task mix could reverse, and the post does not publish Haiku's price, so a cost-per-task comparison with Anthropic's model cannot be made from these figures. Buyers should treat the free period to 15 December as an invitation to run their own evaluation, and treat $0.077 per task as an upper bound for the benchmark's task mix, not a forecast of their own bill. What is clear is the direction of travel: the price of a model that can drive a terminal agent has fallen to under eight cents a task, and each point release now resets the price that competitors must answer.
+
+Sources: Meta, 'Muse Ember 1.1', research.meta.ai/blog/muse-ember-1-1 (8 December 2026). Cost and index figures are as reported by Meta from Artificial Analysis.`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "md",
+  source: "seed",
+}
+
+const i210_core_update: Article = {
+  slug: "google-december-core-update-preannounced-cma-deadline-december-2026",
+  title: "Google's December Core Update Is Preannounced for the First Time — Days Before a UK Ranking Deadline",
+  teaser: "Google said on 24 November that a core update is scheduled for December, the first preannouncement of its kind, with no start date. Its spokesperson told Search Engine Roundtable it is 'not imminent'. The UK CMA's fair-ranking requirement binds Google from 17 December.",
+  publishedAt: "2026-12-09T07:15:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Google", "core update", "Google Watch", "CMA", "Search ranking", "SEO", "AI Overviews", "Search policy"],
+  url: "/articles/google-december-core-update-preannounced-cma-deadline-december-2026",
+  content: `Google announced on 24 November that a core update to Search is scheduled for December 2026, the first time it has preannounced one. The November core update finished rolling out on the same day. Google gave no start date, and a spokesperson told Barry Schwartz of Search Engine Roundtable that the release is 'not imminent'. The Search Status Dashboard briefly listed the update as active before Google addressed the entry. According to PPC Land's summary, the update targets complex queries and personalised results and applies in all locations and languages where Google Search is available.
+
+The timing coincides with a regulatory date. The UK Competition and Markets Authority imposed a fair-ranking conduct requirement on Google on 17 June 2026. Google must comply by 17 December, and the requirement runs until 10 October 2030 unless varied. The CMA's notice periods are at least 30 business days for changes that publishers can act on and 15 business days for significant ones. Google's published ranking principles state that it does not 'make manual adjustments to alter search rankings other than to comply with legal obligations', a sentence that now has a deadline attached to it.
+
+Publishers and marketers should expect volatility inside the December window rather than on a known day. Marie Haynes, a Search consultant, wrote on X that 'there are going to be some big ranking changes soon'; the claim is her forecast, not a Google statement. Schwartz noted that Google has said its generative AI features are 'integrated directly with Google's core Search ranking and quality systems', and wrote that 'if they are that integrated, these updates probably should not overlap', a reference to the overlap between the Gemini 4 Hydrogen update and the November core update. The practical step is to log rankings and AI Overview citations daily for priority queries before the update, so that any movement can be attributed.`,
+  category: "MarTech",
+  author: "H. Terekhin",
+  size: "sm",
+  source: "seed",
+}
+
+const i210_baseten: Article = {
+  slug: "baseten-series-g-3-billion-net-retention-400-percent-december-2026",
+  title: "Baseten's $3 Billion Series G: Net Retention Above 400 Per Cent, Enterprise Revenue Up Six-Fold in a Quarter",
+  teaser: "Round Report: Sands Capital and Altimeter co-led the 3 December round at a $30 billion valuation. Baseten reports revenue tripled since its last raise but discloses no absolute figure. Customers named include Canva, Coinbase, Datadog and HubSpot.",
+  publishedAt: "2026-12-09T07:30:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Baseten", "Series G", "Round Report", "AI inference", "Altimeter", "Sands Capital", "net dollar retention", "open models"],
+  url: "/articles/baseten-series-g-3-billion-net-retention-400-percent-december-2026",
+  content: `Baseten announced a $3 billion Series G on 3 December at a valuation of $30 billion, co-led by Sands Capital and Altimeter Capital. Participants include Battery Ventures, BOND, CapitalG, D. E. Shaw Ventures, General Atlantic, Greylock, IVP, Nvidia, Sapphire Ventures, Spark Capital and Wellington Management. Bloomberg reported the round closed in two tranches, at $26 billion and $30 billion. The Series F preceded it earlier in the year.
+
+The operating figures come from the company's own post, written by chief executive Tuhin Srivastava. Annualised revenue has tripled since the last fundraising, net dollar retention has been above 400 per cent over the past twelve months, and the enterprise business grew six-fold quarter on quarter. No absolute revenue is given, so a revenue multiple cannot be computed; the round equals 10 per cent of the post-money valuation. Baseten states that customers moving to open models on the platform save up to 70 per cent in total cost of ownership, a ceiling and not an average, and that it offers compute across more than 20 clouds and over 100 clusters with 99.99 per cent uptime.
+
+Named customers are Canva, Cognition, Coinbase, Datadog and HubSpot. Greg Roodt, principal engineer at Canva, said Baseten 'gives Canva the confidence to launch AI features to hundreds of millions of people'. The retention figure is the one to interrogate: above 400 per cent is consistent with a few very large accounts scaling quickly, and the company has not said how concentrated its revenue is. Nvidia is both an investor in Baseten and a named customer of Cognition, a reciprocal exposure discussed in today's lead.`,
+  category: "Venture",
+  author: "P. Castellan",
+  size: "xs",
+  source: "seed",
+}
+
+const i210_aisi: Article = {
+  slug: "aisi-open-weight-cyber-gap-four-to-seven-months-december-2026",
+  title: "UK AISI: Open-Weight Models Now Trail Closed Frontier Systems by 4–7 Months on Cyber Tasks, Down From 6–10",
+  teaser: "The UK AI Security Institute reports that GLM-5.2 and DeepSeek V4-Pro perform similarly on its cyber evaluations to closed frontier models released four to seven months earlier. Through most of 2025 the gap it measured was six to ten months.",
+  publishedAt: "2026-12-09T07:45:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["UK AISI", "open-weight models", "GLM-5.2", "DeepSeek V4-Pro", "AI safety", "cyber capabilities", "AI policy", "frontier models"],
+  url: "/articles/aisi-open-weight-cyber-gap-four-to-seven-months-december-2026",
+  content: `The UK AI Security Institute has reported that the leading open-weight models are closing on closed frontier systems in offensive-cyber capability. In a post titled 'How Far Behind the Frontier are Leading Open Weight Models on Cyber?', published at aisi.gov.uk, the institute says that the open models GLM-5.2 and DeepSeek V4-Pro perform similarly to frontier closed models released four to seven months before them. The gap it measured through most of 2025 was six to ten months. Both ends of the range have therefore moved by two to three months, and the midpoint has fallen from eight months to five and a half.
+
+The institute evaluated the cyber capabilities of leading open and closed models; the page summary does not state the evaluation tasks, the number of runs or the release date of the post, and the linked frontier AI trends report was not reviewed for this note. The measurement is also of lag rather than of absolute capability: a model that trails by five months is still, by definition, no better than what a closed lab shipped five months ago.
+
+The policy relevance is that safeguards applied to closed models are time-limited. Any capability that a closed laboratory withholds or restricts through usage terms is likely to be available in an open-weight model within about half a year, outside the reach of the closed laboratory's monitoring. Regulators weighing export controls or pre-deployment testing regimes under the EU AI Act and similar frameworks now have a UK government estimate of that interval, and its direction is downward.`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "xs",
+  source: "seed",
+}
+
+const i210_samsung: Article = {
+  slug: "samsung-modexus-15-billion-cooling-talks-data-centre-december-2026",
+  title: "Samsung Reported in Final Talks to Buy Cooling Maker Modexus for About $15 Billion in Cash",
+  teaser: "Bloomberg reported on 4 December that Samsung Electronics is in advanced talks to acquire Modexus Solutions, a maker of data-centre thermal systems, at about twice its $7.6 billion market capitalisation. Modexus's data-centre revenue rose 95 per cent to $439.7 million in the latest quarter.",
+  publishedAt: "2026-12-09T08:00:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Samsung", "Modexus", "data centre cooling", "M&A", "AI infrastructure", "thermal management", "Bloomberg", "compute"],
+  url: "/articles/samsung-modexus-15-billion-cooling-talks-data-centre-december-2026",
+  content: `Samsung Electronics is in advanced talks to acquire Modexus Solutions, a Racine, Wisconsin, maker of thermal-management systems for data centres, for about $15 billion in cash, Bloomberg reported on 4 December. No agreement had been announced at the time of writing, and neither company has confirmed terms; the price and the stage of talks are therefore reported figures, not disclosed ones. Talks were first reported in mid-November. The company was formerly known as Modine Manufacturing.
+
+The reported price is roughly double Modexus's market capitalisation of about $7.6 billion at the 4 December close, a premium of close to 97 per cent on the arithmetic of the two reported numbers. The target's data-centre segment revenue rose 95 per cent year on year to $439.7 million in the July–September quarter, which annualises to about $1.76 billion, so the reported price is roughly eight and a half times that run-rate segment revenue; the segment is a part of the group's sales and the whole company's revenue is larger. Both ratios are Terekhin Digital calculations from reported figures.
+
+If completed, the deal would be the largest overseas acquisition by a South Korean company, exceeding Samsung's $8 billion purchase of Harman in 2017. It would also extend a thermal-infrastructure strategy that includes Samsung's roughly €1.5 billion takeover of the German HVAC company FläktGroup, completed in November 2025. The logic is that liquid and air cooling have become a binding constraint on how densely AI accelerators can be deployed, which makes thermal suppliers strategic assets for the memory and foundry groups that sell into the same racks. The deal is subject to agreement, regulatory review and, as a cross-border acquisition of a US-listed manufacturer, likely US scrutiny.`,
+  category: "LLMs",
+  author: "P. Castellan",
+  size: "xs",
+  source: "seed",
+}
+
+const i210_gsc: Article = {
+  slug: "search-console-adds-ai-overview-ai-mode-clicks-ctr-december-2026",
+  title: "Search Console Adds Clicks and CTR for Google's AI Features — Publishers Can Now See What AI Answers Send Back",
+  teaser: "Google said on 1 December that its generative AI performance reports for Search and Discover now include clicks and average click-through rate alongside impressions. Search Labs experiments and the Gemini app are excluded. AI query groups and an impression-share figure are reported to follow.",
+  publishedAt: "2026-12-09T08:15:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Search Console", "AI Overviews", "AI Mode", "CTR", "GEO", "measurement", "Google Search", "publisher traffic"],
+  url: "/articles/search-console-adds-ai-overview-ai-mode-clicks-ctr-december-2026",
+  content: `Google added clicks and average click-through rate to the generative AI performance reports in Search Console on 1 December, according to reports citing Google's Search documentation. The reports, introduced in June on the Search Central blog, had previously shown impressions only. For Search, the named features are AI Overviews and AI Mode; Discover is covered as well. Google defines a click as a user click from a generative AI feature to a site, and click-through rate as clicks divided by impressions.
+
+The scope is limited. Search Labs experiments, the Gemini app and other Google products outside Search are excluded. Search Engine Journal reports that AI query groups and an AI impression-share figure are to follow; Google has not given dates. It remains unconfirmed whether AI Mode can be separated from AI Overviews within the report, and publishers should check their own property before assuming it can. A further definitional point is that a follow-up question asked in AI Mode counts as a new search, so impressions in a conversation are not comparable with impressions in a single results page.
+
+The practical effect is to give publishers the denominator they lacked. A site can now compare the click-through rate of its AI-surface impressions with that of its standard results, and test claims about quality of traffic against its own data. One Japanese outlet cites Google as saying that half of sites with daily AI-feature impressions have a higher CTR in those features than in Search overall; the figure is Google's self-reported aggregate and has not been independently verified. The contrast with Google's advertising console, which does not break out AI placements (see today's report on exact-match ads), is the more telling one: organic publishers can now measure the AI surface, and paying advertisers still cannot.`,
+  category: "MarTech",
+  author: "H. Terekhin",
+  size: "xs",
+  source: "seed",
+}
+
+
 export const ISSUES: Issue[] = [
+  {
+    number: 210,
+    date: "2026-12-09",
+    label: "Wednesday, 9 December 2026",
+    lead: i210_lead,
+    secondary: [i210_ads, i210_muse],
+    briefs: [
+      i210_core_update,
+      i210_aisi,
+      i210_samsung,
+      i210_gsc,
+      i210_baseten,
+    ],
+  },
   {
     number: 209,
     date: "2026-12-08",
