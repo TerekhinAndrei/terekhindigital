@@ -4429,7 +4429,217 @@ The valuation, at roughly 32 times ARR, places Decagon in the cohort of vertical
   source: "seed",
 }
 
+// ─── ISSUE 211 — THURSDAY, 10 DECEMBER 2026 ──────────────────────────────────
+
+const i211_lead: Article = {
+  slug: "google-search-console-ai-mode-clicks-api-platform-properties-december-2026",
+  title: "Google Starts Counting AI Search Clicks: Search Console Adds Generative-AI Metrics and an API, but No Query Data",
+  teaser: "Between 1 and 9 December Google added generative-AI impressions, clicks and click-through rate to Search Console and opened them to the API, with history back to 18 May. Position and query-level detail are absent. Peec AI data cited by PPC Land shows why the numbers matter: the share of AI Overviews placing a link in the first third of the answer fell from 76.8 to 51.8 per cent in two months.",
+  publishedAt: "2026-12-10T06:00:00.000Z",
+  imageUrl: UNSPLASH("photo-1460925895917-afdab827c52f"),
+  imageAlt: "Analytics dashboard on a laptop — Google's Search Console now reports clicks and click-through rate from AI Overviews and AI Mode",
+  keywords: ["Google Search Console", "AI Mode", "AI Overviews", "GEO", "generative engine optimisation", "Search Console API", "zero-click", "publisher economics"],
+  url: "/articles/google-search-console-ai-mode-clicks-api-platform-properties-december-2026",
+  content: `For most of 2026 the people paid to grow traffic from Google have been working with half a ledger. Impressions in AI Overviews and AI Mode were bundled into web totals, and clicks from them were invisible. Between 1 and 9 December Google changed that in two steps: a Search Central post by Danny Sullivan on 1 December added generative-AI metrics to the Search Console interface, and a second post on 9 December exposed the same data through the Search Analytics API. The data are real, and so are the omissions.
+
+The interface changes are specific. The Insights report gains generative-AI metrics for impressions earned and impression share. The generative-AI performance report, which previously showed impressions only, now adds clicks and average click-through rate. Multimodal reporting arrived in September. From 1 December, platform properties, the Search Console entries that let creators verify TikTok, Instagram, X and YouTube accounts, also show generative-AI data. Platform properties were introduced on 7 July and opened to all accounts on 29 July, so Google is now measuring social and video accounts as sources of AI-surface visibility in the same way it measures websites.
+
+The API release is the more consequential for anyone who runs reporting at scale. Setting an optional scope parameter to generativeAi on a Search Analytics query returns clicks, impressions and click-through rate from AI Overviews, AI Mode and generative-AI features in Discover. Supported search types are web text, web multimodal and Discover. History runs back to 18 May 2026, which gives roughly 205 days of data as of the 9 December release. Platform properties use a sc-creator-profile: prefix and can be exported in bulk to BigQuery from Search Console settings.
+
+Two omissions limit what an analyst can do. The generative-AI data carries no average position, and it carries no query-level breakdown. A team can therefore see that AI surfaces produced a certain number of clicks to a domain, and can compute a click-through rate, but cannot say which questions produced them or where in the answer the link sat. That is the half of the question that content strategy depends on, and Google has not supplied it.
+
+The context in which the numbers arrive is a shift in how people query. Google's 1 December post says that "the average AI Mode search is triple the length of a traditional Search query", and that one in five AI Mode searches globally use voice, images or documents, a figure it attributes to Sundar Pichai's remarks of 28 October. Longer, multimodal queries are harder to map to a keyword list, which is one reason the missing query breakdown matters. The post also reports that usage of Preferred Sources, the feature that lets users choose publishers they trust, has grown more than sevenfold this year, and that people are twice as likely to click through to sites they have selected. Preferred Sources and Follows in Discover are being merged into a feature called Favorites.
+
+Third-party measurement shows what Google's own figures do not yet reveal. PPC Land, reporting data from the monitoring firm Peec AI, put the share of AI Overviews that place a first inline link in the first third of the answer at 76.8 per cent on 21 September and 51.8 per cent on 20 November. That is a fall of 25.0 percentage points, or about a third in relative terms, in two months. If the pattern holds, impressions in AI Overviews will increasingly be seen without a nearby link, and the click-through rate now visible in Search Console will be the lagging indicator of a placement change that has already happened. Ahrefs data, relayed by the analyst Lily Ray, found YouTube at 24.5 per cent and Reddit at 18.1 per cent of AI Overview citations among the 50 most-cited domains in November, a reminder that the platform properties are not a side feature: the largest citation sources in the answers are social and video platforms.
+
+The terminology contest is unresolved. Google's post says "AI SEO" might be a good term but endorses none, and maintains that AI Overviews and AI Mode are built on core Search systems, so existing SEO guidance applies. A Fractl survey of 343 US marketing decision-makers found that 81 per cent still call their AI-search work SEO internally and 19 per cent call it GEO. The sample is small and the survey is not Google's, but it indicates that budgets are still carried under the old heading. The new Search Console data gives the practitioners who want a separate budget line something they lacked, a Google-sourced denominator.
+
+There is a regulatory strand. The UK Competition and Markets Authority set 3 December as the deadline for Google to share publisher engagement data on AI features, and Google's post lists a gradual rollout of a cross-property performance report. The timing suggests that the Search Console changes are, in part, a response to pressure on transparency, though Google does not say so.
+
+For practitioners the immediate steps are plain. Pull the full 205-day history through the API before anything changes. Compare AI-surface click-through rate with web click-through rate per property. Verify platform properties for YouTube and other accounts that publish to Search. And keep an independent record of citations, because Google's report counts clicks to a domain and says nothing about mentions that never produce one.
+
+Sources: Google Search Central Blog, "How to be heard within the AI search conversation" (1 December 2026) and the Search Console API announcement (9 December 2026); PPC Land; Search Engine Roundtable; Peec AI, Ahrefs and Fractl data as cited by PPC Land.`,
+  category: "MarTech",
+  author: "H. Terekhin",
+  size: "xl",
+  source: "seed",
+}
+
+const i211_openai: Article = {
+  slug: "openai-50-billion-annualised-revenue-flat-two-months-ad-run-rate-december-2026",
+  title: "OpenAI's Annualised Revenue Is Reported Flat at $50 Billion for Two Months, With Advertising at a $3 Billion Run Rate",
+  teaser: "The Wall Street Journal, as relayed by TechCrunch on 4 December, reports annualised revenue of about $50 billion at end-November, little changed from two months earlier. CFO Sarah Friar put the advertising run rate at $3 billion, extrapolated from Cyber Monday alone.",
+  publishedAt: "2026-12-10T06:30:00.000Z",
+  imageUrl: UNSPLASH("photo-1677442135703-1787eea5ce01", 600),
+  imageAlt: "Abstract AI interface — OpenAI's reported revenue plateau after its 17 November model releases",
+  keywords: ["OpenAI", "annualised revenue", "advertising", "IPO", "frontier models", "ChatGPT ads", "AI economics"],
+  url: "/articles/openai-50-billion-annualised-revenue-flat-two-months-ad-run-rate-december-2026",
+  content: `OpenAI reached about $50 billion in annualised revenue by the end of November, according to the Wall Street Journal as reported by TechCrunch on 4 December. The figure was roughly unchanged from two months earlier. For a company whose growth is the premise of its valuation, a flat reading is the story, and it came despite a launch: OpenAI introduced new versions of its flagship models on 17 November.
+
+A run rate is not booked income, so flat means the monthly rate in late November, about $4.2 billion, was close to the rate in late September. TechCrunch's reading is that the new models may not have been adopted as quickly as hoped. That is an inference, and OpenAI had not commented in the sources reviewed.
+
+A second data point leans the same way. On 25 November OpenAI's Tibo Sottiaux wrote on X that a billing mistake at the GPT-6.2 launch had incorrectly discounted usage of the Astra and Sol models for most users. After the fix, subscribers were told they would reach their limits 40 per cent faster on Astra and 25 per cent faster on Sol.
+
+Advertising is the one growth line in the disclosures. At the Axios AI+ Summit on 3 December, Chief Financial Officer Sarah Friar cited an annualised advertising run rate of $3 billion from Cyber Monday, against $2 billion less than a month earlier, and cautioned that it was extrapolated from a single day's revenue. Cyber Monday is among the strongest advertising days of the year, so the extrapolation flatters. Even at face value, $3 billion is 6 per cent of $50 billion. Similarweb, summarised by Search Engine Roundtable, gives the same $3 billion level but a starting point of $1 billion in August and advertiser growth of 369 per cent. The two sources differ on the base, and neither is audited.
+
+The balance sheet offers cover. The Journal reports more than $130 billion on it. OpenAI had sought a further $30 billion as of October; Reuters reports it has scaled the target back to about $20 billion, a cut of a third. That is consistent with a company that does not need the cash, and equally with investors pricing a slower path. Bloomberg reported on 4 December that staff have been told to treat revenue as the "north star" before an IPO.
+
+TechCrunch's closing point is the one that matters: the public cannot judge OpenAI's financial health until it returns to the IPO process and shares financials, expected to show substantial debt and data-centre commitments. Until then the evidence is a reported run rate, a single-day extrapolation and a pricing correction. A separate NBER paper, covered in today's briefs, finds consumer loyalty to any one provider is thin, which makes a flat quarter harder to dismiss as noise.
+
+Sources: TechCrunch, 4 December 2026, citing the Wall Street Journal; Axios AI+ Summit remarks, 3 December; Search Engine Roundtable summary of Similarweb data; Bloomberg and Reuters, December 2026.`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "md",
+  source: "seed",
+}
+
+const i211_datology: Article = {
+  slug: "datologyai-100-million-series-b-1-billion-valuation-training-data-december-2026",
+  title: "DatologyAI Raises $100 Million at a $1 Billion Valuation on a Bet That Companies Will Train Their Own Models",
+  teaser: "Reuters reported on 7 December that the training-data curation start-up closed a Series B co-led by Bain Capital Ventures and NEA. Recurring revenue was just under $3 million at the start of 2026, which implies a valuation of more than 300 times that figure.",
+  publishedAt: "2026-12-10T06:45:00.000Z",
+  imageUrl: UNSPLASH("photo-1558494949-ef010cbdcc31", 600),
+  imageAlt: "Server racks in a data centre — DatologyAI sells software that selects training data inside a customer's own cloud",
+  keywords: ["DatologyAI", "Series B", "training data", "Bain Capital Ventures", "NEA", "custom models", "AI infrastructure", "venture capital"],
+  url: "/articles/datologyai-100-million-series-b-1-billion-valuation-training-data-december-2026",
+  content: `DatologyAI, which curates data for training artificial-intelligence models, has raised $100 million in a Series B at a $1 billion valuation, Reuters reported on 7 December. Bain Capital Ventures and New Enterprise Associates co-led. Battery Ventures and HRT Ventures joined as new investors; Amplify Partners, Felicis and Radical Ventures returned. The company had raised about $57.7 million before this round.
+
+The price needs context. Chief Executive Ari Morcos told Reuters that recurring revenue was just under $3 million at the start of 2026, and that revenue began only in autumn 2025. Treating $3 million as the ceiling for that figure, the valuation is more than 330 times it. The number is dated, revenue will have grown since, and Datology has not disclosed a current figure. Even so, at that multiple investors are paying for a position in a category, not for current earnings.
+
+What the company sells explains the bet. Its software selects and generates training data inside a customer's own cloud, so businesses can build models they control. Founded in 2023 by former Meta and DeepMind researchers, it says its methods can cut the computing power needed to train a model to about one-hundredth. Morcos put the range at 10 to 150 times, depending on the case. That is a company claim, not an independent benchmark, and the spread is wide.
+
+The customer list is short but not thin. Two of the so-called Magnificent Seven are customers, accounting, Morcos said, for a meaningful share of revenue but "not anywhere close to the majority". Hudson River Trading is both customer and investor. Thomson Reuters is a customer, and Datology curated data for its Thomson-1 legal model. Reuters frames the round as a bet that more companies will customise or train their own models rather than rent them from OpenAI and Anthropic as frontier costs rise.
+
+About 75 people work there, and headcount is planned to roughly double by the end of 2027. New money goes to computing power, hiring and expansion into video, audio and robotics.
+
+Two risks stand out. Concentration: large customers carry a meaningful share of a small revenue base. Substitution: if model labs and clouds build curation into their own stacks, an independent vendor's advantage narrows to buyers who cannot use them, which is why the in-customer-cloud design matters. The round shows capital moving to businesses upstream of models, and it holds only if enough enterprises train their own.
+
+Sources: Reuters, 7 December 2026, via The Star; Investing.com.`,
+  category: "Venture",
+  author: "P. Castellan",
+  size: "md",
+  source: "seed",
+}
+
+const i211_clarity: Article = {
+  slug: "microsoft-clarity-ai-agents-black-friday-cyber-monday-agentic-sessions-december-2026",
+  title: "Microsoft Clarity: AI Agents Made About 1 in 500 Sessions Purchase-Bearing Over Black Friday Week — Anthropic and Copilot Convert Best",
+  teaser: "Clarity's 3 December analysis of 979 commerce projects counts 10,251 agentic sessions with a detected purchase between 18 and 30 November. Agentic sessions rose 23 per cent in Thanksgiving week against 16 per cent for human sessions.",
+  publishedAt: "2026-12-10T07:00:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Microsoft Clarity", "AI agents", "agentic commerce", "Black Friday", "Cyber Monday", "GEO", "attribution"],
+  url: "/articles/microsoft-clarity-ai-agents-black-friday-cyber-monday-agentic-sessions-december-2026",
+  content: `Microsoft Clarity's analysis of Black Friday and Cyber Monday traffic, published on 3 December, is the largest public count so far of AI-agent sessions on commerce sites. It covers 979 commerce projects across 1,047 domains between 18 and 30 November and tracks agents run by OpenAI, Meta, Google, Microsoft and Anthropic.
+
+The scale is small beside human traffic. On Black Friday, 27 November, Clarity recorded 480,165 agentic sessions against about 528.6 million human sessions, roughly one to 1,100. Growth was faster for agents: in Thanksgiving week agentic sessions rose 23 per cent against the 18 to 23 November daily average, and human sessions 16 per cent.
+
+Purchases were rare. 10,251 agentic sessions included a detected purchase, about one in 500, though Clarity cautions that human handoffs occur. Purchase rates by operator: Microsoft Copilot 0.90 per cent of 39,522 sessions, Anthropic 0.71 per cent of 53,643, Meta's Muse 0.20 per cent of 3,041,945, OpenAI 0.17 per cent of 1,915,904 and Google 0.09 per cent of 73,817. Apple (10,965 sessions) and Nike (10,115) led agentic browsing, which reflects browsing, not confirmed sales.`,
+  category: "MarTech",
+  author: "H. Terekhin",
+  size: "sm",
+  source: "seed",
+}
+
+const i211_spam: Article = {
+  slug: "google-december-2026-spam-update-completes-in-one-day-december-2026",
+  title: "Google's December Spam Update Finishes in About a Day Against a Stated Week — Core Update Expected Next",
+  teaser: "Google's status page marks the December 2026 spam update complete at 07:43 ET on 9 December, roughly one day after it began, against a forecast of up to a week. It is the fifth spam update this year.",
+  publishedAt: "2026-12-10T07:00:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Google spam update", "Google Search", "algorithm update", "Google Watch", "search spam policies", "core update"],
+  url: "/articles/google-december-2026-spam-update-completes-in-one-day-december-2026",
+  content: `Google's December 2026 spam update was complete as of 9 December, the company's status page said, after a rollout that began around 03:29 ET on 8 December and was marked finished at 07:43 ET on 9 December. Google had said the update might take up to a week. It applies globally, to all regions and languages, and targets sites that violate Google's spam policies.
+
+The speed is the notable feature. At about one day it is among the shortest of the year's five spam updates on the dates Search Engine Roundtable lists: 24 to 25 March, 24 to 26 June, 18 to 21 August, 24 September to 8 October and now 8 to 9 December. The September update ran for 15 days, so the December rollout took roughly a fifteenth of that time.
+
+Google did not announce policy changes with the update, did not say what share of queries it affected and, according to Search Engine Roundtable, the update does not target link spam. The company advises affected sites to review its spam policies, warns that recovery can take many months and says it will run periodic refreshes. Search Engine Roundtable's author expects the December core update to begin soon, an expectation rather than an announcement. Sites that saw movement on 8 or 9 December should compare it against the Search Console data now available for AI surfaces before attributing losses.`,
+  category: "MarTech",
+  author: "H. Terekhin",
+  size: "xs",
+  source: "seed",
+}
+
+const i211_nber: Article = {
+  slug: "nber-egan-generative-ai-consumer-demand-2-9-percent-pay-retention-december-2026",
+  title: "NBER Paper: 2.9 Per Cent of US Consumers Pay for Generative AI, and Annual Retention Runs at 20 to 45 Per Cent",
+  teaser: "A working paper led by Harvard's Mark Egan, using card data on 174 million consumers and 114 billion transactions, finds weak loyalty to any one provider and a 46 per cent fall in demand for a 10 per cent price rise. It has not been peer-reviewed.",
+  publishedAt: "2026-12-10T07:00:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["NBER", "generative AI", "consumer demand", "retention", "ChatGPT", "Claude", "Gemini", "pricing"],
+  url: "/articles/nber-egan-generative-ai-consumer-demand-2-9-percent-pay-retention-december-2026",
+  content: `"Competition in Generative AI: Evidence from Consumer Demand", NBER working paper w35953, led by Mark Egan of Harvard Business School, uses card data covering 174 million consumers and 114 billion transactions. Fortune reported it on 6 December. It has not been peer-reviewed.
+
+As of April 2026, about 2.9 per cent of US consumers paid for at least one major generative-AI service. Annual retention at OpenAI, Anthropic, Google and xAI ranged from 20 to 45 per cent. Consumers treat ChatGPT, Claude and Gemini as close substitutes, with weaker loyalty to any one provider than to AI generally, and switching spikes around major model releases.
+
+The price result is the sharpest: a 10 per cent price rise cuts demand by 46 per cent, implying an elasticity of about minus 4.6, and nearly all paying users stay on plans of $30 a month or less. Fortune sets this against a median annual gross revenue retention of 91 per cent for business software in 2025, per SaaS Capital, while noting the two are not directly comparable.
+
+The limit is scope: card data captures consumer payments, not enterprise contracts, which carry most sector revenue.`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "xs",
+  source: "seed",
+}
+
+const i211_cohere: Article = {
+  slug: "cohere-transcribe-2-open-weights-4-39-percent-word-error-rate-december-2026",
+  title: "Cohere Releases Transcribe 2 Under Apache 2.0 — 4.39 Per Cent Word Error Rate, 3.45 Points Better Than Whisper Large-v3",
+  teaser: "Released 7 December with a 450-million-parameter Nano variant. Cohere's own benchmarks put the 2-billion-parameter model at 4.39 per cent average English error on the Open ASR Leaderboard and 13.26 per cent on distant-microphone speech.",
+  publishedAt: "2026-12-10T07:00:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Cohere", "Transcribe 2", "speech recognition", "open weights", "Apache 2.0", "Whisper", "benchmarks"],
+  url: "/articles/cohere-transcribe-2-open-weights-4-39-percent-word-error-rate-december-2026",
+  content: `Cohere released Transcribe 2 on 7 December, an open-weights speech-recognition model with 2 billion parameters, alongside Transcribe 2 Nano at 450 million. Both are licensed under Apache 2.0 with weights on Hugging Face and cover 14 languages. All benchmark figures below are Cohere's own, published in its release post.
+
+On the Open ASR Leaderboard's seven-dataset English average, Transcribe 2 scores a 4.39 per cent word error rate, 1.87 points better than Cohere's March 2026 model and 3.45 points better than Whisper large-v3. Nano scores 5.22 per cent. On distant-microphone speech (CHiME-6), Transcribe 2 reaches 13.26 per cent, against 21.50 per cent for ElevenLabs Scribe v3 and 20.29 per cent for Whisper large-v3. On six European languages it averages 2.55 per cent, where Scribe v3 is slightly ahead at 2.45 per cent, a result Cohere reports itself.
+
+Throughput is the practical claim. On NVIDIA H200 GPUs, batch processing exceeds 8,700 times real time for Transcribe 2 and 20,000 for Nano. Through OpenRouter the larger model costs $0.000025 per second of audio, or $0.09 per hour. Cohere says human raters preferred it over every open-weight model tested; independent replication has not yet appeared, and Arabic remains weakest at 19.96 per cent.`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "xs",
+  source: "seed",
+}
+
+const i211_cognition: Article = {
+  slug: "cognition-3-billion-78-billion-valuation-devin-run-rate-december-2026",
+  title: "Cognition Raises More Than $3 Billion at $78 Billion — Triple Its May Valuation, on a Stated $1.4 Billion Run Rate",
+  teaser: "Announced 3 December and reported by FourWeekMBA and Bloomberg. Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir led. The valuation is about 56 times the run rate the company states, which has not been audited.",
+  publishedAt: "2026-12-10T07:00:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Cognition", "Devin", "funding round", "AI coding agents", "valuation", "Founders Fund", "venture capital"],
+  url: "/articles/cognition-3-billion-78-billion-valuation-devin-run-rate-december-2026",
+  content: `Cognition, the maker of the Devin coding agent, announced on 3 December that it had raised more than $3 billion at a $78 billion valuation. Founders Fund, General Catalyst, Lightspeed Venture Partners, Khosla Ventures and Avenir led the round, according to FourWeekMBA's account of the announcement. The company has not disclosed the exact amount above $3 billion or how much is new primary capital, and sources differ on whether $78 billion is pre- or post-money.
+
+The valuation path is steep. Cognition was valued at $4 billion in March 2025, $26 billion in May 2026 and $48 billion in September 2026, so the new mark is three times May's and about 1.6 times September's. Bloomberg had reported talks in November at $75 billion for a raise of $2 billion or more; final terms came in above that.
+
+The price rests on a company-stated run rate that has passed $1.4 billion. Divided into $78 billion, that is about 56 times, and the figure is not audited revenue. Coding agents are one of the few agentic categories with visible enterprise spend, which explains investor appetite, but a multiple of that size leaves no margin for a slowdown in run-rate growth.
+
+Sources: Cognition announcement, 3 December 2026, as reported by FourWeekMBA and Dealroom; Bloomberg.`,
+  category: "Venture",
+  author: "P. Castellan",
+  size: "xs",
+  source: "seed",
+}
+
 export const ISSUES: Issue[] = [
+  {
+    number: 211,
+    date: "2026-12-10",
+    label: "Thursday, 10 December 2026",
+    lead: i211_lead,
+    secondary: [i211_openai, i211_datology],
+    briefs: [
+      i211_clarity,
+      i211_spam,
+      i211_nber,
+      i211_cohere,
+      i211_cognition,
+    ],
+  },
   {
     number: 210,
     date: "2026-12-09",
