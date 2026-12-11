@@ -4625,7 +4625,225 @@ Sources: Cognition announcement, 3 December 2026, as reported by FourWeekMBA and
   source: "seed",
 }
 
+// ─── ISSUE 212 — FRIDAY, 11 DECEMBER 2026 ────────────────────────────────────
+
+const i212_lead: Article = {
+  slug: "dell-q3-fiscal-2027-132-billion-ai-backlog-60-billion-orders-december-2026",
+  title: "Dell's AI Backlog Reaches $132.3 Billion, Six Quarters of Revenue at the Current Rate, and Its Mix Now Resembles an Infrastructure Vendor's",
+  teaser: "Dell's third-quarter results, reported on 24 November, show $60.2 billion of AI orders against $22 billion of AI-server revenue. By the company's own figures the backlog is 7.2 times its level a year ago, and the datacentre unit now earns 83 per cent of operating income.",
+  publishedAt: "2026-12-11T06:00:00.000Z",
+  imageUrl: UNSPLASH("photo-1544197150-b99a580bb7a8"),
+  imageAlt: "Rows of server racks in a datacentre — Dell's AI-server backlog stood at $132.3 billion at the end of its third fiscal quarter",
+  keywords: ["Dell Technologies", "AI servers", "AI backlog", "Compute & Capital", "Nvidia Vera Rubin", "datacentre", "capital expenditure", "AI infrastructure"],
+  url: "/articles/dell-q3-fiscal-2027-132-billion-ai-backlog-60-billion-orders-december-2026",
+  content: `Most of the evidence that artificial-intelligence spending is real comes from the companies selling the chips. Dell Technologies offers a different vantage: it assembles the machines, ships them to customers and has to be paid. Its results for the quarter ended 30 October, reported on 24 November, therefore make a useful audit of the build-out, and the figures reaching analysts' desks in December still rank among the clearest in the sector. Revenue was $54.9 billion, more than double the year before. AI-optimised server revenue was about $22 billion, against company guidance of roughly $19 billion. And the backlog of AI orders ended the quarter at $132.3 billion.
+
+Start with the flow. AI orders in the quarter were $60.2 billion, 4.9 times the year-earlier figure. Shipments, which become revenue, were $22 billion, 3.9 times the year-earlier figure. Dividing one by the other gives a book-to-bill ratio of 2.7: for every dollar of AI servers Dell delivered, customers ordered $2.70 more. Over the past four quarters the pattern is the same. Constellation Research, summarising the company's call, puts AI orders at about $180 billion and AI shipments at nearly $66 billion over that span, a ratio of 2.7 again. The backlog therefore grew because orders have consistently outrun deliveries, not because one large contract landed.
+
+Then the stock. At $132.3 billion, the backlog is 7.2 times its level a year earlier, according to The Next Platform, which implies about $18 billion at the end of the third quarter of fiscal 2026. It is also six times the latest quarter's AI-server revenue, so that at the current rate of delivery it represents six quarters of work, and 2.0 times the trailing four quarters of shipments. These are the authors' own calculations from company figures and carry the usual caveat: a backlog is a promise to buy, not cash, and the rate of delivery is itself set by supply of components, not by demand.
+
+That is the second half of the story. Jeff Clarke, Dell's vice chairman and chief operating officer, told analysts that "demand is durable" and, in a statement quoted by The Next Platform, that "behind every customer engagement and every order is a rigorous due diligence process, resulting in a fully vetted backlog". The word "vetted" is aimed at the obvious worry, that orders from start-ups and neoclouds with uncertain financing are being counted at face value. Dell has not published a breakdown of the backlog by customer type, so the claim cannot be tested from outside. What can be observed is the breadth of the base: more than 7,500 customers for what Dell calls its AI Factory, up by about 1,000 in a single quarter and by about 4,500 over the last three.
+
+The profit figures matter as much as the volume. Operating income was $7.44 billion, 3.5 times the previous year's, and net income $5.67 billion, or 10.3 per cent of revenue. For a business that built its name on thin-margin personal computers and commodity servers, that is a new profile. The Infrastructure Solutions Group, the datacentre unit, produced about $42 billion of revenue and $7.1 billion of operating income, a margin of roughly 17 per cent. Client Solutions, the PC business, earned $704 million on $12.9 billion of sales, a margin of 5.5 per cent. Constellation Research calculates that the datacentre unit's share of revenue has risen from 38 per cent in fiscal 2024 to 68 per cent over the latest four quarters, and its share of operating income from 54 per cent to 83 per cent. David Kennedy, the chief financial officer, said non-GAAP operating expenses fell to 7 per cent of revenue, the lowest in the company's 42-year history.
+
+Two further details deserve attention. First, the AI boom is lifting conventional servers as well. Traditional server and networking revenue was about $15 billion, up 235 per cent, which suggests that AI deployments are pulling storage, networking and general-purpose compute with them, and that enterprises are refreshing ageing estates alongside. Storage revenue rose 24 per cent to $4.9 billion. Second, the balance sheet has changed shape. Cash and investments were $16.26 billion; debt was $37.7 billion, up 20.7 per cent over the year. Dell is funding working capital for a build-out that ships faster than it is paid for, and that is the trade-off behind the gross numbers.
+
+Guidance shows how management reads the cycle. It raised full-year revenue guidance to $202 billion, up 78 per cent on the previous year, and non-GAAP earnings per share to $29.68. Third-party coverage reports that the AI-server forecast for the year was lifted from $74 billion to $78 billion; that figure comes from secondary reports of the company's call and should be read as such. The company said most new orders are built on Nvidia's Vera Rubin NVL72 platform, which ties its next two years to a single supplier's delivery schedule. Clarke expects the gap between demand and supply to widen through 2027.
+
+What does this change for readers? For investors, it separates two claims that are often fused. That AI demand exists at the level of corporate purchase orders is now documented by a company with audited statements: $60.2 billion in a quarter. Whether the end customers can pay for what they have ordered over the life of the equipment is a different question that a hardware vendor's backlog cannot answer. For buyers, a six-quarter queue is the practical constraint; lead times, not prices, will govern deployment plans in 2027. For anyone assessing the compute-supply theme, the most telling number may be the smallest: the $22 billion shipped is the part of the queue that cleared.
+
+Sources: Dell Technologies third-quarter fiscal 2027 results and earnings call, 24 November 2026, as reported by Constellation Research and The Next Platform; AI Weekly and Let's Data Science coverage of guidance (secondary). Ratios and implied prior-year figures are Terekhin Digital calculations.`,
+  category: "Venture",
+  author: "P. Castellan",
+  size: "xl",
+  source: "seed",
+}
+
+const i212_minimax: Article = {
+  slug: "minimax-m4-2-74-trillion-parameters-huawei-chips-open-weights-pending-december-2026",
+  title: "MiniMax M4 Runs a 2.74-Trillion-Parameter Model on Huawei Chips and Concedes a Gap to the Best Overseas Models",
+  teaser: "MiniMax's own launch post says M4 uses 66 billion active parameters, a 1-million-token context and $0.80 per million input tokens. It also states that a substantial gap remains to the best overseas models, and that open weights will follow safety evaluations.",
+  publishedAt: "2026-12-11T06:30:00.000Z",
+  imageUrl: UNSPLASH("photo-1518770660439-4636190af475", 600),
+  imageAlt: "Circuit board close-up — MiniMax says its M4 model runs efficiently on Huawei and T-Head chips as well as Nvidia hardware",
+  keywords: ["MiniMax", "MiniMax M4", "Huawei", "mixture of experts", "open weights", "inference economics", "Frontier Watch", "Chinese AI labs"],
+  url: "/articles/minimax-m4-2-74-trillion-parameters-huawei-chips-open-weights-pending-december-2026",
+  content: `MiniMax, the Shanghai-based developer, released M4 in the first days of December: a natively multimodal mixture-of-experts model with 2.74 trillion total parameters, of which 66 billion are active for each token, and a context window of 1 million tokens. The launch post on MiniMax's website is unusually candid. It says the model sits "steadily approaching the level of proprietary frontier models", scoring 38.2 on Posttrain Bench v1.2, and closes by acknowledging that "a substantial gap remains compared with the very best overseas models". Every performance figure below is the company's own; independent evaluations are thin so far.
+
+The headline engineering claim concerns hardware. MiniMax says M4 is served on Huawei's 950DT and T-Head's Zhenwu M890 SuperNode as well as on Nvidia parts. At 100 tokens a second per user, it reports, M4 on the 950DT delivers three times the throughput of Moonshot's Kimi K3.1 on Nvidia's GB300, citing SemiAnalysis for the Kimi figure. The company also notes that the 950DT has half the GB300's high-bandwidth memory and 13 per cent of its compute. If the comparison holds, it suggests that architecture and serving software, not raw silicon, are carrying much of the result. That matters for a lab operating under export controls.
+
+Three design choices explain how. A new sparse-attention scheme, MSA2, shrinks the per-token key-value cache to a quarter of the previous version's size, and MiniMax reports prefill throughput up 4.48 times and decode throughput up eightfold. A serving system, MFlashKV, moves most of the cache to solid-state storage and keeps only hot blocks in fast memory, trading latency for capacity. And the training recipe leans on reinforcement learning: about 20 per cent of pre-training compute, with a stated aim of 50 per cent in later versions, across 28 domain specialists merged into one model. MiniMax adds that early M4 versions helped build reinforcement-learning data and that about 15 per cent of post-training research compute went on using them, a share it says is rising.
+
+Pricing is $0.80 per million input tokens, $3.10 per million output tokens and $0.05 for cached input. VentureBeat set that against Amazon's open-weight Ergo model, released on 1 December: input is 20 per cent cheaper than Ergo's $1.00, while output is 3.3 per cent dearer than its $3.00. Price is therefore not the differentiator against a Western open-weight rival; the case rests on context length and the claim to run on domestic hardware.
+
+Two caveats frame the release. The weights are not yet public. MiniMax says it will "continue to open-source" them after safety evaluations, which it hopes to complete within a few weeks, and that it has "attenuated certain cybersecurity capabilities" in the public general-purpose version. Open weights have been the route by which Chinese labs gained developer share, so the delay is a strategic choice as well as a safety one. Second, the benchmark table in the post is published as images, so the scores can be checked against the company's chart but not extracted from its text.
+
+The practical reading is that M4 is a credible long-context model priced near Western open-weight alternatives, and a demonstration that frontier-scale serving is possible away from Nvidia. Whether it narrows the gap its authors concede is a question for third-party evaluation after the weights appear.
+
+Sources: MiniMax, "MiniMax M4: The Intelligence Frontier Under Compute Constraints" (company blog, December 2026); VentureBeat pricing comparison; TechNode, 4 December 2026; SemiAnalysis data as cited by MiniMax.`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "md",
+  source: "seed",
+}
+
+const i212_wpp: Article = {
+  slug: "wpp-media-generative-search-ads-22-9-billion-2027-120-billion-2030-december-2026",
+  title: "WPP Media Forecasts Ads Inside AI Answers at $22.9 Billion in 2027 and Above $120 Billion by 2030, Though Half of the 2026 Figure Is Reclassification",
+  teaser: "WPP Media's year-end forecast, published 7 December, lifts 2026 generative-search advertising to $9.8 billion from $5.2 billion in June, much of it from reclassified Baidu revenue. It puts OpenAI's 2026 share at about $900 million, against a $3 billion run rate cited by its finance chief.",
+  publishedAt: "2026-12-11T06:45:00.000Z",
+  imageUrl: UNSPLASH("photo-1551288049-bebda4e38f71", 600),
+  imageAlt: "Analytics dashboard with charts — WPP Media forecasts advertising inside AI answers will pass $120 billion by 2030",
+  keywords: ["WPP Media", "This Year Next Year", "generative search ads", "ChatGPT ads", "AI search advertising", "ad forecast", "GEO", "Google Trends"],
+  url: "/articles/wpp-media-generative-search-ads-22-9-billion-2027-120-billion-2030-december-2026",
+  content: `WPP Media's year-end "This Year Next Year" forecast, published on 7 December, is the most detailed public attempt yet to size advertising placed inside AI answers. It puts global generative-search ad revenue at $9.8 billion in 2026, $22.9 billion in 2027, $42.3 billion in 2028 and $73.5 billion in 2029, passing $120 billion by 2030. ChatGPT advertising is among the most searched topics in the sector this week, and the forecast gives a framework for reading it.
+
+The first thing to read is the revision. In June WPP Media put 2026 generative-search advertising at $5.2 billion; it now says $9.8 billion. A report summary attributes the jump largely to reclassifying Baidu revenue into the category, so the near-doubling reflects a change of definition more than a change in the market. The growth rates implied by the later years are less affected by that adjustment: 134 per cent in 2027, about 85 per cent in 2028 and 74 per cent in 2029, by our arithmetic on WPP's figures. A path from $9.8 billion in 2026 to $120 billion in 2030 is a compound rate of roughly 87 per cent a year.
+
+Set against the whole market, the category is still small. WPP Media's "intelligence" channel, which combines traditional and generative search, is $279.5 billion in 2026, up 10.8 per cent. Generative search is about 3.5 per cent of that. Traditional search is $269.7 billion, up 8.3 per cent, and the forecast has it peaking at $298.6 billion in 2028 before falling to $249.9 billion in 2031. In other words WPP expects AI answers to begin shrinking classic search spend only after 2028; until then they add to it. Global advertising overall is forecast to grow 11 per cent in 2026 and 8.5 per cent in 2027, up from 8.9 per cent and 7.1 per cent in June.
+
+By geography the 2026 figures are China $5.1 billion and the United States $3 billion, with the United States rising to $10.1 billion in 2027 and passing $100 billion by 2031. The US number is the one marketers will plan against, and the report text contains a small internal inconsistency on the 2027 figure ($10.1 billion in one place, $10.4 billion in another).
+
+OpenAI is the named company. WPP Media estimates its 2026 advertising revenue at about $900 million, roughly 9 per cent of the global category. That sits oddly beside the $3 billion annualised run rate that OpenAI's chief financial officer, Sarah Friar, cited this month, which Issue 211 reported was extrapolated from a single Cyber Monday. The figures are not in conflict: one is calendar-year revenue, the other a December exit rate, and a launch that began in the year's final months will show a large gap between the two. But the comparison shows how a forecast of $900 million can coexist with headlines of $3 billion.
+
+Kate Scott-Dawkins, WPP Media's global president of business intelligence, called the split between generative and traditional search "an exercise in modeling an abstraction of reality", a reminder that the boundary is drawn by the forecaster. WPP does not break the category down by platform, and Google does not report AI search ad revenue separately, so none of the figures can be tied to a company's reported results.
+
+For buyers, the useful conclusion is narrow. Budget for generative search will be real but small in 2027 relative to traditional search, around $23 billion against a base above $270 billion, and measurement will lag it. The inputs now being published, such as Search Console's AI click data and OpenAI's agent-chat ad format, make it possible to test the forecast quarter by quarter.
+
+Sources: WPP Media, "This Year Next Year" global midyear and year-end forecasts (7 December 2026); Search Engine Land and Idlen summaries of the report; OpenAI CFO remarks, Axios AI+ Summit, 3 December 2026. Growth rates are Terekhin Digital calculations.`,
+  category: "MarTech",
+  author: "H. Terekhin",
+  size: "md",
+  source: "seed",
+}
+
+const i212_viktor: Article = {
+  slug: "viktor-100-million-series-b-dst-global-2-billion-valuation-december-2026",
+  title: "Viktor Raises $100 Million at a $2 Billion Valuation, About 40 Times the Run Rate Forbes Reported",
+  teaser: "The Warsaw-based maker of a shared AI assistant for businesses closed a Series B led by DST Global on 7 December. It has raised at least $175 million, including a $75 million Series A in May.",
+  publishedAt: "2026-12-11T07:00:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Viktor", "Series B", "DST Global", "AI agents", "Round Report", "venture capital", "enterprise AI"],
+  url: "/articles/viktor-100-million-series-b-dst-global-2-billion-valuation-december-2026",
+  content: `Viktor, a Warsaw-based start-up that sells a shared AI assistant to businesses, has raised $100 million in a Series B at a $2 billion valuation, according to a TechStartups funding roundup dated 8 December. DST Global led. Accel, Balderton, Bek Ventures, QuantumLight, European Tech Collective, Efficient VC and Miro co-founder Andrey Khusid took part, alongside existing backers. Total funding is at least $175 million, including a $75 million Series A in May.
+
+The product connects to a company's existing tools, takes requests from employees and carries out work in marketing, engineering and operations. A new feature, Viktor Jobs, covers longer assignments with defined outcomes. The founders, Fryd Wiatrowski and Peter Albert, are both former Meta engineers.
+
+The pricing is the story. Forbes reported an annualised run rate of about $50 million within seven months of launch. The founders have not disclosed a current figure, and the Forbes number is not audited revenue. Taken at face value, the $2 billion valuation is 40 times that run rate. Eight months separate the Series A from the Series B, and the new money is 33 per cent more than the last round, so the company has raised $100 million within roughly half a year of its previous $75 million. The risk is the one common to AI assistants sold on seats: a general-purpose agent competes with the model labs' own enterprise products, and its defensibility depends on the integrations and workflow history it accumulates.
+
+Sources: TechStartups, 8 December 2026; Forbes as cited by TechStartups.`,
+  category: "Venture",
+  author: "P. Castellan",
+  size: "xs",
+  source: "seed",
+}
+
+const i212_navi: Article = {
+  slug: "navi-100-million-series-b-elevation-prosus-sachin-bansal-december-2026",
+  title: "Navi Raises $100 Million From Elevation Capital and Prosus as Its Lending Arm Reports Fivefold Profit Growth",
+  teaser: "Sachin Bansal's Bengaluru fintech reported a Series B on 8 December with no valuation disclosed. Its lending unit earned ₹437 crore net in the first half of fiscal 2027, about five times the prior-year figure, per Moneycontrol.",
+  publishedAt: "2026-12-11T07:00:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Navi", "Sachin Bansal", "Series B", "Prosus", "Elevation Capital", "fintech", "UPI", "Round Report"],
+  url: "/articles/navi-100-million-series-b-elevation-prosus-sachin-bansal-december-2026",
+  content: `Navi, the Indian financial-services group founded by Sachin Bansal, has raised $100 million in a Series B co-led by Elevation Capital and Prosus, according to a TechStartups roundup dated 8 December. The valuation was not disclosed. Counting a separate $100 million that Prosus committed in August and that closed in November, institutional financing comes to $200 million; founder capital is excluded.
+
+Navi sells digital loans, insurance, mutual funds and payments on one platform. The company says its payments app handled more than 1.1 billion monthly UPI transactions in September. The profitability evidence is narrower. Moneycontrol reported that Navi Finserv, the lending subsidiary, earned ₹437 crore of net profit in the first half of fiscal 2027, about five times the prior year's. That figure covers the lending arm only, not the group, and the group's consolidated result has not been disclosed.
+
+This is a round for a fintech, not an AI company, and it runs here because it is a growth-stage round above $50 million with an informative investor mix. Prosus is an investor of record in two tranches within four months, which suggests a conviction that does not depend on one headline valuation. The limit is the usual one for Indian consumer lending: profit growth at a lending subsidiary says little about credit quality through a cycle, and Navi has not published loss-rate data in the sources reviewed.
+
+Sources: TechStartups, 8 December 2026; Moneycontrol as cited by TechStartups.`,
+  category: "Venture",
+  author: "P. Castellan",
+  size: "xs",
+  source: "seed",
+}
+
+const i212_branded: Article = {
+  slug: "search-console-branded-query-reclassification-december-5-clicks-impressions-drop-december-2026",
+  title: "Search Console Reclassified Branded Queries on 5 December: Filtered Clicks and Impressions May Fall, Google Says Search Is Unaffected",
+  teaser: "Google's notice, reported by Search Engine Roundtable on 7 December, attributes the change to precision improvements in branded query classification. It is a reporting break, not a ranking change, and it lands the same week Google opened AI-surface data to the API.",
+  publishedAt: "2026-12-11T07:00:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Google Search Console", "branded queries", "SEO reporting", "Google Watch", "attribution", "Search Console API"],
+  url: "/articles/search-console-branded-query-reclassification-december-5-clicks-impressions-drop-december-2026",
+  content: `Google told site owners that, starting on 5 December 2026, the branded-query filter in Search Console reflects what it calls "precision improvements in branded query classification". Search Engine Roundtable's Barry Schwartz reported the notice on 7 December. Google warns that clicks and impressions may be lower when a report is filtered to branded queries. It states that the change is internal to Search Console and does not affect Search itself. An annotation marking the change appeared in the performance report a day after Schwartz first looked.
+
+The practical effect is a break in a time series. Teams that report branded demand as a proxy for awareness, or that use the share of branded clicks to judge the success of campaigns, will see a step down on 5 December that reflects a revised definition, not customer behaviour. Non-branded totals may rise in mirror image, since queries moving out of one bucket move into the other. Google has not published the size of the reclassification, so no correction factor can be derived from public information.
+
+The timing compounds the problem. In the same week Google exposed generative-AI clicks and impressions through the Search Analytics API, with history from 18 May, and ran a spam update from 8 to 9 December. An analyst comparing week-on-week movement now has three simultaneous changes to separate. The sensible practice is to annotate dashboards at 5 December, compare periods on either side only at the unfiltered total, and treat any branded-share trend that crosses the date as provisional until a full month of post-change data exists.
+
+Sources: Search Engine Roundtable, 7 December 2026, citing Google's Search Console notice; Google Search Console documentation.`,
+  category: "MarTech",
+  author: "H. Terekhin",
+  size: "xs",
+  source: "seed",
+}
+
+const i212_seer: Article = {
+  slug: "seer-interactive-15-of-28-publishers-block-ai-bots-robots-txt-december-2026",
+  title: "Seer Interactive Finds 15 of 28 Publishers Block AI Bots, Though the Sample Is Small and Self-Selected",
+  teaser: "Wil Reynolds's 7 December robots.txt check of publishers that mention Seer finds 54 per cent block at least one AI bot, 50 per cent block training bots and none block Googlebot. Search and user-click bots are blocked far less often.",
+  publishedAt: "2026-12-11T07:00:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Seer Interactive", "robots.txt", "AI crawlers", "GPTBot", "publishers", "GEO", "citation visibility"],
+  url: "/articles/seer-interactive-15-of-28-publishers-block-ai-bots-robots-txt-december-2026",
+  content: `Seer Interactive's chief executive, Wil Reynolds, published an analysis on 7 December of the robots.txt files of publishers that mention his firm, checked on that date. Of 28 publishers in the takeaway, 15 (about 54 per cent) block at least one AI bot and 13 block none. Training bots are blocked on 14 sites (50 per cent); search bots on six; user-click bots on five; Googlebot on none. Eight sites, about 29 per cent, block training bots only.
+
+The split matters for visibility. A training block does not prevent a publisher from being retrieved and cited by an AI search product, while a search-bot block can. The mix Seer found, with training blocks common and search blocks rare, suggests most publishers are protecting their archives without opting out of AI referral. Reynolds also found policy rot: Adweek still blocks "anthropic-ai" and "Claude-Web", names Anthropic said in July 2024 were no longer in use.
+
+Treat the figures with care. The list is derived from 124 URLs across 30 domains pulled from a mention export, so it is a sample of Seer's own coverage, not of publishers generally; the post reports 29 files in one place and 28 publishers in another without explaining the gap, and does not list every bot checked. Reynolds cites Growth Memo's finding that sites blocking only GPTBot were cited less in ChatGPT, 3.9 against 5.6 citations per 10,000 answers, a secondhand figure we have not verified. He plans a monthly automated check, which would give the first usable time series.
+
+Sources: Seer Interactive, Wil Reynolds, 7 December 2026; Growth Memo, Press Gazette and HasData as cited by Seer.`,
+  category: "MarTech",
+  author: "H. Terekhin",
+  size: "xs",
+  source: "seed",
+}
+
+const i212_pew: Article = {
+  slug: "pew-research-15-percent-americans-get-news-from-ai-chatbots-at-least-sometimes-december-2026",
+  title: "Pew: 15 Per Cent of Americans Now Get News From AI Chatbots at Least Sometimes, Up From 9 Per Cent, and 57 Per Cent of Them Suspect Errors",
+  teaser: "Pew's survey of 5,166 adults, fielded 24 to 30 August and published 7 December, shows the share who never use chatbots for news falling from 75 to 65 per cent. Only 1 per cent name a chatbot as their preferred news source.",
+  publishedAt: "2026-12-11T07:00:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Pew Research Center", "AI chatbots", "news consumption", "trust", "survey", "publishers", "generative AI"],
+  url: "/articles/pew-research-15-percent-americans-get-news-from-ai-chatbots-at-least-sometimes-december-2026",
+  content: `The Pew Research Center reported on 7 December that 15 per cent of US adults now get news from AI chatbots at least sometimes, up from 9 per cent in 2025. The survey covered 5,166 adults and was fielded from 24 to 30 August 2026. The share who do so often is 3 per cent (2 per cent in 2025), sometimes 12 per cent (7 per cent), rarely 20 per cent (16 per cent). The share who never do fell from 75 to 65 per cent. At-least-sometimes use is therefore up six percentage points, a rise of about two-thirds in relative terms.
+
+Reliance is still shallow: 1 per cent name a chatbot as their preferred way to get news. Trust is mixed. Among those who ever get news this way, 57 per cent say they at least sometimes encounter news they think is inaccurate, 15 per cent say they do so extremely often or often, and 21 per cent are not sure. Some 36 per cent find it difficult to tell what is true, 29 per cent find it easy and 34 per cent are not sure.
+
+Age and education split the answers. Adults aged 18 to 29 are the likeliest to report inaccurate news (64 per cent) and the likeliest to find truth easy to judge (39 per cent). Among those 65 and over the figures are 44 and 14 per cent, with 46 per cent unsure whether judging truth is easy. Degree holders report inaccuracy more often than others, 63 against 53 per cent; there is no significant gap between Republicans and Democrats.
+
+For publishers the lesson is about distribution, not displacement. A one-in-seven audience that uses chatbots for news, and mostly suspects errors, is a reason to ensure that citations are accurate and attributable. Pew's margin of error was not given in the material reviewed.
+
+Sources: Pew Research Center, "The share of Americans who get news from AI chatbots has ticked up since 2025", 7 December 2026.`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "xs",
+  source: "seed",
+}
+
 export const ISSUES: Issue[] = [
+  {
+    number: 212,
+    date: "2026-12-11",
+    label: "Friday, 11 December 2026",
+    lead: i212_lead,
+    secondary: [i212_minimax, i212_wpp],
+    briefs: [
+      i212_viktor,
+      i212_navi,
+      i212_branded,
+      i212_seer,
+      i212_pew,
+    ],
+  },
   {
     number: 211,
     date: "2026-12-10",
