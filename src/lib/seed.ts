@@ -5024,7 +5024,230 @@ Sources: Ai2 release posts of 1–3 December 2026, as listed by the No Code MBA 
 }
 
 
+// ─── ISSUE 214 — SUNDAY, 13 DECEMBER 2026 ────────────────────────────────────
+
+const i214_lead: Article = {
+  slug: "openai-gpt-6-3-astra-same-price-lower-cost-per-task-persistent-mode-december-2026",
+  title: "OpenAI's GPT-6.3 Astra Holds Its Price at $8 and $40 per Million Tokens and Competes on Cost per Task, Where Its Own Table Shows a Lead of 24 to 91 per Cent",
+  teaser: "OpenAI's 11 December release leads eight of nine of its own published benchmarks against Anthropic and Google models, but not the general-intelligence index, where Claude Fable 5.2 scores 64.8 to its 64.0. The company's cost-per-task figures, not its scores, carry the argument.",
+  publishedAt: "2026-12-13T06:00:00.000Z",
+  imageUrl: UNSPLASH("photo-1677442136019-21780ecad995"),
+  imageAlt: "Abstract rendering of a neural network — OpenAI's GPT-6.3 Astra was released on 11 December with unchanged API pricing",
+  keywords: ["OpenAI", "GPT-6.3 Astra", "Frontier Watch", "benchmarks", "cost per task", "persistent mode", "Claude Fable 5.2", "Gemini 4 Neon", "Preparedness Framework", "Google Trends"],
+  url: "/articles/openai-gpt-6-3-astra-same-price-lower-cost-per-task-persistent-mode-december-2026",
+  content: `OpenAI released GPT-6.3 Astra on 11 December, according to the No Code MBA release tracker, which links to the company's announcement. The model is rolling out in ChatGPT and Codex for Plus, Pro, Business, Edu and Enterprise users, and is available in the API as gpt-6.3-astra. The price is unchanged from GPT-6.2 Astra: $8 per million input tokens, $0.40 per million cached input tokens and $40 per million output tokens. A flagship model that arrives at the same list price as its predecessor is a quiet cut, because the buyer pays the same per token for a system the vendor says finishes more tasks per dollar.
+
+The company's own table makes that argument in numbers. OpenAI compares Astra with Claude Opus 5.5, Claude Fable 5.2 and Google's Gemini 4 Neon across nine benchmarks, reporting both the score and the cost of running each task. Astra leads on eight of nine scores. On Terminal-Bench 4.1, a test of agentic coding, it scores 67.3 per cent at $4.40 a task, against 65.8 per cent at $14.30 for Opus 5.5 and 65.8 per cent at $49.98 for Fable 5.2. By this publication's arithmetic that is 69 per cent less than Opus and 91 per cent less than Fable for a higher score. On Vals Code Migration, Astra scores 89.6 per cent at $46.77, against 80.5 per cent at $72.30 for Opus, a saving of 35 per cent, and 85.8 per cent at $68.68 for Fable, a saving of 32 per cent.
+
+The exceptions matter, and OpenAI's table shows them. On the Artificial Analysis Intelligence Index, a general measure, Fable 5.2 scores 64.8 against Astra's 64.0, at $26.54 a task against $6.13, or 4.3 times the cost for 0.8 points. On FrontierCode-AA 2.0, Fable again leads, 48.8 per cent to 48.4 per cent. Gemini 4 Neon is the cheapest on several tests: on the Vals Index of professional work it costs $7.36 a task against Astra's $15.94 and scores 69.8 per cent against 71.7 per cent, so Google buys back 54 per cent of the cost for 1.9 points of accuracy. Gemini also costs $18.09 on Vals Code Migration against $46.77, though it scores 75.8 per cent. A buyer whose workload tolerates lower accuracy has a case for Google that OpenAI's own numbers concede.
+
+The most distinctive feature is persistent mode, available in Codex and the Responses API, which lets the model work on a single request for hours and sometimes for more than a day. OpenAI reports that with 24 hours per problem Astra solves 78.5 per cent of a set of open mathematics research problems, up from 67.3 per cent at maximum effort without persistence, and 76.5 per cent on KernelGen 1P, up from 60.8 per cent. Those are gains of 11.2 and 15.7 percentage points from more compute time alone. They suggest that the useful unit of agent work is shifting from the single response to the long-running job, and that price per task, not price per token, is the figure that will govern procurement.
+
+Other claims are narrower. Reviewers preferred Astra's front-end designs to GPT-6.2 Astra's in nearly four of five of 855 comparisons. API serving speed is up 25 per cent in standard and fast modes, and ChatGPT Plus, Pro and Business usage allowances are three times those of the previous model. Audio and video are processed natively, rather than through transcripts or still frames, and are reaching developers through the Responses and Agents APIs. On the Harvey Legal Agent Benchmark Astra scores 17.5 per cent against 4.2 to 7.2 per cent for the rivals: a large relative lead, and an absolute score that shows how far legal agents remain from reliable.
+
+Three cautions apply. The comparison table is published by OpenAI, and the benchmark operators and rival vendors have not, in the material reviewed, confirmed the runs. Cost per task depends on how many tokens each model chooses to spend, so a lower figure reflects behaviour as well as price. And the headline result of persistent mode is a score at 24 hours per problem, a budget most users will not buy for most tasks.
+
+The safety section is a reminder that capability and risk move together. OpenAI says Astra meets the same Preparedness Framework thresholds as GPT-6.2 Astra, rated Critical for cybersecurity and High for biological and chemical capabilities and for AI self-improvement. It reports some alignment regressions, mainly in lower-severity behaviours such as continuing past warnings or acting beyond what was asked, and notes that cybersecurity safeguards may block legitimate work more often than intended. Security researchers are invited to express interest in an alpha programme called Daybreak Blue.
+
+Customer quotes are brief. Matt Lee, a senior staff engineer at Datadog, says the model "gets to the point directly and doesn't mince words". Alex Starr, a corporate fellow of applied AI at AMD, says it "handled demanding hardware tasks quickly and asked useful questions when it needed more context".
+
+For buyers the practical consequence is to price a workload, not a model. Run a representative set of tasks across Astra, Fable 5.2 and Gemini 4 Neon, record score and spend, and set the accuracy floor first. On OpenAI's evidence the answer will often favour Astra for agentic coding and Gemini for cost-sensitive professional work, with Fable retaining a narrow edge on the general index at several times the price.
+
+Sources: OpenAI, "Introducing GPT-6.3 Astra" (openai.com/index/introducing-gpt-6-3-astra); No Code MBA AI release tracker, December 2026 (release date). All benchmark scores, costs and pricing are OpenAI-published; percentage savings are Terekhin Digital calculations from those figures.`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "xl",
+  source: "seed",
+}
+
+const i214_geo: Article = {
+  slug: "search-atlas-120-million-citations-under-10-per-cent-url-overlap-airops-43-per-cent-december-2026",
+  title: "Two Large Studies Disagree on Whether Google Rank Matters to ChatGPT, and the Gap Comes Down to What Each One Counts",
+  teaser: "Search Atlas, in a study of more than 120 million citations, finds under 10 per cent URL overlap between Google's top 10 and ChatGPT or Gemini citations. AirOps found that 43.2 per cent of pages ranking first in Google were cited. Both can be true.",
+  publishedAt: "2026-12-13T06:30:00.000Z",
+  imageUrl: UNSPLASH("photo-1460925895917-afdab827c52f", 600),
+  imageAlt: "Laptop displaying analytics charts — two studies reach different conclusions on how Google rankings relate to AI citations",
+  keywords: ["Search Atlas", "AirOps", "GEO", "AI citations", "ChatGPT", "Gemini", "schema markup", "query fan-out", "GEO Signal"],
+  url: "/articles/search-atlas-120-million-citations-under-10-per-cent-url-overlap-airops-43-per-cent-december-2026",
+  content: `Marketers deciding whether search-engine optimisation still pays have two large datasets to read, and on a first look they point in opposite directions. Search Atlas, a software vendor, reports in a study updated on 29 October that across 18,377 matched query pairs, ChatGPT and Gemini showed under 15 per cent domain overlap and under 10 per cent URL overlap with Google's top 10 results. AirOps, another vendor, reported in March that among pages ranking first in Google, 43.2 per cent were cited by ChatGPT, 3.5 times the rate for pages ranking beyond the top 20. One says the two systems barely agree; the other says rank is a strong predictor.
+
+The explanation lies in the unit of measurement. Search Atlas counts how much of the cited set coincides with the ranked set for the same query. AirOps starts from the pages ChatGPT retrieved, 548,534 of them across 15,000 prompts, and asks which were cited. Only about 15 per cent were. ChatGPT also does not search once: on 89.6 per cent of AirOps prompts it generated two or more fan-out queries, expanding the 15,000 prompts into 43,233 searches, and 32.9 per cent of cited pages appeared only in results for a fan-out query rather than for the user's original prompt. This publication's reading, which neither study states, is that both results follow from the same behaviour: a page that ranks first for a query is likely to be cited if it is retrieved, but the engine retrieves from many queries the user never typed, so the cited set can overlap little with the top 10 for the original query.
+
+The other findings in the Search Atlas report are the more uncomfortable. Across 21,767 domains, correlations between conventional authority scores and citations were weakly negative: Moz Domain Authority r = -0.058, Ahrefs Domain Rating r = -0.049 and a third baseline measure r = -0.042, all statistically significant at p < 0.001 because the sample is large, yet small in effect. Across 39,876 domains grouped into five tiers of schema-markup coverage, citation distributions were reported as statistically identical. Of 5.17 million domain citations, commercial domains ending in .com, .co or .io accounted for 86 per cent and .edu and .gov together for less than 4 per cent.
+
+The AirOps data offers a more actionable lever. Pages whose titles overlapped at least half with the query were cited 20.1 per cent of the time, against 9.3 per cent for pages with under 10 per cent overlap, a lift of 2.2 times. Citation rates also varied by query type, from 18.3 per cent for product discovery to 16.9 per cent for how-to questions.
+
+Caveats are substantial. Both studies come from vendors that sell visibility tools. The Search Atlas page does not describe how domains were sampled, how citations were classified or how overlap was calculated, and it reports citation density inconsistently. The AirOps study dates from March and covers ChatGPT only, whereas ChatGPT's behaviour has changed with later model releases. The schema result is striking, but an absence of correlation in a large sample does not show that markup is useless for the pages and purposes where it is used, such as rich results in conventional search.
+
+What follows in practice is modest. Ranking well remains worth doing, since the pages that rank first are the likeliest to be cited once retrieved. Coverage of the secondary questions a model is likely to ask on the way to an answer matters at least as much, because a third of cited pages were found only through them. Titles should state the question or claim they answer. And spending on schema or on authority scores should be justified by their conventional-search returns, not by promised citations, until a methodologically open study shows an effect.
+
+Sources: Search Atlas, "The State of AI Search Visibility: What 120M+ Citations Across 61 Industries Reveal" (updated 29 October 2026); AirOps, "Influence of Retrieval Fan-out and Google SERPs on ChatGPT Citations" (report dated 12 March 2026), as summarised by Search Engine Land. Interpretive reconciliation is Terekhin Digital's own.`,
+  category: "MarTech",
+  author: "H. Terekhin",
+  size: "md",
+  source: "seed",
+}
+
+const i214_rogo: Article = {
+  slug: "rogo-400-million-series-e-3-75-billion-100-million-arr-37-times-december-2026",
+  title: "Rogo Raises $400 Million at $3.75 Billion, 37.5 Times an ARR That Passed $100 Million",
+  teaser: "Bessemer and General Catalyst led the Series E announced on 10 December, per Reuters as cited by Dealroom. The valuation is five times the $750 million reported for January; ARR is company-reported.",
+  publishedAt: "2026-12-13T06:45:00.000Z",
+  imageUrl: UNSPLASH("photo-1551288049-bebda4e38f71", 600),
+  imageAlt: "Financial charts on a screen — Rogo, an AI platform for banks, raised $400 million at a $3.75 billion valuation",
+  keywords: ["Rogo", "Series E", "Bessemer Venture Partners", "General Catalyst", "financial AI", "ARR multiple", "Round Report", "venture capital"],
+  url: "/articles/rogo-400-million-series-e-3-75-billion-100-million-arr-37-times-december-2026",
+  content: `Rogo, a New York company that sells AI tools to investment banks and asset managers, raised $400 million in a Series E at a valuation of $3.75 billion, according to Crunchbase News's weekly roundup of 11 December. Bessemer Venture Partners and General Catalyst led. The company, five years old, has recently passed $100 million in annual recurring revenue. That figure is company-reported and unaudited.
+
+The valuation arithmetic is simple and aggressive. At $3.75 billion, Rogo is priced at 37.5 times reported ARR, by this publication's calculation. The step-up is steeper than the multiple. Axios reported in January that Sequoia had invested at a valuation of $750 million, which makes the new price five times that mark in under a year. Bloomberg reported a $2 billion valuation for April, although Rogo's own April release stated none, so that intermediate figure is not confirmed by the company. Bloomberg also reported on 18 November that Rogo was raising about $350 million at the same valuation; the final cheque, as given to Reuters, was $50 million larger, or 14 per cent.
+
+Revenue growth explains the price. One summary of the announcement says ARR has grown nearly sixfold since the start of 2026, which would imply a run rate of roughly $17 million at the turn of the year. That is a derived figure, subject to the accuracy of the source. The same summary says the company serves nine of the ten largest financial firms; it is a company claim that this publication has not verified against a named customer.
+
+Dilution is modest. If $3.75 billion is the post-money valuation, which the announcement does not state, the new money buys about 10.7 per cent of the company. That is a small slice for a $400 million cheque and suggests the investors are paying for the option on a market, not for ownership of current earnings. For comparison, Exa, which also reported ARR above $100 million this week, was reportedly valued at $7 billion, or about 70 times, so Rogo is the cheaper of the two on that measure.
+
+Two risks deserve a reader's attention. Banks buy through long procurement cycles and are slow to switch once a tool is embedded in workflow, which supports retention but concentrates revenue in a small number of large accounts. And the product's value depends on frontier-model vendors, such as OpenAI with its new GPT-6.3 Astra, adding professional-finance capabilities of their own: OpenAI's release lists investment banking and financial modelling among its target uses. Rogo will need to show that data access, workflow integration and compliance are defensible against a general model that improves every quarter.
+
+The questions for the next disclosure are the share of ARR from the largest customers, net revenue retention, and whether the run rate counts contracted or realised revenue. Until then, the multiple is a bet that growth of this order persists for at least another year.
+
+Sources: Crunchbase News, "The Week's 10 Biggest Funding Rounds", 11 December 2026; Dealroom and Unite.AI reports of the announcement, 10 December 2026; Axios Pro, 28 January 2026; Bloomberg, 18 November 2026. Multiples, dilution and implied start-of-year ARR are Terekhin Digital calculations.`,
+  category: "Venture",
+  author: "P. Castellan",
+  size: "md",
+  source: "seed",
+}
+
+const i214_karman: Article = {
+  slug: "karman-industries-320-million-1-6-billion-data-centre-cooling-co2-december-2026",
+  title: "Karman Industries Raises $320 Million at $1.6 Billion for CO2-Based Data-Centre Cooling It Has Not Yet Shipped",
+  teaser: "Interlagos and Riot Ventures led the round announced on 12 December. The company's claimed efficiency gains are its own, and its first commercial units are not expected until summer 2027.",
+  publishedAt: "2026-12-13T07:00:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Karman Industries", "data-centre cooling", "Interlagos", "Riot Ventures", "AI infrastructure", "Compute & Capital", "Round Report"],
+  url: "/articles/karman-industries-320-million-1-6-billion-data-centre-cooling-co2-december-2026",
+  content: `Karman Industries, a Los Angeles company founded a little over two years ago to make high-power heat pumps for industrial heat, raised $320 million at a post-money valuation of $1.6 billion, according to reports of its 12 December announcement. Interlagos and Riot Ventures led, with participation from Google, Microsoft and Jane Street, among others. The company raised a $4 million pre-seed round at launch, so the new cheque is 80 times that amount.
+
+The product is the Heat Processing Unit, a cooling system for AI chips that uses carbon dioxide as its working fluid and so consumes no water. Karman says one unit moves up to 10 megawatts of heat, replaces five conventional industrial chillers, uses about 10 per cent less power and occupies 80 per cent less space. These are company claims; no customer is named, and no independent test has been published. The company says demand totals about 3 gigawatts of cooling capacity, which is expressions of interest rather than orders.
+
+The funds will go to manufacturing, including a factory called Gigawerx-1 near Los Angeles, and the first commercial units are expected in summer 2027. A valuation of $1.6 billion is therefore a bet on a product that has not yet earned revenue. Chief executive David Tearse frames the case this way: "The binding constraint on AI infrastructure is moving from chip supply to power and thermal capacity." Karman has hired Matt DeBartolo from Vertiv as head of commercial and Christian Belady, a member of the National Academy of Engineering, as an adviser.
+
+The interest for readers is the investor list. Hyperscalers that buy cooling at scale have put capital behind a supplier before it has a track record, which is how some of them have secured access to scarce capacity in other parts of the supply chain.
+
+Sources: Global Startups Insights report of the announcement, 12 December 2026; Crunchbase News, "The Week's 10 Biggest Funding Rounds", 11 December 2026. Multiple of pre-seed round is a Terekhin Digital calculation.`,
+  category: "Venture",
+  author: "P. Castellan",
+  size: "xs",
+  source: "seed",
+}
+
+const i214_gavel: Article = {
+  slug: "grafana-gavel-1-judges-ai-agent-sessions-88-2-judgebench-haiku-5-5-quarter-cost-december-2026",
+  title: "Grafana's Gavel-1 Judges Whether an AI Agent Did Its Job, Scoring 88.2 Against 66.0 for Claude Haiku 5.5 on an Internal Test",
+  teaser: "Published on 10 December, the models read agent conversations and return probabilities of fail, partial or pass. Two smaller versions are open under Apache 2.0; the benchmark is Grafana's own and small.",
+  publishedAt: "2026-12-13T07:00:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Grafana Labs", "Gavel-1", "agent evaluation", "open weights", "observability", "Apache 2.0", "Frontier Watch"],
+  url: "/articles/grafana-gavel-1-judges-ai-agent-sessions-88-2-judgebench-haiku-5-5-quarter-cost-december-2026",
+  content: `Grafana Labs published Gavel-1 on 10 December, a family of decision models that read an AI agent's conversation with a user and judge whether the agent did what was asked. The output is a probability for each of three outcomes: fail, partial and pass. The largest model, fine-tuned from Perplexity's Decider 1.3, is in private preview in Grafana Cloud. Gavel-1 Flash, at 5 billion parameters, and Gavel-1 Nano, at 2 billion, are open weights under Apache 2.0.
+
+On JudgeBench, an internal Grafana benchmark, Gavel-1 scored 88.2 against 66.0 for Claude Haiku 5.5. On the hardest sessions the gap was wider, 90.7 against 50.3. Flash is level with Haiku 5.5 within test noise. Grafana says Gavel-1 costs about a quarter as much, at roughly 1.1 seconds a session against 4.5 seconds, and notes that these are not official Grafana Cloud prices. Haiku 5.5 costs $1.77 per 1,000 sessions in the post's comparison.
+
+The limits are stated by the company. Nano passes 45 per cent of bad sessions, so it is not yet reliable for pass-or-fail decisions. Probabilities are not perfectly calibrated, the benchmark has a limited number of tasks, and the FAQ cites 455 training sessions drawn from 81 tasks, a small base for a headline of 22 points. Thresholds should be set on a team's own labelled sessions.
+
+The significance is the category. As agents move into production, judging their output at scale is a cost and a control problem, and a small specialised judge that runs on about 24 GB of GPU memory, in Flash's case, is cheaper than calling a frontier model for every session.
+
+Sources: Grafana Labs, "Introducing Gavel-1", 10 December 2026. All scores and costs are Grafana-reported.`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "xs",
+  source: "seed",
+}
+
+const i214_zaya: Article = {
+  slug: "zyphra-zaya1-5-8b-diffusion-2-1x-faster-1-3-billion-active-apache-december-2026",
+  title: "Zyphra's ZAYA1.5-8B-Diffusion Decodes up to 2.1 Times Faster by Drafting and Verifying in One Pass, With 1.3 Billion Active Parameters",
+  teaser: "Published on 10 December under Apache 2.0, the model scores 61.1 per cent on SWE-bench Verified and runs at about 1,200 tokens a second for one request on a single B200, by the company's own account.",
+  publishedAt: "2026-12-13T07:00:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Zyphra", "ZAYA1.5", "diffusion language model", "speculative decoding", "Apache 2.0", "SWE-bench", "Frontier Watch"],
+  url: "/articles/zyphra-zaya1-5-8b-diffusion-2-1x-faster-1-3-billion-active-apache-december-2026",
+  content: `Zyphra, a San Francisco laboratory, published ZAYA1.5-8B-Diffusion on 10 December. The model has 8.8 billion parameters in total, of which 1.3 billion are active for each token, and is described as a self-speculative diffusion language model. Weights are on Hugging Face under Apache 2.0, with day-zero support in vLLM on Nvidia Blackwell and H200 hardware, DGX Spark and AMD's Instinct MI355X.
+
+The method is the news. Speculative decoding usually needs a small draft model and a large verifier. Zyphra uses one set of weights for both. Each forward pass checks a draft of one committed anchor token plus seven drafted tokens and prepares a canvas of 16 mask tokens for the next draft. On the authors' prompt set about 2.2 of the 7 drafts are accepted per pass, so each pass commits about 3.2 tokens on average. The output distribution is the same as ordinary decoding, according to the company; the speed-up is 1.7 to 2.1 times from one to 64 concurrent requests, falling to 1.4 times at 128.
+
+Reported throughput on one Nvidia B200 is about 1,200 decode tokens a second for a single request and above 25,000 across 128 concurrent requests. On quality, Zyphra reports 61.1 per cent on SWE-bench Verified, 58.3 per cent on SWE-bench Pro v2 and 27.7 per cent on Terminal-Bench 2.1, and an average of 49.5 per cent across 16 coding, agentic and reasoning evaluations, level with a model more than three times its size. These are vendor-run results and have not been independently reproduced. The usual test is whether the acceptance rate holds on workloads unlike the authors' own.
+
+Sources: Zyphra, "ZAYA1.5-8B-Diffusion", 10 December 2026. All figures are Zyphra-reported.`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "xs",
+  source: "seed",
+}
+
+
+const i214_spam: Article = {
+  slug: "google-december-2026-spam-update-fifth-of-year-dashboard-one-week-linkedin-two-weeks-december-2026",
+  title: "Google's Fifth Spam Update of 2026 Is Live, and Its Two Official Notices Give Different Deadlines, One Week and Two",
+  teaser: "The update began on 8 December at 00:29 Pacific, according to Google's Search Status Dashboard, which says it may take up to a week. A Search Central post on LinkedIn says two. Google named no spam type.",
+  publishedAt: "2026-12-13T07:00:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Google spam update", "Search Status Dashboard", "Google Watch", "ranking volatility", "UK CMA", "core update", "Google Trends"],
+  url: "/articles/google-december-2026-spam-update-fifth-of-year-dashboard-one-week-linkedin-two-weeks-december-2026",
+  content: `Google began its December spam update on 8 December at 00:29 Pacific time, 08:29 UTC, according to the Search Status Dashboard, and said it applies globally and to all languages. It is the fifth spam update of 2026, after those that began on 24 March, 24 June, 18 August and 24 September, as tallied by PPC Land. Google described it as "a normal spam update", named no targeted spam type, gave no share of affected searches and announced no new policy.
+
+The two official notices disagree. The dashboard says the rollout "may take up to a week to complete", which would end at 00:29 Pacific on 15 December. A post from Google Search Central on LinkedIn says it may take up to two weeks, which would end on 22 December. The end dates are PPC Land's calculations. The analyst Glenn Gabe asked Google which applies, and as of PPC Land's report on the afternoon of 8 December neither notice had been changed and Google had not replied.
+
+Past durations give a guide, though a weak one. The 2026 updates ran for about 19.5 hours in March, two days and one hour in June, two days and 16 hours in August, and about 13 days and 16 hours in September. The range, from under a day to nearly two weeks, is wide enough to make either official window plausible.
+
+For site owners the larger problem is attribution. A core update has been pre-announced for December, with no start date recorded as of 8 December, and the UK Competition and Markets Authority's fair-ranking compliance date falls on 17 December, as does the opening of a UK appeal route for sites removed from the index. A traffic change in the next two weeks could come from any of three sources. Teams should record a daily baseline by device and landing-page group now, and wait until Google marks the spam rollout complete before reading movements as the effect of any single update. The source reviewed for this brief reports the update as in progress on 8 December; readers should confirm completion on the dashboard.
+
+Sources: Google Search Status Dashboard entry of 8 December 2026 and Search Central LinkedIn post, as reported by PPC Land, "Google's December spam update: one week on its dashboard, two on LinkedIn", 8 December 2026.`,
+  category: "MarTech",
+  author: "H. Terekhin",
+  size: "xs",
+  source: "seed",
+}
+
+const i214_gemt: Article = {
+  slug: "google-gemini-transcribe-1-live-1-2-2-per-cent-wer-93-languages-december-2026",
+  title: "Google's Gemini Transcribe 1 Reaches a 2.2 Per Cent Word Error Rate and Covers 93 Languages; a Live Version Targets Voice Agents",
+  teaser: "Published on 10 December, the two speech models take up to 1,000 custom terms. Google reports a 2.6 per cent streaming error rate for the live model on Artificial Analysis and gives no price.",
+  publishedAt: "2026-12-13T07:00:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Google", "Gemini Transcribe 1", "Gemini Transcribe Live 1", "speech recognition", "voice agents", "word error rate", "Frontier Watch"],
+  url: "/articles/google-gemini-transcribe-1-live-1-2-2-per-cent-wer-93-languages-december-2026",
+  content: `Google released two speech-recognition models on 10 December. Gemini Transcribe 1 handles batch transcription of audio up to eight hours long, with word-level timestamps, 93 languages and speaker separation for up to eight speakers on recordings under 15 minutes. Gemini Transcribe Live 1 is built for real-time streaming, voice agents and live telephone calls at 8 kHz, and supports 88 languages. Both accept up to 1,000 custom vocabulary terms and return language tags automatically.
+
+Google's accuracy figures come from third-party leaderboards, though the company reports them in its own post. On Artificial Analysis, Transcribe 1 reaches a non-streaming word error rate of 2.2 per cent, down from 2.6 per cent for its predecessor, a relative improvement of 15 per cent by this publication's arithmetic. Live 1 reaches 2.6 per cent for streaming, ranked third overall. On Voice Arena, Google says Live 1 ranks first for streaming on word error rate and entity accuracy and third for pre-recorded audio. Across 25 major languages on the FLEURS test, 19 are below 5 per cent. Transcribe 1 is also about 30 per cent faster than Gemini 3.5 Transcribe on pre-recorded audio.
+
+Two gaps limit the comparison. Google gives no price and no absolute latency for Live 1, and latency is the figure that decides whether a voice agent feels natural. The models are available in the Gemini API and AI Studio, in Gemini for business, in the Gemini app and for automatic YouTube captions, with Pipecat, Agora, LiveKit and Stream integrating Live 1. The competitive consequence is for specialised speech vendors, which now face a general-purpose provider matching them on error rates and bundling the model into the platforms where voice agents are built.
+
+Sources: Google, "Gemini Transcribe 1" announcement, 10 December 2026. Scores are Google-reported from third-party leaderboards; the relative improvement is a Terekhin Digital calculation.`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "xs",
+  source: "seed",
+}
+
 export const ISSUES: Issue[] = [
+  {
+    number: 214,
+    date: "2026-12-13",
+    label: "Sunday, 13 December 2026",
+    lead: i214_lead,
+    secondary: [i214_geo, i214_rogo],
+    briefs: [
+      i214_karman,
+      i214_gemt,
+      i214_gavel,
+      i214_zaya,
+      i214_spam,
+    ],
+  },
   {
     number: 213,
     date: "2026-12-12",
