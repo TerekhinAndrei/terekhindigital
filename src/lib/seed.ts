@@ -5233,7 +5233,235 @@ Sources: Google, "Gemini Transcribe 1" announcement, 10 December 2026. Scores ar
   source: "seed",
 }
 
+// ─── ISSUE 215 — MONDAY, 14 DECEMBER 2026 ────────────────────────────────────
+
+const i215_lead: Article = {
+  slug: "nscale-pauses-69-billion-monarch-campus-anthropic-44-6-billion-contract-financing-december-2026",
+  title: "Nscale Pauses Its $69 Billion West Virginia Campus, and Anthropic's $44.6 Billion Contract Now Depends on Financing That Has Not Closed",
+  teaser: "Nscale told the market on 9 December that it is winding down work at its 8-gigawatt Monarch campus until project financing closes, which it expects in the first quarter of 2027. Nvidia's own delayed filing, published the same day, warned that neocloud partners face delays in capital raising.",
+  publishedAt: "2026-12-14T06:00:00.000Z",
+  imageUrl: UNSPLASH("photo-1558494949-ef010cbdcc31"),
+  imageAlt: "Rows of server racks in a data centre — Nscale has paused construction of its Monarch Compute Campus in West Virginia",
+  keywords: ["Nscale", "Monarch Compute Campus", "Anthropic", "Nvidia", "neocloud", "data centre", "project finance", "Compute & Capital", "West Virginia"],
+  url: "/articles/nscale-pauses-69-billion-monarch-campus-anthropic-44-6-billion-contract-financing-december-2026",
+  content: `Nscale, the British AI-infrastructure company backed by Nvidia, has begun what it calls a "managed ramp-down of work" at its Monarch Compute Campus in Mason County, West Virginia. The company's statement, issued on 9 December and reported by TechCrunch on 10 December and Construction Dive on 11 December, gives the reason plainly: "full financing for Monarch is not yet secured", and "current market conditions are causing it to take more time" to close. Nscale says it expects project financing to close in the first quarter of 2027 and that construction will resume and accelerate once it does. The pause is the first visible failure of a financing plan for one of the largest announced AI campuses in the United States, and its customer is Anthropic.
+
+The scale of the project explains the attention. Monarch is described by Construction Dive as a $69 billion investment on about 2,250 acres, with first-phase capacity of roughly 1.38 gigawatts and a potential total above 8 gigawatts across later phases. The campus is designed to generate its own power on site rather than draw on the public grid. On those figures the campus implies about $8.6 billion of investment per gigawatt of eventual capacity, a Terekhin Digital calculation, and the first phase is about 17 per cent of the full design. Little of that has been built; the financing that would pay for the rest has not arrived.
+
+The contract at the centre of it is Anthropic's. According to a 12 November filing with the Securities and Exchange Commission, cited by Construction Dive, Nscale agreed in August to provide Anthropic with dedicated compute capacity at Monarch for about $44.6 billion. Anthropic has said it would spend up to $45 billion on Nvidia chips hosted at the campus, according to TechCrunch, which adds that Nscale was due to supply about a third of Monarch's initial 1.38 gigawatts, or roughly 0.46 gigawatts. The contract is thus equal to about 65 per cent of the headline campus investment, although the two figures measure different things, a lease value and a construction budget, and should not be read as a ratio of cost to revenue.
+
+The filing contains the provision that matters most for the next quarter. Construction Dive reports that if Nscale fails to deliver any tranche of capacity within a set period after its expected delivery date, Anthropic may terminate that tranche without liability. The filing does not, in the reporting reviewed, state the length of the grace period. A pause that runs into 2027 therefore does not end the contract, but it starts a clock on each tranche whose delivery date falls inside it. Neither Nscale nor Anthropic has said publicly which tranches are exposed, and Construction Dive's article carries no response from Anthropic.
+
+Nscale's position is firm in tone. It says it has "invested substantially" in Monarch, that the project "progressed at an accelerated pace", and that it intends to move forward next year. It has also denied reports that it is selling the site: "Recent reports suggesting that Nscale is selling the Monarch Compute Campus in West Virginia are false." Work is pausing in stages, with critical crews staying for safety and compliance, and a holiday shutdown was already planned, so the practical stoppage before January is smaller than the headline suggests. TechCrunch notes that the pause now looks likely to extend into 2027.
+
+The financing gap has a visible source. Construction Dive, citing Bloomberg, reports that Nscale has struggled to line up capital it expected from Nvidia, and TechCrunch reports that the company has delayed an initial public offering it had reportedly planned for November. Nvidia has a reputation for acting as a backstop to the sector: TechCrunch says it has reportedly committed more than $40 billion in equity investments in other AI companies this year and has offered to support resale prices for its GPUs if a data-centre owner fails. That backstop looks less certain now. In its delayed quarterly report, filed on 9 December, Nvidia said its neocloud partners "have experienced, and may continue to experience, delays or changes in planned capital raising", language that appears in no earlier filing in this publication's coverage. The same filing carried disclosures about Nvidia's own internal controls, covered separately in today's issue.
+
+Markets read the two documents together. Reports put the falls in shares of CoreWeave, Nebius and Iren at between roughly 2 and 4 per cent when trading opened after the news, with variation between sources, and Aker, an Nscale backer, fell about 5 per cent in premarket trading according to Reuters as relayed by The Standard. These are small moves against the sums involved, which suggests that investors regard Monarch as a delay, not a default.
+
+What changes in practice is the sequence of events a buyer of AI capacity should now watch. First, whether financing closes in the first quarter, as Nscale says. Second, whether Anthropic exercises any tranche termination right, or instead renegotiates dates. Third, whether Nvidia's willingness to guarantee or invest in neocloud projects narrows, given the warning in its own filing. A multi-gigawatt campus cannot be financed on a customer contract alone; lenders need to see both a creditworthy tenant and a supplier whose own balance sheet will stand behind it. In December, one of those two supports was visibly under strain.
+
+The wider lesson is about the unit of risk. The industry has priced AI capacity in gigawatts and in contracts of tens of billions of dollars, but the constraint in Mason County is not demand or chips. It is the schedule on which debt and equity arrive. Anyone whose own capacity plans depend on a neocloud delivering to date should ask for the delivery schedule, the termination terms and the financing status of the site, in that order.
+
+Sources: Nscale statement of 9 December as reported by TechCrunch (10 December 2026) and Construction Dive (11 December 2026); Nscale 12 November 2026 SEC filing as cited by Construction Dive; Nvidia quarterly report filed 9 December 2026, as quoted by TechCrunch; market moves per Reuters via The Standard and other reports, which differ by source. Per-gigawatt figures, phase share and contract-to-campus ratio are Terekhin Digital calculations.`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "xl",
+  source: "seed",
+}
+
+const i215_nvidia: Article = {
+  slug: "nvidia-delayed-10-q-material-weaknesses-pwc-no-longer-relied-upon-customer-concentration-december-2026",
+  title: "Nvidia's Delayed Filing Withdraws Reliance on Its Auditor's Controls Opinion, Yet Shows Its Top Five US Customers Falling to 76 Per Cent of US Sales",
+  teaser: "Nvidia filed its quarterly report on 9 December after missing the deadline for the first time since 2006. CNBC's reading of the filing finds no restatement, three government investigations and a customer base that is slowly widening.",
+  publishedAt: "2026-12-14T06:30:00.000Z",
+  imageUrl: UNSPLASH("photo-1518770660439-4636190af475", 600),
+  imageAlt: "Close-up of a circuit board — Nvidia filed its delayed quarterly report on 9 December 2026",
+  keywords: ["Nvidia", "10-Q", "material weakness", "PwC", "customer concentration", "SEC", "Megaspeed", "Compute & Capital", "AI infrastructure"],
+  url: "/articles/nvidia-delayed-10-q-material-weaknesses-pwc-no-longer-relied-upon-customer-concentration-december-2026",
+  content: `Nvidia filed its quarterly report for the period ended 25 October on 9 December, five days after notifying the Securities and Exchange Commission that it could not meet the deadline. According to CNBC, it was the first time the company had missed a quarterly filing date since September 2006. The delay was tied to material weaknesses in internal control over financial reporting, which Nvidia attributes to senior management not reporting relationships as its code of conduct requires. The company says the weaknesses did not cause a misstatement of any previously issued financial statements, and no restatement has been reported.
+
+The most unusual sentence concerns the auditor. CFO Dive reported that Nvidia said PwC's report on internal control, included in the 2026 annual report, "should no longer be relied upon". CNBC describes the same disclosure as investors no longer being able to rely on the auditor's conclusions in the annual report. The opinion on the financial statements themselves is not described as withdrawn, and Nvidia says it has begun implementing measures to remediate the weaknesses. Remediation takes time, and a company of this size does not often have to say so in a periodic filing; Jack Castonguay of Hofstra University told CFO Dive that "companies of this size functionally never delay their filings".
+
+The filing also lists official scrutiny. It says the SEC, the Department of Justice and the Commerce Department are investigating, together with several state authorities. The inquiries concern what the filing calls matters related to Megaspeed and other issues, including board decisions, customer ties and export-control compliance. Nvidia says it "cannot estimate a reasonably possible loss or range of loss, given the early stage of this matter and uncertainties". The company has not quantified any exposure, and none should be assumed.
+
+The commercial disclosures are more informative than the governance ones for anyone who sells to, or competes with, the AI-infrastructure supply chain. CNBC's summary of the regional table shows China including Hong Kong, together with Taiwan, at $41.35 billion, or 36 per cent of sales, and the United States at $72.9 billion, the largest single market. In Taiwan the top five direct customers account for 91 per cent of regional revenue. In the United States the top five direct customers account for 76 per cent of regional revenue, down from 85 per cent a year earlier. That is a fall of nine percentage points in concentration, though three-quarters of the largest market still rests on five buyers.
+
+The filing also adds language on Nvidia's efforts to support customers and the wider AI ecosystem, and it says investor concerns about the sustainability of AI-infrastructure spending "may persist or intensify". CNBC reports no dollar figures for these support commitments. TechCrunch, separately, quotes the filing as warning that neocloud partners "have experienced, and may continue to experience, delays or changes in planned capital raising", a sentence that bears directly on the Nscale pause reported in today's lead.
+
+Investors have not been indifferent. CNBC puts the fall in Nvidia's shares at 44 per cent since the record reached in October. The same article reports, citing a person familiar with the matter, a previously unrealised gain of $12.7 billion on Nvidia's stake in Anthropic, a figure the company has not confirmed on the record. The governance measures announced alongside the filing include equity awards of $15 million each to four senior executives, according to CNBC.
+
+For readers, the useful distinction is between what the filing changes and what it leaves alone. It does not change reported revenue, which Nvidia says is unaffected. It does change the weight that auditors, lenders and customers will put on management assurances while remediation continues, and it does so at a moment when the company is a financial backstop for smaller infrastructure firms. If lenders to neoclouds treat Nvidia's guarantees as less certain than before, the cost of capital for projects such as Monarch rises, which is the channel through which a controls problem in Santa Clara reaches a construction site in West Virginia.
+
+Sources: CNBC, "Nvidia files delayed 10-Q" (9-10 December 2026); CFO Dive, "Nvidia discloses material weaknesses, delays 10-Q" (7 December 2026); TechCrunch (10 December 2026). Regional figures are as summarised by CNBC from the filing; the percentage-point change is a Terekhin Digital calculation.`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "md",
+  source: "seed",
+}
+
+const i215_chatgpt: Article = {
+  slug: "marketing-science-chatgpt-referrals-0-2-per-cent-sessions-200-times-smaller-than-google-organic-december-2026",
+  title: "A Peer-Reviewed Study of 973 Retail Sites Puts ChatGPT at 0.07 Per Cent of Sessions, 200 Times Smaller Than Google Organic, Yet Ahead of Paid Social on Conversion",
+  teaser: "Kaiser and Schulze's paper in Marketing Science, built on 10.51 billion sessions, finds ChatGPT referrals convert better than paid social and worse than every other traditional channel. The data end in August 2025, before ChatGPT carried ads.",
+  publishedAt: "2026-12-14T07:00:00.000Z",
+  imageUrl: UNSPLASH("photo-1460925895917-afdab827c52f", 600),
+  imageAlt: "Laptop showing analytics dashboards — a Marketing Science paper measures ChatGPT referral traffic against other channels",
+  keywords: ["ChatGPT", "referral traffic", "Marketing Science", "Grips Intelligence", "conversion rate", "revenue per session", "attribution", "GEO Signal", "Attribution Desk"],
+  url: "/articles/marketing-science-chatgpt-referrals-0-2-per-cent-sessions-200-times-smaller-than-google-organic-december-2026",
+  content: `A paper in Marketing Science measures what ChatGPT referrals are worth to online retailers, and the answer is smaller than the attention they attract. Maximilian Kaiser and Christian Schulze, the latter an associate professor of marketing at Frankfurt School of Finance and Management, analyse first-party commerce data from Grips Intelligence in "Marketing Science" 45(4), pages 699 to 715, DOI 10.1287/mksc.2025.0489. The numbers below are taken from a published summary of the paper; the authors' own tables should be consulted before they are cited.
+
+The sample is large. Over twelve months from 28 July 2024 to 2 August 2025 it covers 973 websites, 10.51 billion sessions, $20.60 billion of revenue and 164.88 million transactions, of which 50,251 came from ChatGPT referrals. The main regression uses the six months from 2 February to 2 August 2025: 6.01 billion sessions, $11.49 billion of revenue and 92.83 million transactions. In that window ChatGPT referred 4.15 million sessions that produced 44,437 transactions and about $6.1 million of revenue.
+
+Scale is the first finding. ChatGPT accounts for under 0.2 per cent of observed sessions, and the paper puts it at about 200 times smaller than Google organic traffic. On the summarised figures, 4.15 million of 6.01 billion sessions is 0.07 per cent, and Google organic at 1.43 billion sessions is about 345 times the ChatGPT count, so the paper's 200 times is, if anything, conservative on these totals. Both are Terekhin Digital calculations, and the difference may reflect how the authors define the comparison group.
+
+Value per visit is the second. Dividing the summarised revenue by sessions gives roughly $1.47 per ChatGPT session, against $1.82 for Google organic, $2.09 for paid search and $2.13 for direct traffic, on 1.43 billion, 1.53 billion and 1.27 billion sessions respectively. These revenue-per-session figures are not stated by the authors and are Terekhin Digital calculations from the totals on the summary page. They place ChatGPT about 19 per cent below organic search and about 31 per cent below paid search on this basis.
+
+The authors' own comparisons concern conversion. Paid-social visitors were estimated to have 53 per cent lower conversion likelihood than ChatGPT-referred visitors. Organic-search visitors were estimated to be 13 per cent more likely to convert, and affiliate visitors 86 per cent more likely. In the authors' summary, ChatGPT's conversion rate generally exceeded paid social but trailed the remaining traditional channels. Average order value is more mixed: only four of eight channel differences were statistically significant in the main model, and affiliate orders were about $24.70 larger than ChatGPT-referred orders.
+
+Two limits qualify any use of the paper. The data end on 2 August 2025, before ChatGPT began carrying advertising and before shopping links were built into answers, both of which could change the traffic mix and the intent of the visitor. And the summary reports that ChatGPT referral conversion and revenue per session improved over the twelve months while average order value declined, so a snapshot from the middle of the window understates the direction of travel. Schulze's conclusion is conditional in the same way: the system "will need to improve either in terms of performance (in particular, RPS) and/or in terms of size".
+
+For marketers the practical reading is about attribution, not enthusiasm. A channel at 0.07 per cent of sessions cannot carry a budget line, but it converts better than paid social and its trend is upward. Brands deciding how much to spend on visibility in AI answers should treat referral revenue as the floor of the benefit, because much of the effect of a citation is a later direct or branded visit that referral logs do not credit. That unmeasured share is the open question in the attribution debate.
+
+Sources: Kaiser, M. and Schulze, C., Marketing Science 45(4): 699-715 (2026), DOI 10.1287/mksc.2025.0489, with figures as reproduced on ynalize.com, "Does ChatGPT traffic convert?". Revenue-per-session, session-share and percentage-gap figures are Terekhin Digital calculations from the summarised totals.`,
+  category: "MarTech",
+  author: "H. Terekhin",
+  size: "md",
+  source: "seed",
+}
+
+const i215_conduct: Article = {
+  slug: "conduct-100-million-iconiq-1-35-billion-palantir-alumni-software-modernisation-december-2026",
+  title: "Conduct Raises $100 Million at $1.35 Billion, 4.5 Times Its Valuation of Under Six Months Ago, for AI That Plans Software Change",
+  teaser: "Iconiq led the round reported by TechCrunch on 10 December. The company, founded by three Palantir alumni, did not disclose revenue, so no revenue multiple can be calculated.",
+  publishedAt: "2026-12-14T07:00:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Conduct", "Iconiq", "Index Ventures", "Creandum", "software modernisation", "enterprise AI", "Round Report", "venture capital"],
+  url: "/articles/conduct-100-million-iconiq-1-35-billion-palantir-alumni-software-modernisation-december-2026",
+  content: `Conduct, a London and New York company that helps large enterprises use AI to understand and change their software estates, raised $100 million at a post-money valuation of $1.35 billion, TechCrunch reported on 10 December. Iconiq led, with existing investors Index Ventures and Creandum taking part. The valuation compares with $300 million post-money at the previous round, a 4.5-fold increase, and that round was a $60 million Series A co-led by Iconiq and Index Ventures less than six months earlier.
+
+The founders are Jan Philipp Haas, the chief executive, Philipp Höfer and Henry Thompson, all former Palantir colleagues, who started the company in London in 2024. Customers named by TechCrunch include Rio Tinto, DHL, Daimler Truck and Continental, and the company says it has several dozen paying enterprise customers on annual contracts often worth millions. SAP has named it a strategic AI partner for cloud software upgrades, and BCG and NTT DATA Business Solutions are consulting partners. Headcount is about 90, with more than 100 expected by the end of the year.
+
+The thesis is a contrarian one for a market crowded with coding agents. Haas says writing code is roughly 10 to 20 per cent of the work and time needed to change software, and that "the key bottleneck is everything that happens before": understanding what a system does, and planning the change. Conduct says it can also write code but does not regard that as differentiated.
+
+Haas declined to share revenue or precise customer numbers, so this round carries no ARR multiple, unlike most rounds in this column. The valuation therefore rests on the pace of customer wins and on the two investors who have now backed the company twice in six months. Readers should treat the 4.5-fold step-up as a measure of investor appetite for the category rather than of Conduct's revenue.
+
+Sources: TechCrunch, "Palantir alums hit $1.35B valuation betting on what AI coding tools miss", 10 December 2026. The step-up multiple is as stated in the article; the share of work attributed to coding is the chief executive's own estimate.`,
+  category: "Startups",
+  author: "P. Castellan",
+  size: "xs",
+  source: "seed",
+}
+
+const i215_zenity: Article = {
+  slug: "f5-zenity-700-million-ai-agent-security-acquisition-december-2026",
+  title: "F5 Agrees to Buy AI-Agent Security Start-Up Zenity for About $700 Million, 3.8 Times the Capital It Had Raised",
+  teaser: "F5's 3 December filing puts the price at about $700 million plus retention equity. It is the company's largest purchase since Shape Security in 2020, and the third AI-security deal in under two years.",
+  publishedAt: "2026-12-14T07:15:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["F5", "Zenity", "AI agent security", "acquisition", "CalypsoAI", "SurePath AI", "M&A", "Venture"],
+  url: "/articles/f5-zenity-700-million-ai-agent-security-acquisition-december-2026",
+  content: `F5 announced on 3 December that it will acquire Zenity, a New York-based company that governs and secures AI agents, for about $700 million in purchase consideration, on a cash-free, debt-free basis and subject to customary adjustments. The consideration excludes additional equity granted to retain employees. F5 also says it expects Zenity to add at least one percentage point of incremental revenue growth in each of its fiscal years 2028 and 2029. The terms are set out in F5's Form 8-K exhibit; a funding tracker reports that the price will be paid in cash with a term loan of up to $500 million and that closing is expected in the second quarter of fiscal 2027.
+
+Zenity's product tracks what each agent is meant to do and what it may access, and blocks actions that drift from the task. F5 sits inline on the applications, interfaces and models that agents use. The two companies describe a feedback loop in which F5's traffic telemetry improves Zenity's behavioural models and Zenity's agent context tells F5's controls what normal behaviour looks like. Zenity will join the F5 AI Security Platform and continue to be sold stand-alone.
+
+The price can be set against Zenity's history. The funding tracker, citing public reports, puts the capital raised at about $185 million, including a $125 million Series C in August, so the $700 million price is about 3.8 times capital raised, a Terekhin Digital calculation. F5 says the purchase is its largest since Shape Security, bought for about $1 billion in 2020, and it follows CalypsoAI at $180 million and SurePath AI. The company cites a Cloud Security Alliance survey from April in which 47 per cent of organisations reported a security incident involving an AI agent in the past year.
+
+F5 and Zenity have not disclosed Zenity's revenue or customer count in the material reviewed, so the price cannot be expressed as a revenue multiple.
+
+Sources: F5 Form 8-K, Exhibit 99.1 (December 2026); F5 and Zenity announcement of 3 December 2026 as reported by CyberScoop, GeekWire and others; AI Funding Tracker for financing details. Capital-raised multiple is a Terekhin Digital calculation.`,
+  category: "Venture",
+  author: "P. Castellan",
+  size: "xs",
+  source: "seed",
+}
+
+const i215_baseten: Article = {
+  slug: "baseten-3-billion-series-g-30-billion-valuation-sands-altimeter-december-2026",
+  title: "Baseten Raises $3 Billion at Up to $30 Billion, 2.3 Times Its June Mark, and Says Annual Run-Rate Revenue Has Tripled",
+  teaser: "Sands Capital and Altimeter led the Series G announced on 3 December. The company gives no revenue figure, and reports differ on whether the round priced in two tranches at $26 billion and $30 billion.",
+  publishedAt: "2026-12-14T07:30:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Baseten", "Series G", "Sands Capital", "Altimeter Capital", "AI inference", "Nvidia", "Round Report", "Compute & Capital", "venture capital"],
+  url: "/articles/baseten-3-billion-series-g-30-billion-valuation-sands-altimeter-december-2026",
+  content: `Baseten, which sells infrastructure for running AI models in production, announced a $3 billion Series G on 3 December at a valuation of $30 billion. Sands Capital and Altimeter Capital led, and Nvidia, CapitalG and others took part. Several outlets, citing TechCrunch and Bloomberg, report that the round priced in two tranches, at $26 billion and then $30 billion, while the company's own announcement gave a single $30 billion figure. The difference matters for anyone comparing the round with earlier marks.
+
+The step from June is steep. Baseten raised $1.5 billion in June in two tranches at $11 billion and $13 billion. Measured against the higher June figure, the new headline valuation is 2.3 times as large, a Terekhin Digital calculation; against the lower tranche of $26 billion it is two times. The company says its annualised run-rate revenue has tripled since the June round.
+
+That claim cannot be turned into a multiple, because Baseten has not published the revenue figure and the reports reviewed carry none. A tripling from an undisclosed base is compatible with a valuation multiple that fell or rose, so the round says more about investor demand for inference capacity than about Baseten's financial efficiency. The company's customers pay for tokens served, which ties its revenue closely to the model-usage growth that Nvidia, the hyperscalers and the neoclouds are all trying to finance. As today's lead notes, the financing of that capacity is now the tighter constraint.
+
+Sources: Baseten announcement of 3 December 2026 as reported by Unite.AI, CityBiz and LetsDataScience; tranche detail per TechCrunch and Bloomberg as cited by AI Funding Tracker. Multiples are Terekhin Digital calculations.`,
+  category: "LLMs",
+  author: "P. Castellan",
+  size: "xs",
+  source: "seed",
+}
+
+const i215_calendar: Article = {
+  slug: "artificial-analysis-calendarbench-four-models-tie-84-6-per-cent-pass-5-december-2026",
+  title: "Four Models Tie at 84.6 Per Cent on Artificial Analysis's New CalendarBench, but the Test Has Only 13 Scenarios and Rewards Reasoning Effort",
+  teaser: "AA-CalendarBench v0.1, released on 8 December, counts a scenario as passed only if a model solves it on all five runs. Claude Sonnet 5.5 rose from 7.7 per cent at low effort to 84.6 per cent at maximum.",
+  publishedAt: "2026-12-14T07:45:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Artificial Analysis", "AA-CalendarBench", "benchmarks", "agents", "Claude Sonnet 5.5", "GPT-6.2 Astra", "Frontier Watch"],
+  url: "/articles/artificial-analysis-calendarbench-four-models-tie-84-6-per-cent-pass-5-december-2026",
+  content: `Artificial Analysis released AA-CalendarBench v0.1 on 8 December, a test of how well language models manage an executive's calendar and inbox, according to Crypto Briefing's report of 10 December. It has 13 scenarios covering meeting conflicts, finding facts across several sources, editing calendar entries and sending explanatory emails. Models run in Stirrup, an open-source agent harness, with tools modelled on Google Calendar and Gmail, and each model gets five runs. A scenario counts towards the pass^5 score only if the model solves it on all five.
+
+Four models tie at the top with 84.6 per cent, each passing 11 of 13 scenarios: GPT-6.2 Astra, Claude Opus 5.5, Claude Fable 5.2 and Claude Sonnet 5.5, all at maximum effort. The tie is a product of the small test: one scenario is worth 7.7 points, so a single failure separates the leaders from a model at 76.9 per cent. The newer GPT-6.3 Astra, released on 11 December, is not in the reported results.
+
+The more instructive number is the effort effect. Claude Sonnet 5.5 scored 7.7 per cent at low effort, one scenario of thirteen, and 84.6 per cent at maximum, using eight times as many reasoning tokens. Reliability on multi-step office tasks therefore depends heavily on how much a buyer is willing to spend per task. At the cheap end, Muse Ember 1.1 at maximum effort was the cheapest model to pass any scenario, at $0.03 per task, with a pass^5 rate of 30.8 per cent, or four of thirteen.
+
+The benchmark is at version 0.1 and its scenario set is small, as Crypto Briefing notes. Buyers should read it as a pointer to the question to test on their own workflows, not as a ranking.
+
+Sources: Crypto Briefing, "Four frontier models tie at 84.6% on Artificial Analysis' new calendar benchmark", 10 December 2026; Artificial Analysis changelog (8 and 10 December 2026). Per-scenario value and scenario counts are Terekhin Digital calculations from the reported percentages.`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "xs",
+  source: "seed",
+}
+
+const i215_amazon: Article = {
+  slug: "amazon-chatgpt-black-friday-ads-blocks-openai-crawlers-robots-txt-december-2026",
+  title: "Amazon Buys Black Friday Ads in ChatGPT While Its robots.txt Blocks Three OpenAI Crawlers, Digiday Reports",
+  teaser: "Digiday says it saw the ads in the standard ChatGPT format. Amazon's file bars GPTBot, ChatGPT-User and OAI-SearchBot, and neither company commented.",
+  publishedAt: "2026-12-14T08:00:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Amazon", "ChatGPT ads", "OpenAI", "robots.txt", "GPTBot", "OAI-SearchBot", "agentic commerce", "GEO Signal"],
+  url: "/articles/amazon-chatgpt-black-friday-ads-blocks-openai-crawlers-robots-txt-december-2026",
+  content: `Amazon is running Black Friday advertisements inside ChatGPT in the United States while its robots.txt file tells three OpenAI crawlers, GPTBot, ChatGPT-User and OAI-SearchBot, not to fetch its pages, Digiday reported. The publication says it saw the ads, which used the standard ChatGPT ad format in the run-up to Black Friday. Amazon had earlier blocked GPTBot; the newest entries extend the block to two more types of OpenAI crawler. Amazon and OpenAI both declined to comment.
+
+It is not known whether Amazon bought the placements directly from OpenAI or through its own demand-side platform. Amazon Ads announced a partnership with OpenAI in September that lets advertisers buy ChatGPT inventory through that platform. Digiday also reports that ChatGPT's shopping experience links to Amazon search results while drawing on third-party deal-tracking sites for products, discounts and current prices.
+
+The pairing illustrates a split between paid and organic exposure. Blocking crawlers keeps Amazon's catalogue out of the training and retrieval that produce unpaid answers, while advertising buys a place in the answer on Amazon's terms. PPC Land, summarising the Digiday material, cites a forecast of $40.57 billion for Amazon's United States search advertising revenue this year, which gives the company a large reason to control where shoppers begin their search. One analyst quoted in the coverage argues the ads are meant to drive users back to Amazon's own platform.
+
+Digiday reports no evidence that OpenAI's crawlers ignore Amazon's rules. For brands the lesson is that visibility in AI answers can be bought and blocked at the same time, so a crawler policy and an advertising plan should be set together.
+
+Sources: Digiday, "Amazon is buying ChatGPT ads while blocking OpenAI crawlers" (December 2026), as summarised by LetsDataScience and Relevant Audience; PPC Land for the advertising-revenue forecast. The Digiday article was not available in full to this desk; claims are attributed to it and its summaries.`,
+  category: "MarTech",
+  author: "H. Terekhin",
+  size: "xs",
+  source: "seed",
+}
+
 export const ISSUES: Issue[] = [
+  {
+    number: 215,
+    date: "2026-12-14",
+    label: "Monday, 14 December 2026",
+    lead: i215_lead,
+    secondary: [i215_nvidia, i215_chatgpt],
+    briefs: [
+      i215_conduct,
+      i215_zenity,
+      i215_baseten,
+      i215_calendar,
+      i215_amazon,
+    ],
+  },
   {
     number: 214,
     date: "2026-12-13",
