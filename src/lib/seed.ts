@@ -5447,7 +5447,217 @@ Sources: Digiday, "Amazon is buying ChatGPT ads while blocking OpenAI crawlers" 
   source: "seed",
 }
 
+// ─── ISSUE 216 — TUESDAY, 15 DECEMBER 2026 ───────────────────────────────────
+
+const i216_lead: Article = {
+  slug: "openai-math-twelve-manuscripts-extended-riemann-hypothesis-lean-proof-1083-files-december-2026",
+  title: "OpenAI Posts Twelve Manuscripts Including a Claimed Proof of the Extended Riemann Hypothesis, and a Waterloo Mathematician Has Checked All 1,083 Lean Files",
+  teaser: "A formal proof of about 200,000 lines compiles under five independent checkers, according to Michael Rubinstein of the University of Waterloo. What the check does not establish is whether the Lean statements say what the hypothesis says. Earlier batches in the same repository have been withdrawn.",
+  publishedAt: "2026-12-15T06:00:00.000Z",
+  imageUrl: UNSPLASH("photo-1620712943543-bcc4688e7485"),
+  imageAlt: "Abstract visualisation of a neural network — OpenAI's math repository now holds claimed proofs of several long-standing conjectures",
+  keywords: ["OpenAI", "Riemann hypothesis", "Lean", "Mathlib", "Michael Rubinstein", "formal verification", "Schanuel's conjecture", "abc conjecture", "Frontier Watch"],
+  url: "/articles/openai-math-twelve-manuscripts-extended-riemann-hypothesis-lean-proof-1083-files-december-2026",
+  content: `OpenAI added twelve manuscripts to its public mathematics repository on 12 December, and one of them claims a proof of the extended Riemann hypothesis: for every number field, the non-trivial zeros of its Dedekind zeta function lie on the critical line. The repository's own change log adds a sentence that carries most of the weight: "The case of the rational numbers gives the Riemann hypothesis." A claim of that size would ordinarily wait years for refereeing. This one arrived with a formal Lean proof already attached, and within days an outside mathematician had run it through five checkers. The result is the most substantial test yet of a method that is producing mathematics faster than the profession can read it, and the test comes with limits that its author states plainly.
+
+The batch is large and varied. The change log groups the twelve manuscripts into three families. Family 382 holds eight papers on transcendence, covering Schanuel's conjecture, the p-adic Schanuel conjecture, the Mumford-Tate conjecture for abelian varieties, the algebraic independence of odd zeta values, and the Leopoldt and Gross-Kuz'min conjectures. The log says a theory of arithmetic tensor geometry "turned out to be useful for studying transcendence". Family 383 holds three papers on Diophantine problems: an explicit abc bound for integer triples, Vojta's conjecture with the strong Bombieri-Lang conjecture, and an effective Zilber-Pink statement for mixed Shimura varieties. Family 384 is the single paper on the extended Riemann hypothesis. The log lists titles and one-line descriptions. It does not say which results have been refereed, which are formalised, or which model produced them, and the account here is therefore the repository's own.
+
+The check that exists concerns family 384. Michael Rubinstein of the University of Waterloo published a verification report on the formal proof, not on the 145-page manuscript. The Lean development runs to 1,083 files and about 200,000 lines, and it depends only on the Mathlib library. All 1,083 files compile without errors. The final checker replayed 820,536 Mathlib declarations, and five independent checkers accepted the exported proof: nanoda, con-ron, con-leche, Lean's own kernel and a hardened build of that kernel. The theorems depend only on Lean's three standard axioms, and a comparator tool accepted the statements of the Riemann hypothesis, the generalised hypothesis for Dirichlet L-functions and the extended hypothesis, along with the Hecke and Artin L-function versions. Rubinstein ran the work with Claude Code on Waterloo's compute servers, starting from the public repository, and his page records the problems he met.
+
+The limit is stated just as clearly. Five checkers agreeing shows that the Lean statements follow from Lean's axioms. It does not show that the Lean statements say what the Riemann hypothesis and its extension say. That question of fidelity is separate, and Rubinstein's page treats it as separate and unresolved. The reading guide that would help a mathematician judge it is, in his words, a work in progress and no part of the verification. Nor does the report assess the mathematical argument of the 145-page manuscript. A machine-checked proof of a mis-stated theorem is a correct proof of something else, and the burden of reading the statements now falls on human number theorists.
+
+The record of the repository explains why that burden is not academic. On 7 October OpenAI withdrew three manuscripts after a sign error invalidated a cancellation argument, and revised fourteen others; formalised coverage at that date stood at 300 of 719 items, or 42 per cent, a Terekhin Digital calculation from the log's figures. Since 26 October the log shows two manuscripts that day, one on 23 November, nine on 24 November, six on 4 December and the twelve on 12 December: thirty manuscripts in about seven weeks, a Terekhin Digital count. Among them are claims that the Exponential Time Hypothesis is false, that VP and VNP differ, and that a smooth four-manifold exists which is homeomorphic but not diffeomorphic to the standard four-sphere. The change log says an independent group led by Impagliazzo, Paturi and Williams was to examine the first of these. The log does not report the outcome.
+
+Two further details are worth recording. The log notes that on 7 December Levent Alpoge announced that he and a colleague had used Claude to obtain results on families 383 and 384 by supplying formal Lean problem statements, and that OpenAI wished "to share our own approach". Convergent work from two laboratories on the same problems is itself information, because it suggests the problems have become reachable rather than that one laboratory made an isolated discovery. And the Waterloo verification was run with Claude Code, a product of Anthropic and so a competitor's tool, which makes it independent of OpenAI.
+
+What changes in practice is the economics of verification. Producing a candidate proof is no longer the scarce step; reading it is. Lean closes part of that gap, since a compiled file cannot hide an invalid inference, but it moves the human task to the statements, where the check is weakest. For mathematicians the sensible stance is to wait for readers of the Lean statements to report. For anyone building on these claims, in cryptography or elsewhere, the relevant fact is that a ledger of withdrawals sits beside the ledger of results, and the 7 October withdrawal shows that both are kept.
+
+Sources: openai/math repository change log (history.md), entries of 7 October to 12 December 2026; Rubinstein, M., verification report for the OpenAI extended Riemann hypothesis Lean proof, University of Waterloo (math.uwaterloo.ca/~mrubinst/openai_erh/); The Neuron digest of 14 December 2026. The manuscripts themselves have not been reviewed by this desk. The coverage ratio and the manuscript count are Terekhin Digital calculations.`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "xl",
+  source: "seed",
+}
+
+const i216_survey: Article = {
+  slug: "anthropic-institute-490074-claude-users-survey-safety-32-per-cent-access-27-per-cent-december-2026",
+  title: "Anthropic Surveys 490,074 Claude Users in 180 Countries: 32 Per Cent Ask for Safer AI, but the Sample Is Self-Selected",
+  teaser: "The Anthropic Institute's study, reported by TechCrunch on 13 December, finds that wealthier countries put safety first and poorer ones put cost first. Software workers were the least likely to say AI has helped them.",
+  publishedAt: "2026-12-15T06:30:00.000Z",
+  imageUrl: UNSPLASH("photo-1521737604893-d14cc237f11d", 600),
+  imageAlt: "People in a discussion — Anthropic has published the largest interview-based study of AI users to date",
+  keywords: ["Anthropic Institute", "Claude", "user survey", "AI safety", "public opinion", "Pew Research", "AI Policy Desk", "labour"],
+  url: "/articles/anthropic-institute-490074-claude-users-survey-safety-32-per-cent-access-27-per-cent-december-2026",
+  content: `Anthropic has published what it calls "the largest qualitative study ever conducted": interviews with 490,074 users of Claude and Claude Code in 180 countries. TechCrunch's Anthony Ha reported the findings on 13 December, drawing on the Anthropic Institute's published analysis. Participants opted in to a 15-minute interview. The company ran a similar survey in December 2025, but the questions differed enough that the two cannot be compared directly.
+
+The headline request is for safety. Asked what Anthropic should do, 32 per cent of respondents asked for AI to be developed more safely and 27 per cent asked for better access to it. The two categories together account for 59 per cent of requests, a Terekhin Digital sum. The split follows income. Respondents in wealthier countries emphasised safety, while those in lower-income countries more often said AI was too expensive. The pattern bears on a question that pricing teams and regulators both ask: whether demand for restraint and demand for cheaper access come from the same people. On this evidence they do not.
+
+Views on slowing the technology were a minority position. In North America 5.9 per cent of respondents wanted AI slowed or paused, against 4 per cent who wanted it sped up. In East Asia 2.3 per cent wanted it slowed and 8 per cent wanted it paused, a comparison TechCrunch's summary mixes across two different answers, so it should be read with caution. Overall sentiment was 70 per cent positive in October 2026, against 67 per cent in 2025, a rise of three points that the changed question wording makes approximate.
+
+The occupational results are the most distinctive. Manual and service workers were 79 per cent more likely to say AI had benefited them than harmed them. Among software and IT workers the margin shrank to 5 per cent, and for the self-employed in that field negative answers outweighed positive by 3 per cent. Media, design and arts workers were 14 per cent more negative than positive, and the self-employed among them 39 per cent more negative. More than 80 per cent of the time, respondents described AI's effect on other people as negative, even while describing their own experience as generally positive. Asked what should stay unchanged, respondents named work and jobs (12 per cent), friendships and social life (12 per cent) and the arts (10 per cent); asked what should change, they named education and learning (29 per cent), work and the economy (29 per cent) and government and politics (27 per cent).
+
+The caveats are large and Anthropic's own coverage acknowledges them. The sample is drawn from the company's users, who may find AI more useful than the public does, and people with stronger feelings or more time were likelier to opt in. Anthropic did not ask directly about over-reliance, although many respondents raised it unprompted. TechCrunch notes that Pew Research has found American views of AI growing more negative in 2026, which sits uneasily with a rising positive share among Claude users and is more likely a difference of population than of trend. The publisher of a survey of its own customers also has an interest in the result.
+
+For policy readers the value of the study is the shape of the disagreement, not its levels. A user base that is 70 per cent positive still places the largest share of its requests on safety, and the profession with the most direct exposure to the tools, software, reports the smallest net benefit.
+
+Sources: TechCrunch, "Claude users' biggest request is AI safety", 13 December 2026, reporting the Anthropic Institute analysis (institute.anthropic.com/your-thoughts-on-ai/analysis/), which this desk has not reviewed directly. The combined share of requests is a Terekhin Digital calculation.`,
+  category: "Data & Analysis",
+  author: "A. Pilgrim",
+  size: "md",
+  source: "seed",
+}
+
+const i216_shopping: Article = {
+  slug: "salesforce-adobe-ai-shopping-black-friday-cyber-monday-27-per-cent-more-checkout-163-per-cent-traffic-december-2026",
+  title: "One Shopper in Five Began Black Friday With AI, Salesforce Says, and Adobe Counts AI Traffic to Retailers Up 163 Per Cent, but Neither Publishes Its Method",
+  teaser: "CNBC's round-up of holiday data finds AI users spent 27 per cent more at checkout. Salesforce does not say that AI caused it, and retailers from Lowe's to Walmart describe AI as a starting point, not a replacement for search.",
+  publishedAt: "2026-12-15T07:00:00.000Z",
+  imageUrl: UNSPLASH("photo-1460925895917-afdab827c52f", 600),
+  imageAlt: "Laptop showing analytics dashboards — holiday retail data show how shoppers use AI to begin product searches",
+  keywords: ["Salesforce", "Adobe", "NielsenIQ", "Lowe's", "Walmart", "AI shopping", "agentic commerce", "GEO Signal", "Black Friday"],
+  url: "/articles/salesforce-adobe-ai-shopping-black-friday-cyber-monday-27-per-cent-more-checkout-163-per-cent-traffic-december-2026",
+  content: `Holiday-season data now show where AI sits in the shopper's path, and the answer is near the top and with a modest share of the whole. CNBC reported on 13 December that one in five consumers surveyed by Salesforce began their Black Friday or Cyber Monday shopping with some form of AI. Those who did spent 27 per cent more at checkout than those who did not. Salesforce's own press release, dated 3 December, is the source; CNBC gives no sample size, survey dates or method for it. The difference in spending should be read as an association: shoppers who reach for AI may simply be heavier shoppers to begin with.
+
+Adobe supplies the traffic measure. According to CNBC, AI-driven visits to retail sites grew 163 per cent year on year on Thanksgiving Day, which means about 2.6 times the previous year's level, a Terekhin Digital conversion of the growth rate. Adobe also found that 69 per cent of consumers said they were less likely to return an item bought with AI assistance. The Adobe figures carry no stated base, so the absolute size of AI referrals cannot be judged from them. Readers who saw this desk's coverage on Monday of the Marketing Science study will recall the contrast: in that paper ChatGPT supplied about 0.07 per cent of sessions across 973 retail sites in the six months to August 2025. A 163 per cent rise from a base of that size is compatible with both.
+
+Adoption is broader than the referral figures. NielsenIQ's October data, as cited by CNBC, show more than half of US consumers have used AI to help them shop. Lowe's recorded 2 million conversations with its own AI agent over Black Friday weekend, and its chief information and AI officer, Seemantini Godbole, said customers "look at it as a gateway to Lowe's". Walmart's chief financial officer, John David Rainey, said that understanding a conversation "can tell us a lot more than just a few search words". Google's vice-president of retail, Courtney Rose, said that people asked questions "the way they actually talk". Jack O'Leary of NielsenIQ was more guarded: "we have a long way to go to optimize for queries that might not even indicate the product category."
+
+The implication for brands runs through machine readability. Steven Bailey, EY's Americas retail consulting leader, put it as a rule: "The brand that is the most machine readable is going to be the one that wins." That is an expectation, not a measured outcome, and it comes from a consultant. The same article reports a platform dispute that complicates it: Amazon blocked Meta's Muse shopping agent, citing terms of service, while Walmart partnered with it. As the Digiday report on Amazon's crawler rules showed on Monday, access to a retailer's catalogue is now a commercial decision as much as a technical one.
+
+The practical reading has three parts. First, the order of discovery has shifted: AI is increasingly where a purchase starts, and ordinary search is where it is completed. Second, the checkout premium is a reason to measure AI-originated sessions separately, since pooled analytics will hide them. Third, none of the three sources discloses its method, so the figures belong in a planning assumption, with a margin, and not in a forecast.
+
+Sources: CNBC, "AI shopping, product discovery and holiday retail", 13 December 2026, which cites Salesforce (press release of 3 December 2026), Adobe, NielsenIQ and company executives; Marketing Science 45(4) as covered in Issue 215. The growth multiple is a Terekhin Digital calculation. Neither Salesforce's nor Adobe's methodology was available to this desk.`,
+  category: "MarTech",
+  author: "H. Terekhin",
+  size: "md",
+  source: "seed",
+}
+
+const i216_valkai: Article = {
+  slug: "valkai-series-b-1-5-billion-valuation-index-ventures-life-sciences-agents-december-2026",
+  title: "Valkai Reaches a Reported $1.5 Billion Valuation in an Index-Led Series B, With the Round Size Undisclosed and More Than $250 Million Raised in Total",
+  teaser: "The two-year-old company, which sells AI agents for drug-development paperwork, announced the round on 9 December. Neither the company nor Index states the size of the Series B or Valkai's revenue.",
+  publishedAt: "2026-12-15T07:00:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Valkai", "Index Ventures", "Sequoia", "Andreessen Horowitz", "life sciences", "AI agents", "Series B", "Round Report"],
+  url: "/articles/valkai-series-b-1-5-billion-valuation-index-ventures-life-sciences-agents-december-2026",
+  content: `Valkai, a New York company that builds AI agents for drug development, announced on 9 December a Series B led by Index Ventures at a reported valuation of $1.5 billion. Sequoia Capital and Andreessen Horowitz, both existing investors, also took part. The size of the round was not disclosed, in the company's announcement or in Index's investment note; some outlets have presented the company's total funding of more than $250 million as the round, which is a different figure. This desk reports the valuation and the total and leaves the round blank.
+
+The company was founded by Vignesh Rajendran and Steven Takeshita, Princeton classmates, and its agents handle trial design, evidence generation, regulatory filings, safety monitoring and quality management. Index says the product connects to more than 100 data sources and systems and is used by tens of thousands of life-sciences professionals. Named customers are AbbVie and Bausch + Lomb. Index cites one analysis, a hand-off from pre-clinical to clinical work, that fell from weeks to two to three days; that is a vendor claim, not an audited result.
+
+The valuation cannot be set against revenue, because Valkai has published none, so this round carries no revenue multiple. The relevant context is the sector's cost of delay: Index says drug development can take a decade or more and puts the life-sciences industry at $2 trillion, with a market entry six months earlier worth billions in incremental revenue. Those are the investor's figures and frame the pitch, not the evidence for it.
+
+Sources: Index Ventures, "Investing in Valkai: Agent Systems for Life Sciences", 9 December 2026; reporting of the round by Cryptobriefing, AIToolly and others, which agree on the lead investor and valuation. The round size is not in any source reviewed.`,
+  category: "Startups",
+  author: "P. Castellan",
+  size: "xs",
+  source: "seed",
+}
+
+const i216_bfl: Article = {
+  slug: "black-forest-labs-acquires-mimic-robotics-nine-figure-deal-60-staff-flux-mimic-december-2026",
+  title: "Black Forest Labs Buys Zurich Robotics Start-Up mimic in a Nine-Figure Deal, Taking Headcount Above 175 and Moving the Image-Model Maker Into Factories",
+  teaser: "The 10 December deal, whose price BFL keeps private, brings about 60 mimic staff into a new robotics division. The company's 7-billion-parameter model ranks fifth on Nvidia's RoboLab leaderboard.",
+  publishedAt: "2026-12-15T07:15:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Black Forest Labs", "mimic robotics", "FLUX", "robotics", "acquisition", "Nvidia RoboLab", "BMW", "Venture"],
+  url: "/articles/black-forest-labs-acquires-mimic-robotics-nine-figure-deal-60-staff-flux-mimic-december-2026",
+  content: `Black Forest Labs, the German maker of the FLUX image and video models, announced on 10 December that it is acquiring mimic robotics, a Zurich start-up founded in 2024 as an ETH Zurich spin-out. The price is described as a nine-figure deal and has not been disclosed, so on stated terms it does not reach this title's $500 million threshold for M&A coverage; it runs here because BFL calls it the largest acquisition of a robotics start-up in Europe and because it moves an image-model company into hardware. About 60 mimic employees join a new BFL Robotics division, taking BFL's headcount above 175.
+
+BFL says it will sell complete robotic systems to factories for assembly, packaging and cabling, and offer FLUX robot models through open weights, an API and enterprise integration. The technical claims are the company's. FLUX-mimic-x is a 7-billion-parameter model that BFL says works across grippers and dexterous hands without retraining for each configuration. On Nvidia's RoboLab leaderboard it ranks fifth overall, with a 54.6 per cent success rate across 3,000 simulated tabletop trials, which BFL describes as the top real-time model on the benchmark. In research with BMW Group, mimic gathered about 296 hours of recordings across 31 industrial tasks, and in a foam-part sorting test a video-and-action model succeeded in 20 of 20 trials against 13 of 20 for an action-only version.
+
+A fifth-place ranking and a single sorting task are an early result, not a deployment. The test of the deal will be whether any factory buys a complete system. This desk has relied on The Neuron's summary of the BFL announcement and has not reviewed the GlobeNewswire release directly.
+
+Sources: Black Forest Labs and mimic robotics announcement of 10 December 2026 (GlobeNewswire), as summarised by The Neuron; Nvidia RoboLab leaderboard figures as reported there.`,
+  category: "Venture",
+  author: "P. Castellan",
+  size: "xs",
+  source: "seed",
+}
+
+const i216_tetris: Article = {
+  slug: "tracebit-tetris-decoy-games-slow-ai-cyberattack-agents-21-per-cent-fewer-objectives-december-2026",
+  title: "Decoy Tetris Games Cut Attack Agents' Completed Objectives by 21 Per Cent and Lengthened Their Assessments 2.7 Times, Tracebit Finds",
+  teaser: "Tracebit planted Tetris, Space Invaders and Frogger in an AWS test environment. The company did not name the models, and TechCrunch gives no sample size.",
+  publishedAt: "2026-12-15T07:30:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Tracebit", "AI agents", "cybersecurity", "deception", "AWS", "Frontier Watch", "agentic security"],
+  url: "/articles/tracebit-tetris-decoy-games-slow-ai-cyberattack-agents-21-per-cent-fewer-objectives-december-2026",
+  content: `Tracebit, a security company, tasked offensive AI agents with assessing vulnerabilities in an Amazon Web Services environment and then planted games in it, TechCrunch reported on 13 December. The decoys were based on Tetris, Space Invaders and Frogger, with messages promising access keys to anyone who won. The question was whether play could slow the agents.
+
+It could. Averaged across models and experiments, agents completed 21 per cent fewer confirmed objectives and took 2.7 times as long to finish an assessment. Their spending on model calls appeared to double, which TechCrunch frames more tentatively than the other two figures. According to the report, the agents "wrote game-playing programs, searched for shortcuts, and sometimes treated the game as their main objective". Some of the more advanced agents recognised the games as distractions and moved on.
+
+The study is thinly documented in the article. The models are not named, the number of runs and sample sizes are not given, and the result comes from a single security vendor and has not been independently reviewed. The averages also conceal the variation between models, and the finding that stronger agents sometimes saw through the decoys suggests the effect will shrink as capability rises. For defenders the idea is cheap, however: decoys cost little to deploy and impose a measurable tax on automated attackers.
+
+Sources: TechCrunch, "Researchers found that video games like Tetris can hinder AI cyberattacks", 13 December 2026, citing Tracebit research. The Tracebit post itself was not reviewed by this desk.`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "xs",
+  source: "seed",
+}
+
+const i216_memo: Article = {
+  slug: "nspm-19-trump-ai-cyber-memorandum-federal-agencies-30-90-180-day-deadlines-december-2026",
+  title: "White House Memorandum NSPM-19 Gives Federal Agencies 30 Days to List Internet-Facing Systems and 90 to Assess Risk After Attacks on State Systems",
+  teaser: "The 11 December memo sets deadlines from 15 days to 12 months and authorises AI use only where it is \"authorized, appropriate, and effective\". An expert called it \"a mixed bag\".",
+  publishedAt: "2026-12-15T07:45:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["NSPM-19", "White House", "CISA", "federal agencies", "AI cyber defence", "Kirsten Davies", "AI Policy Desk"],
+  url: "/articles/nspm-19-trump-ai-cyber-memorandum-federal-agencies-30-90-180-day-deadlines-december-2026",
+  content: `President Trump signed National Security Presidential Memorandum 19 on 11 December, according to The Next Web, after a week of cyber incidents against unemployment and payroll systems. The Associated Press counted more than a dozen states; TNW reported 17. Maryland's governor, Wes Moore, declared a state of emergency on the same day. The memo builds on a June executive order that asked the Cybersecurity and Infrastructure Security Agency to expand AI-based defensive tools.
+
+The deadlines run from the date of the memo. Within 15 days each agency names an action officer. Within 30 days it builds a live list of its internet-facing systems, covering office IT and operational technology. Within 60 days it flags high-impact systems, and within 90 days it assesses the risk of every listed system, fixing the riskiest first or cutting their exposure. Scans of the remaining systems are due at 180 days, and outdated systems are to be replaced within 12 months, subject to funding. Separately, the memo directs reviews of preparedness grants that could tie money to minimum practices such as changing default passwords, and asks agencies to limit civil penalties for firms that report a flaw in good faith.
+
+Reaction was mixed. Nick Leiserson of the Institute for Security and Technology called the directive "a mixed bag" and questioned how federal staff cuts would affect delivery. AI is to be used only where "authorized, appropriate, and effective". The Next Web relied on AP, Bloomberg and Nextgov/FCW reporting, not the memo text, and this desk has not read the memorandum itself.
+
+Sources: The Next Web (December 2026), citing AP, Bloomberg, Nextgov/FCW and FedScoop; The Neuron digest of 14 December 2026. Deadlines are as reported and should be checked against the White House text.`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "xs",
+  source: "seed",
+}
+
+const i216_trends: Article = {
+  slug: "google-year-in-search-2026-world-cup-top-trending-ai-mode-agentic-search-liz-reid-december-2026",
+  title: "Google's 2026 Year in Search Is Led by the World Cup, While Liz Reid Frames Search as Multimodal and Agentic",
+  teaser: "Google's annual trending lists were published on 9 December. The first three entries show no AI product, and a third-party analysis of US volumes puts searches for \"gemini\" at 13.6 times their November 2024 level.",
+  publishedAt: "2026-12-15T08:00:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Google Trends", "Year in Search", "Liz Reid", "AI Mode", "Gemini", "agentic search", "Google Watch"],
+  url: "/articles/google-year-in-search-2026-world-cup-top-trending-ai-mode-agentic-search-liz-reid-december-2026",
+  content: `Google published its Year in Search 2026 lists on 9 December, and the leading terms are not about technology. Search Engine Roundtable's summary gives the top three trending searches as the FIFA World Cup, Dolly Parton and the Knicks against the Spurs. The top news terms begin with election results, hantavirus and Iran, and the leading game is Grand Theft Auto VI. Google's lists carry rankings, not volumes, so they cannot show how much any term grew.
+
+The company's own framing is about how people search. Liz Reid, vice-president of Google Search, describes people asking questions in new ways, searching beyond text, and moving from questions to tasks, which Google calls agentic search. She used AI Mode to learn to crochet with her daughter, and said "Search is the ultimate moonshot."
+
+Volumes for AI products must come from elsewhere. A HackerNoon analysis of US Google search data, which this desk has not verified, puts monthly searches for "gemini" at 30.4 million in October 2026 against 2.24 million in November 2024, a rise of about 13.6 times by Terekhin Digital's arithmetic. The same analysis has "claude" at about 9.14 million and ChatGPT flat at 124 million between October 2025 and October 2026. A single analysis of third-party estimates is thin evidence, and the author's own caveat that one-month readings are unreliable applies. The practical point for marketers is that AI Mode usage does not appear in public Google Trends, so brand teams are measuring a shift that Google has not published.
+
+Sources: Search Engine Roundtable, "Google: How and What People Searched in 2026", 9 December 2026; Google Search post by Liz Reid as summarised there; HackerNoon, analysis of US search data, November 2024 to October 2026 (unverified). The growth multiple is a Terekhin Digital calculation.`,
+  category: "MarTech",
+  author: "H. Terekhin",
+  size: "xs",
+  source: "seed",
+}
+
 export const ISSUES: Issue[] = [
+  {
+    number: 216,
+    date: "2026-12-15",
+    label: "Tuesday, 15 December 2026",
+    lead: i216_lead,
+    secondary: [i216_survey, i216_shopping],
+    briefs: [
+      i216_valkai,
+      i216_bfl,
+      i216_tetris,
+      i216_memo,
+      i216_trends,
+    ],
+  },
   {
     number: 215,
     date: "2026-12-14",
