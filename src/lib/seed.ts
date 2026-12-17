@@ -5643,7 +5643,235 @@ Sources: Search Engine Roundtable, "Google: How and What People Searched in 2026
   source: "seed",
 }
 
+// ─── ISSUE 217 — THURSDAY, 17 DECEMBER 2026 ──────────────────────────────────
+
+const i217_lead: Article = {
+  slug: "google-gemini-titanium-cyber-model-fairwind-beacon-92-2-per-cent-sec-bench-pro-december-2026",
+  title: "Google Releases Gemini Titanium, a Cyber Model It Will Not Sell Openly: 140 Unknown Chrome Bugs, 92.2 Per Cent on SEC-bench Pro, and a Vetting Gate",
+  teaser: "Google DeepMind's 16 December post says the model found 140 previously unknown Chrome vulnerabilities and gave a Wiz agent cloud access in 15 minutes, on a target where 370 agent-hours had found nothing critical. Most of the figures are Google's own, and access is limited to approved partners.",
+  publishedAt: "2026-12-17T06:00:00.000Z",
+  imageUrl: UNSPLASH("photo-1563986768609-322da13575f3"),
+  imageAlt: "A padlock over lines of code — Google DeepMind has released a cyber-defence model to vetted partners only",
+  keywords: ["Google DeepMind", "Gemini Titanium", "Fairwind Beacon", "CodeMender", "Chrome", "Wiz", "Mandiant", "cybersecurity", "Frontier Watch"],
+  url: "/articles/google-gemini-titanium-cyber-model-fairwind-beacon-92-2-per-cent-sec-bench-pro-december-2026",
+  content: `Google DeepMind announced Gemini Titanium on 16 December, a model it describes as a frontier system for cyber defence, and in the same post declined to make it generally available. Access runs through Fairwind Beacon, a new and more tightly governed tier of the company's Fairwind Program, and is limited to approved critical-infrastructure operators, allied governments and authorised red-team and security-research providers. The price is $6 per million input tokens and $30 per million output tokens, a ratio of five to one between the two, by this desk's arithmetic. A frontier laboratory has published a capability claim and withheld the product from the open market in one announcement, which is the more consequential half of the story.
+
+The claims are specific. On SEC-bench Pro, which tests the finding of complex vulnerabilities, Google reports a pass@1 score of 92.2 per cent. On ExploitBench PLUS it reports that 63.5 per cent of attempts produced arbitrary code execution in Chrome, and on ExploitBench V8 it says the model reached 100 per cent of the capabilities tested. Further results cover SRE-Bench, where it reports a 99.2 per cent success rate, and a black-box penetration-testing benchmark on which it leads Gemini 4 Neon, the company's previous cyber-capable model, by 14.6 percentage points. Google's security-operations team reports 85.2 per cent accuracy on real customer alert benchmarks and 79.9 per cent on simulated root-cause analysis. All of these are vendor-run results, and the post does not link independent replications.
+
+The field results are the most useful for a buyer. Google's Chrome security team, working with CodeMender, the company's automated patching agent, reports finding 140 previously unknown vulnerabilities, five times as many verified bugs as competing models in the same class. It says the resulting patches were judged better than those of other leading models in more than 97 per cent of cases. The post adds that the Chrome pipeline landed more than 2,000 security fixes in 2026, a figure that gives the 140 some proportion: roughly one fix in fourteen traces to this single model run, though the two numbers are not measured over the same period and this desk's ratio is indicative only.
+
+The partner tests are where the benchmark language gives way to hours and minutes. Wiz pointed its Red Agent penetration tester at a target on which, according to the post, more than 370 agent-hours had produced no critical finding. Titanium chained a previously unknown route to an allowlist bypass and reached unauthenticated cloud access in 15 minutes. Converting 370 hours to minutes and comparing, the earlier effort was about 1,480 times longer, by this desk's calculation, and had found nothing. Wiz says it is rolling the model into production. Mandiant ran it against an isolated network of nine computers carrying 37 vulnerabilities and reports that it found every known privilege-escalation path in under two hours. On a reverse-engineering task it rebuilt a standalone program byte for byte at 99.05 per cent, against under 1 per cent for Google's prior cyber model.
+
+Five outside researchers or groups had 48 hours of early access and reported more than 100 zero-day vulnerabilities in critical systems, all handled under responsible disclosure. Divided across the five, that is at least twenty each in two days, a Terekhin Digital calculation that treats the groups as equal and so understates the spread. Partner verdicts are enthusiastic and should be read as such: Armadin called Titanium "the strongest model we have ever tested". Chainguard, a supplier of hardened software images, called it the best model it had tried on cost, speed and depth, and noted the volume of new bugs it would surface for maintainers to fix. Other named early partners include CrowdStrike, Fortinet, Palo Alto Networks, SentinelOne, Snowflake and Zscaler.
+
+The safety design is the policy content. Google says access is confined to vetted organisations, that protections against chemical, biological, radiological and nuclear misuse and against distillation stay on, and that cyber-misuse controls are configurable for authorised testing inside Beacon. Its own red-teaming figures are candid: 65.3 per cent attack success on prompt injection and 58.4 per cent on cyber jailbreaking, which means the model's guardrails are, by Google's measurement, more often broken than not under internal attack. That is an argument for the vetting gate over the filter, and it is likely why the gate exists. On an indirect-prompt-injection benchmark the model scores 0.3 per cent attack success at 15 attempts, against 2.3 per cent for Neon, a reduction of more than sevenfold, but that measures resistance to hijacking, not resistance to a determined user.
+
+The release arrives against a threatening backdrop, though the evidence for part of it is thinner. A digest of the day's news cites KrebsOnSecurity and Infrawatch for an autonomous penetration-testing tool, ARTEX, that was used to plant web shells on 81 US government servers in under 13 hours, exploiting a Microsoft flaw patched a day earlier. This desk has not verified those figures against the primary reports and offers them as context, not as established fact. The White House memorandum NSPM-19, covered in this title on 15 December, set a 30-day deadline for agencies to list their internet-facing systems, and the timing is not lost on Google, whose post presents Titanium as a means of closing exposure faster than attackers open it.
+
+What changes in practice is who may hold the capability. For two years the working assumption in the industry was that offensive-grade cyber skill in a model would leak into general-purpose releases. Google has chosen to ship it as a governed service with identity checks, at a price of $30 per million output tokens that a security team can budget and a criminal group cannot readily buy. The open question is whether the vetting scales: Google says access is expanding to more partners, agencies and infrastructure providers through its Gemini for business API, and that Titanium reaches CodeMender for Beacon partners in the coming weeks. Each expansion widens the surface from which the weights' behaviour, though not the weights themselves, can be probed. Buyers should ask for independent replication of the SEC-bench and ExploitBench figures, and for the false-positive rate on the 140 Chrome findings, before treating the vendor's numbers as a procurement standard.
+
+Sources: Google DeepMind, "Gemini Titanium" launch post by Raluca Ada Popa, 16 December 2026 (blog.google); Google DeepMind Fairwind Program page; KrebsOnSecurity and Infrawatch as relayed by a DEV Community digest of 17 December 2026 (unverified by this desk). The pricing ratio, the 1,480 multiple and the per-group zero-day floor are Terekhin Digital calculations. Benchmark figures are Google's and have not been independently replicated.`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "xl",
+  source: "seed",
+}
+
+const i217_core: Article = {
+  slug: "google-december-2026-core-update-began-2-december-disclosed-16-december-14-days-late-spam-update-overlap",
+  title: "Google Tells Publishers on 16 December That Its Core Update Began on 2 December, 14 Days Earlier, With a Spam Update Inside the Window",
+  teaser: "The Search Status Dashboard entry went up at 08:35 PST on 16 December, per PPC Land. Google now expects completion in one to two weeks, and the UK's fair-ranking rule, which requires notice of significant changes, takes effect on 17 December.",
+  publishedAt: "2026-12-17T06:30:00.000Z",
+  imageUrl: UNSPLASH("photo-1460925895917-afdab827c52f", 600),
+  imageAlt: "Analytics dashboard on a laptop — Google's December core update was disclosed two weeks after it began",
+  keywords: ["Google core update", "Search Status Dashboard", "spam update", "CMA", "fair ranking", "Search Engine Roundtable", "PPC Land", "Google Watch"],
+  url: "/articles/google-december-2026-core-update-began-2-december-disclosed-16-december-14-days-late-spam-update-overlap",
+  content: `Google's December 2026 core update began on 2 December and was recorded on the company's Search Status Dashboard on 16 December, 14 days later, according to PPC Land. The entry was posted at 08:35 Pacific time on the 16th and says the rollout "may take up to 3 weeks to complete", which puts the latest end date at 23 December. Google Search Central said on X that it expects completion "in 1-2 weeks from now", which points to a window of 23 to 30 December. Search Engine Roundtable's Barry Schwartz reported the disclosure at 11:40 Eastern. For site owners, the practical consequence is that two weeks of traffic movement have already been absorbed under an unlabelled cause.
+
+The sequence matters because of what happened in between. On 24 November Google said only that a core update was "scheduled to be released in December 2026", with no day given. PPC Land reported on 9 December that the update had not started, on the strength of the dashboard at that time, and that report is now outdated. A separate spam update ran from 00:29 Pacific on 8 December to 04:45 on 9 December, about 28 hours by this desk's arithmetic, and so ran wholly inside the core update's rollout. A site that lost traffic on 8 December could have been touched by either system, or by both, and Google's dashboard did not say so at the time.
+
+Third-party volatility data is thin and should be read cautiously. Search Engine Roundtable recorded "a lot of chatter and volatility" from 11 December through the weekend of 12 and 13 December. A chart from the Wireboard service combining 17 tracking tools on a scale of zero to ten shows a reading near five on 2 December and a climb from about 10 December, but the article gives no figures from the individual tools, and the scale is an aggregate of vendor methodologies. Nothing in the public record says what share of queries the update affects.
+
+Google's own description is broad. The update, it says, "focuses on multiple improvements to how our systems understand and rank relevant content (including for longer and more complex questions), as well as improving personalized results for people who have personalization turned on." The scope is all locations and languages in which Search operates. The reference to longer and more complex questions is the part publishers should note: it is the query shape that AI Mode and AI Overviews attract, which suggests the core ranking systems are being tuned for conversational demand. That is an inference from Google's wording and not a statement the company has made.
+
+This is Google's fourth core update of 2026, after those of 27 March, 21 May and 10 November. The November update ran for 14 days, from 10 to 24 November, so the December rollout, if it ends on 23 December, will be about 21 days long. The December 2025 core update ran from 11 to 29 December and, unlike this one, was announced on the day it began. The longest rollout on Search Engine Roundtable's list is the March 2024 update at 45 days. A rollout that spans the Christmas period also compresses the window in which analysts can read clean data, since Google's documentation advises waiting at least a full week after completion before comparing Search Console figures.
+
+The disclosure lag is not only a courtesy issue. The UK Competition and Markets Authority imposed a fair-ranking conduct requirement on Google on 17 June 2026, to apply from 17 December, six months on. The requirement obliges Google to rank organic results, including in generative search features, on objective and non-discriminatory criteria and to give notice of material changes. According to PPC Land, it requires at least 30 business days' notice for actionable changes and 15 for significant ones. Whether a core update that began before the rule took effect and ends after it counts as a change under the rule is a question Google has not addressed, and the CMA's published page does not settle it.
+
+John Mueller of Google has said previously that the company generally does not announce a core update's stages as it rolls out. The independent consultant Gagan Ghotra asked publicly why the 2 December start was not disclosed on the day. Google has not said why the entry was posted late, what time on 2 December the rollout began, which ranking systems changed, or what proportion of queries is affected. It says it will update its ranking release history page when the rollout is complete.
+
+For marketing teams the action is conservative. Record a daily baseline by device and landing-page group, mark 2 December, 8 to 9 December and the completion date on the same chart, and refrain from attributing movements to content decisions until the rollout is declared finished and a week has passed. Disclosures of this kind will be tested in the UK from today.
+
+Sources: PPC Land, "Google started its December core update 14 days before saying so", December 2026; Google Search Status Dashboard and Google Search Central post on X, 16 December 2026, as reported there; Search Engine Roundtable report of 16 December 2026; UK CMA, Google search fair ranking conduct requirement (gov.uk). The 28-hour and 21-day durations are Terekhin Digital calculations.`,
+  category: "MarTech",
+  author: "H. Terekhin",
+  size: "md",
+  source: "seed",
+}
+
+const i217_exa: Article = {
+  slug: "exa-500-million-series-d-7-billion-valuation-menlo-ventures-search-engine-for-ai-agents-december-2026",
+  title: "Exa Raises $500 Million at $7 Billion for a Search Engine Built for AI Agents, Tripling Its Valuation in About Seven Months",
+  teaser: "Fortune reports that Menlo Ventures led the Series D, with more than 7,000 customers including Amazon Web Services and Vercel. Revenue was not disclosed, so the multiple cannot be calculated.",
+  publishedAt: "2026-12-17T07:00:00.000Z",
+  imageUrl: UNSPLASH("photo-1559136555-9303baea8ebd", 600),
+  imageAlt: "Colleagues around a table in a start-up office — Exa has raised $500 million to build search for AI agents",
+  keywords: ["Exa", "Series D", "Menlo Ventures", "AI agents", "search API", "Will Bryk", "Matt Murphy", "Round Report", "Compute & Capital"],
+  url: "/articles/exa-500-million-series-d-7-billion-valuation-menlo-ventures-search-engine-for-ai-agents-december-2026",
+  content: `Exa, which sells a search engine meant to be used by AI systems and not by people, has raised $500 million in a Series D round at a valuation of $7 billion, Fortune reported exclusively on 9 December. Menlo Ventures led the round, with a team led by Matt Murphy, and participants include TCV, Tiger Global, Evantic Capital, Madrona and Sapphire Ventures. The company's previous round, a $250 million Series C, valued it at $2.2 billion about seven months earlier. The valuation has therefore multiplied by about 3.2 in that period, by this desk's arithmetic, and the new money is double the last cheque.
+
+The customer list is the evidence of traction on offer. Fortune puts the number of customers above 7,000, among them Amazon Web Services, Cognition, Firefox, Legora, Vercel and Mercor. Exa did not disclose revenue or annual recurring revenue, and so the round cannot be expressed as a multiple, which is the figure this title's Round Report normally prints. A reader should not infer a multiple from the customer count: a developer on a pay-per-query plan and a cloud provider embedding the service are both customers.
+
+The business is a bet on a specific change in who searches. Exa's co-founder, Will Bryk, told Fortune: "We're the first search engine for the AIs to use." Murphy, for Menlo, said: "We're not looking for the best link. We're looking for the best information." The distinction is architectural. A conventional engine returns ranked links for a person to read and weigh. An agent needs passages and structured data it can act on, returned quickly and at a cost per call that fits inside a multi-step task. If agents make a growing share of queries, the economics of crawling, ranking and attribution change with them.
+
+That is the connection to this title's second column. Publishers measuring their exposure to AI answers have focused on the large consumer products. A retrieval layer sold to developers is a separate channel, and one that does not necessarily send a visitor, a click or a referrer header back to the source. Exa's customers include coding and legal-research agents, whose users never see a results page. For a publisher the question is whether its content is being read by software on behalf of someone who will never visit, and whether a licensing arrangement or a block is the proper response. Nothing in Fortune's account describes Exa's licensing terms with publishers, and this desk does not know them.
+
+The size of the cheque also says something about the capital market. A $500 million Series D for a search start-up would have been unusual two years ago. Here it follows a year in which investors have paid steeply for infrastructure that sits between models and the web, and it places Exa in a class with the largest private AI infrastructure rounds of the month. The investor list mixes growth funds and crossover funds, which tends to indicate that a later financing or listing is being priced in, although neither Fortune nor the company has said so.
+
+Risks are easy to name. Exa depends on access to web content that site owners can restrict, and on competition from the search providers that already index the web at far greater scale and whose own agent products can reach their indices directly. Cloud providers that are customers can also become competitors. Its pricing power depends on whether agent builders see retrieval as a differentiated input or a commodity to be swapped for the cheapest source.
+
+For readers who buy or build agents, the lesson of the round is practical. Retrieval quality is becoming a line item with its own vendor, and the contract should say where results come from, how they are cached, and what the vendor does about publishers' directives. Procurement teams should ask for those answers in writing before volume grows.
+
+Sources: Fortune, "Exa, the search engine built for AI agents, secures $500 million Series D" (exclusive), 9 December 2026, including quotes from Will Bryk and Matt Murphy. Revenue was not disclosed. The valuation multiple of about 3.2 is a Terekhin Digital calculation from the two stated valuations.`,
+  category: "Venture",
+  author: "P. Castellan",
+  size: "md",
+  source: "seed",
+}
+
+const i217_cyera: Article = {
+  slug: "cyera-1-billion-series-h-20-billion-valuation-cyberstarts-third-round-2026-december-2026",
+  title: "Cyera Raises $1 Billion at $20 Billion, Its Third Round of 2026, Lifting Its Valuation From $9 Billion in January",
+  teaser: "Tech Funding News reports that Cyberstarts led the Series H and that the company has spent $1.4 billion on six acquisitions in two years, according to Forbes. The article's own totals do not reconcile.",
+  publishedAt: "2026-12-17T07:15:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Cyera", "Series H", "Cyberstarts", "data security", "AI agents", "Yotam Segev", "Round Report"],
+  url: "/articles/cyera-1-billion-series-h-20-billion-valuation-cyberstarts-third-round-2026-december-2026",
+  content: `Cyera, a data-security company, has raised $1 billion in a Series H at a valuation of $20 billion, Tech Funding News reported on 16 December. Cyberstarts led, with participation from Accel, Blackstone, Coatue, Goldman Sachs Alternatives, Morgan Stanley Investment Management, Sequoia, Temasek and existing investors. The valuation compares with $12 billion in June, when the company raised $600 million, and $9 billion in January, when it raised $400 million. That is an increase of 122 per cent in eleven months, a Terekhin Digital calculation from the three stated valuations. Annual recurring revenue was not stated, so no multiple can be given.
+
+The three rounds named in the article add up to $2.0 billion, though the same article says Cyera raised $2.4 billion in 2026. The text does not explain the $400 million gap, and this desk has not been able to resolve it from a primary source; readers should treat the larger figure with caution. The funds, the report says, will go to research and development, international expansion and acquisitions. Forbes, as cited by Tech Funding News, puts spending on six acquired start-ups at $1.4 billion over two years, and the company bought the data-lake business Ryft in April. Tom Schmit has joined as president.
+
+The commercial claims come from management. Yotam Segev, the chief executive and co-founder, says Cyera is building "the intelligence that closes that gap", by unifying data, identity and business context. He says 40 per cent of the Fortune 50 already work with the company, and that the number of customers using three or more products has grown by nearly 40 per cent in two quarters. Neither figure has been independently checked. Gili Raanan of Cyberstarts, the lead investor, said no company was better placed to define how enterprises adopt and secure AI at scale, which is the investor's thesis stated plainly.
+
+The thesis is that AI agents multiply the number of systems that read corporate data, and that knowing what data exists and who or what may touch it becomes the control point. It is the same dynamic that makes the Gemini Titanium announcement in today's lead notable from the defender's side. The round's pace, three financings in a year, is the kind this title's policy flags as a signal of momentum and also of a market priced for continuing growth.
+
+Sources: Tech Funding News, "From $9B to $20B in 2026: Cyera raises another $1B", 16 December 2026, citing Forbes and statements by Yotam Segev and Cyberstarts. The 122 per cent valuation increase is a Terekhin Digital calculation. Revenue, round-by-round totals for the year and customer counts are as reported and unverified.`,
+  category: "Venture",
+  author: "P. Castellan",
+  size: "xs",
+  source: "seed",
+}
+
+const i217_index: Article = {
+  slug: "anthropic-economic-index-undercurrents-ai-productivity-0-3-to-1-point-december-2026",
+  title: "Anthropic's Economic Index Puts AI's Contribution to US Productivity Growth at 0.3 to 1 Point a Year, Against a Naive Estimate of 4.4",
+  teaser: "The Anthropic report published on 15 December finds productivity up more than 20 per cent in AI-exposed industries since late 2022, against 3 per cent elsewhere, but cautions that AI is probably not the only cause. The survey panel is of about 650 Claude users.",
+  publishedAt: "2026-12-17T07:30:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Anthropic", "Economic Index", "productivity", "labour market", "AI exposure", "AI Policy Desk"],
+  url: "/articles/anthropic-economic-index-undercurrents-ai-productivity-0-3-to-1-point-december-2026",
+  content: `Anthropic's Economic Index report for December, titled "Undercurrents" and published on 15 December, estimates that AI has added 0.3 to 1 percentage point a year to US labour-productivity growth since 2025, which the authors call a cautious estimate. A regression across industries implies a larger effect: a 10-point rise in AI exposure is associated with 2.4 points a year of faster productivity growth, with a 95 per cent confidence interval of 1.2 to 3.5. Extrapolated naively, that would mean 4.4 points a year attributable to AI, a figure the authors say is hard to reconcile with other data. Other estimates they cite are close to the low end: about 0.4 points from worker time-saving surveys, about 0.3 from an executive survey and 0.6 in 2025 from a survey of chief financial officers.
+
+The headline contrast is stark. Productivity in the most AI-exposed industries is up by more than 20 per cent since late 2022, against 3 per cent in the less exposed. Since 2025 the most exposed quarter of industries has grown about 6 points a year faster than the rest, after controls. US labour productivity overall has grown 2.8 per cent a year since 2023, against 1.3 per cent in 2012 to 2019. The authors stop short of attribution and list remote work, interest rates and trade as confounders, and they note that the 2025 start date was partly chosen after looking at the data.
+
+The labour-market findings are quieter. Unemployment was 4.0 per cent in November on the Current Population Survey, and the gap between exposed and other workers has held at about one point since 2022. Real hourly pay has stagnated for both groups since 2025, and the labour share has declined again. Among firms, 25 per cent now use AI according to Census data, up from 17 per cent a year earlier, and 46 per cent in the information sector. Computing enrolment at four-year colleges is down nearly 20 per cent from its 2024 peak.
+
+The survey is the weakest element: a panel of about 650 Claude users on personal plans, April to October 2026. Of workers in more exposed jobs, 84 per cent say AI raises their productivity "a lot" or "enormously", up from 73 per cent. Only 49 per cent of employees expect AI to raise their pay, against 78 per cent of business owners. Because respondents are users of the publisher's own product, the report's perception data describe a self-selected group, and Anthropic says so.
+
+Sources: Anthropic, "Anthropic Economic Index: Undercurrents", 15 December 2026 (anthropic.com/research). All figures are Anthropic's; the report has not been independently replicated by this desk.`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "xs",
+  source: "seed",
+}
+
+const i217_mna: Article = {
+  slug: "global-ma-4-9-trillion-2026-second-highest-year-tech-record-crowdstrike-zscaler-44-billion-december-2026",
+  title: "Bloomberg: Announced Deals Reach $4.9 Trillion in 2026, 8 Per Cent Short of the 2021 Record, With Tech Setting a Second Straight Annual High",
+  teaser: "PYMNTS, relaying Bloomberg News data on 16 December, lists CrowdStrike's roughly $44 billion bid for Zscaler and SpaceX's $60 billion purchase of Cursor among the year's largest. The total might have beaten 2021 had a SpaceX-Tesla merger not been called off.",
+  publishedAt: "2026-12-17T07:45:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["M&A", "Bloomberg", "CrowdStrike", "Zscaler", "Cursor", "SpaceX", "Hugging Face", "Nvidia", "Round Report"],
+  url: "/articles/global-ma-4-9-trillion-2026-second-highest-year-tech-record-crowdstrike-zscaler-44-billion-december-2026",
+  content: `Companies have announced $4.9 trillion of transactions in 2026, the second-highest annual total on record, according to Bloomberg News data relayed by PYMNTS on 16 December. The record is $5.3 trillion, set in 2021, so this year stands about 8 per cent below it, a Terekhin Digital calculation from the two figures. The technology sector set a new M&A record for the second year running, though the article gives no dollar value for it, and says AI "reportedly helped fuel" the year without stating a share of the total.
+
+Three technology deals are named. CrowdStrike has agreed to buy Zscaler for about $44 billion, which the article calls the largest cybersecurity acquisition ever. SpaceX has bought the AI coding start-up Cursor for $60 billion. Nvidia has agreed to buy Hugging Face for around $13 billion. Sizes vary by a factor of more than four, but all three are purchases of a distribution layer for AI, whether a security perimeter, a developer tool or a model hub, by a company that sells compute or defence against it.
+
+The headline total carries an asterisk. It might have passed the 2021 record had SpaceX and Tesla not called off plans for what would have been the second-largest corporate merger ever, according to PYMNTS. Nothing is said of that deal's size, and this desk does not know it.
+
+Bankers quoted expect the pace to hold. Kim Posnett, co-head of investment banking at Goldman Sachs, cited the pace of innovation and the scale of opportunity. Jens Welter, co-head of North America investment banking coverage at Citigroup, said the "why wait?" mantra applies where regulatory approvals may be harder to get, and the article adds that US regulators remain pro-consolidation. Both are interested parties, since advisers are paid on completion. For this title's readers the implication is that acquirers, not public markets, are currently the main exit route for AI infrastructure and tooling companies, and that deal windows could narrow if the regulatory stance changes.
+
+Sources: PYMNTS, "AI Deals Give Wall Street a Record $4.9 Trillion Year", 16 December 2026, citing Bloomberg News data. The deal values are as reported there and were not checked against filings by this desk. The 8 per cent gap is a Terekhin Digital calculation.`,
+  category: "Venture",
+  author: "P. Castellan",
+  size: "xs",
+  source: "seed",
+}
+
+const i217_deepseek: Article = {
+  slug: "deepseek-v4-1-flash-1214-requesty-coding-benchmark-113-of-129-go-tasks-87-6-per-cent-december-2026",
+  title: "DeepSeek's V4.1 Flash 1214 Solves 113 of 129 Go Tasks at About $0.13 Each, a Benchmark Finds, Tying for Fourth of 36 Models",
+  teaser: "Requesty's coding benchmark, run once per model, shows accuracy up from 72.9 to 87.6 per cent on the October checkpoint. Four tasks were flagged for possible answer leaks, and without them the score is 84.5 per cent.",
+  publishedAt: "2026-12-17T08:00:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["DeepSeek", "V4.1 Flash", "Requesty", "coding benchmark", "open weights", "inference economics", "Frontier Watch"],
+  url: "/articles/deepseek-v4-1-flash-1214-requesty-coding-benchmark-113-of-129-go-tasks-87-6-per-cent-december-2026",
+  content: `DeepSeek's V4.1 Flash 1214, a new checkpoint of its open-weight Flash model, solved 113 of 129 real Go backend tasks on the Requesty Coding Benchmark, a rate of 87.6 per cent, according to the benchmark's operator. The result ties it for fourth place out of 36 models, alongside Claude Sonnet 5.5 and GPT-6 Astra. Ahead of it are Claude Opus 5.5 at 92.2 per cent, Claude Fable 5.1 at 89.1 per cent and Gemini 4 Argon at 88.4 per cent. The full run cost $14.86, which works out at about $0.13 per solved task.
+
+The gain on the previous checkpoint, dated 1017, is large. Overall accuracy rose from 72.9 to 87.6 per cent, about 15 points, with the biggest improvements on the hardest tasks: the "xhard" tier rose from 46.7 to 83.3 per cent, and the "xtreme" tier from 27.8 to 55.6 per cent. Cost per solved task barely moved, at $0.132 against $0.120. On tasks both versions solved, the new one needed a median 22 turns against 26 and generated 261 tokens a second against 162.
+
+The caveats are those of a single vendor-neutral run, and Requesty states them. Each model was run once, so results may vary by a few points. Four tasks were flagged for possible answer leaks, and without them the new checkpoint scores 84.5 per cent. Leaderboard rows were run on different dates. For a buyer, the comparison that matters is cost: the three models ahead of it on the board cost, by an aggregator's summary of the same benchmark, between $1.01 and $3.90 per solved task, roughly eight to thirty times as much. The Requesty write-up recommends moving from the 1017 or original V4.1 Flash to the new checkpoint; this desk has not tested it.
+
+Sources: Requesty, "DeepSeek V4.1 Flash 1214 coding benchmark", December 2026 (requesty.ai); the cost range for the top three is from a secondary digest of the same data. The cost multiples are Terekhin Digital calculations from the stated per-task costs.`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "xs",
+  source: "seed",
+}
+
+const i217_cma: Article = {
+  slug: "cma-google-fair-ranking-conduct-requirement-takes-effect-17-december-2026-publishers-notice",
+  title: "The UK's Fair-Ranking Rule for Google Search Takes Effect on 17 December, Six Months After the CMA Imposed It on 17 June",
+  teaser: "The Competition and Markets Authority requires objective, non-discriminatory ranking of organic results, including in generative search features, and notice of material changes. Its page does not state the effective date; this desk derived it from the six-month term.",
+  publishedAt: "2026-12-17T08:15:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["CMA", "Google", "fair ranking", "conduct requirement", "strategic market status", "publishers", "Google Watch"],
+  url: "/articles/cma-google-fair-ranking-conduct-requirement-takes-effect-17-december-2026-publishers-notice",
+  content: `The UK Competition and Markets Authority's fair-ranking conduct requirement for Google's general search services is due to apply from today, 17 December, six months after the regulator imposed it on 17 June 2026. The CMA's published page records the imposition date but not the commencement date; the 17 December date is derived from the notice's six-month term, as reported by PPC Land, and should be confirmed against the notice itself. The requirement follows the CMA's designation of Google with strategic market status and a public consultation.
+
+The text asks three things of Google. First, it must rank organic search results using objective and non-discriminatory criteria, including inside generative search features, although the CMA page does not name AI Overviews. Second, it must explain how organic results are ranked and give notice and information about material changes that could affect publishers, with the stated aim of reducing avoidable costs for them. Third, publishers must be able to raise concerns effectively about manual actions and about changes that could have a distortive or adverse effect on UK markets. A compliance reporting notice was issued on the same day as the requirement, and the CMA published a summary and last updated its page on 4 August 2026.
+
+PPC Land reports the notice periods as at least 30 business days for actionable changes and 15 for significant changes. The detail matters for the core update covered elsewhere in this issue, which began on 2 December, was disclosed on 16 December and may finish on 30 December. Whether it falls under the rule is open. The CMA's interpretative notes say Google may take a different approach if it can show to the CMA that its approach complies, which leaves room for negotiation.
+
+For UK publishers the rule is a lever, not a guarantee. It does not give a right to rank, and it does not describe which ranking systems must be disclosed. What it creates is a record: a dated notice, or its absence, that a complaint can cite. Publishers who log traffic by day and by landing page now hold the evidence that will make a complaint credible.
+
+Sources: UK Competition and Markets Authority, "Google search fair ranking conduct requirement" (gov.uk), including the final decision, notice and interpretative notes; PPC Land on notice periods, December 2026. The 17 December effective date is derived from the six-month term and not stated on the CMA page.`,
+  category: "MarTech",
+  author: "H. Terekhin",
+  size: "xs",
+  source: "seed",
+}
+
 export const ISSUES: Issue[] = [
+  {
+    number: 217,
+    date: "2026-12-17",
+    label: "Thursday, 17 December 2026",
+    lead: i217_lead,
+    secondary: [i217_core, i217_exa],
+    briefs: [
+      i217_cyera,
+      i217_index,
+      i217_mna,
+      i217_deepseek,
+      i217_cma,
+    ],
+  },
   {
     number: 216,
     date: "2026-12-15",
