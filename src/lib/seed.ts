@@ -5857,7 +5857,233 @@ Sources: UK Competition and Markets Authority, "Google search fair ranking condu
   source: "seed",
 }
 
+// ─── ISSUE 218 — FRIDAY, 18 DECEMBER 2026 ────────────────────────────────────
+
+const i218_lead: Article = {
+  slug: "mistral-5-flash-nano-open-weights-422b-24b-active-40-4-intelligence-index-december-2026",
+  title: "Mistral 5 Flash Scores 40.4 on the Artificial Analysis Index at $0.60 per Million Output Tokens, With Open Weights and a Gate on Offensive Cyber Use",
+  teaser: "Mistral's 17 December post gives the 422-billion-parameter Flash and the 95-billion-parameter Nano preview status. The index scores come from Artificial Analysis; the coding and agentic results are Mistral's own, run on its internal monorepo.",
+  publishedAt: "2026-12-18T06:00:00.000Z",
+  imageUrl: UNSPLASH("photo-1620712943543-bcc4688e7485"),
+  imageAlt: "A circuit board in close-up — Mistral has released two open-weight models built with Nvidia",
+  keywords: ["Mistral", "Mistral 5 Flash", "Mistral 5 Nano", "open weights", "Nvidia", "Nemotron Coalition", "Artificial Analysis", "inference economics", "Frontier Watch"],
+  url: "/articles/mistral-5-flash-nano-open-weights-422b-24b-active-40-4-intelligence-index-december-2026",
+  content: `Mistral released two open-weight models on 17 December, Mistral 5 Flash and Mistral 5 Nano, and priced the larger at $0.60 per million output tokens. Flash has 422 billion parameters in total and 24 billion active on any one token; Nano has 95 billion in total and 7 billion active. Mistral calls both preview releases, says they were built with Nvidia as part of the Nemotron Coalition, and gives weights through Hugging Face, with hosted access through its own platform and OpenRouter. The post does not state a context window, which is an omission a buyer will want filled before committing a workload.
+
+The headline score is independent. Artificial Analysis puts Flash at 40.4 on its Intelligence Index and Nano at 35.6, and Mistral says that places the pair in two of the top five positions among open-weight models. The comparison with the year's other releases is informative. A tracker of December launches lists Meta's Muse Ember 1.1 at 41 on the same index and Amazon's open-weight Ergo at 38, so Flash sits within one point of Meta's model and two above Amazon's. Those figures come from a secondary tracker and are not checked against Artificial Analysis by this desk. The point they support is narrow: the open-weight tier now clusters tightly around 40 on this index, and the differences between its members are small beside the differences in price.
+
+Price is where the release is aggressive. Flash costs $0.21 per million input tokens, $0.025 for cached input and $0.60 for output. Nano costs $0.105, $0.0125 and $0.30 respectively, exactly half of Flash on every line. For comparison, the cyber model Google announced on 16 December and covered in this title on 17 December is priced at $30 per million output tokens, which is 50 times Flash's output price, by this desk's arithmetic. The two are not substitutes, since Google's model is gated and aimed at finding vulnerabilities, but the ratio shows how wide the price range of useful models has become within one week.
+
+The architecture explains the price. Flash activates about 5.7 per cent of its parameters per token (24 of 422 billion), and Nano about 7.4 per cent (7 of 95 billion), figures this desk derived from Mistral's numbers. Mixture-of-experts designs pay for the active parameters at inference but must hold all of them in memory, which is why Nano's claim to run on a single Nvidia Hopper GPU matters: it puts a model scoring 35.6 on the index inside one accelerator. Mistral says Nano is about one-tenth the size of the average frontier model and runs more than 15 times faster than its predecessor Mistral Large 4 while outperforming it on the internal coding test.
+
+That internal test is the least checkable claim and the one most relevant to enterprise buyers. On 200 held-out merged pull requests from Mistral's own monorepo, the company reports that Devstral 2 solved 6 per cent, Mistral Large 4 solved 60 per cent and Flash solved 77 per cent. A move from 6 to 77 per cent is 71 points, but the benchmark was built and run by the vendor on its own code, and a held-out set of 200 is small enough that a few tasks move the score by a point or more. On a separate internal agentic benchmark of 301 tasks, Flash scores 45 percentage points above Large 4. Mistral also says Flash is the best open model on CritPt, a hard physics subset, and ahead of one of Anthropic's models there, although its page refers to that model under two version numbers, 5.1 and 5.2, so the comparison cannot be pinned down from the post alone.
+
+Third-party evidence is thinner and more modest. In blind comparisons run by Surge AI, Flash was preferred to Kimi K3.1 in 68 per cent of matchups and to DeepSeek V4.1 Flash 1214 in 64 per cent. A secondary digest of the same data adds that Anthropic's Opus 5.5 beat Flash in 72 per cent, which this desk could not confirm on Mistral's page. The honest reading is that Flash is the strongest open model of its class on these tests and is not a match for the best closed ones.
+
+The licence and the safety design are the policy content. The Mistral Ecosystem Open-Weight 5 licence is a modified MIT licence: free to use, with restrictions on model hosters and large companies that earn significant revenue from it, and with testing and benchmarking expressly allowed. The page does not give the revenue threshold. On cyber, Mistral says Flash and Nano refuse more malicious cyber requests than any open-weight model at the frontier, according to internal tests and public suites including CyberSecEval 4, StrongREJECT and JailbreakBench, while offensive-security use is open only to vetted partners through a know-your-customer Cyber Program. Nano ties for the highest score among open models on the Artificial Analysis Cyber Index despite being 28 times smaller than the model it ties with. Multiplying 95 billion by 28 gives roughly 2.7 trillion parameters, a figure this desk infers and Mistral does not state.
+
+There is an odd tension in that design. Open weights cannot be recalled, so the safeguard is a refusal tuned into a model that anyone can fine-tune. Google chose the opposite route on 16 December, withholding its model behind identity checks. Whether that distinction holds will be tested by the first published fine-tune that removes the refusals.
+
+What changes in practice is the cost floor for agent workloads that can tolerate open weights. A team running a coding agent that consumes 100 million output tokens a month would pay $60 at Flash's rate, against $3,000 at a price of $30, a gap that dwarfs the engineering cost of switching. The release is a preview, the context window is unstated and the strongest results are the vendor's own; those three facts bound how much weight a procurement team should put on it. Within those limits it is the clearest sign this week that the price of near-frontier capability keeps falling faster than the capability rises.
+
+Sources: Mistral AI, "Mistral 5 Nano and Flash", 17 December 2026 (mistral.ai/news/mistral-5); Artificial Analysis model pages as cited by Mistral; Surge AI blind comparisons as cited by Mistral; a December 2026 release tracker (thursdai.news) for the Muse Ember 1.1 and Ergo index scores. The percentages of active parameters, the 50-times price ratio, the 71-point gain, the 2.7-trillion inference and the 100-million-token example are Terekhin Digital calculations. Benchmark results other than the index scores are Mistral's and have not been independently replicated.`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "xl",
+  source: "seed",
+}
+
+const i218_index: Article = {
+  slug: "anthropic-economic-index-december-2026-productivity-20-per-cent-exposed-industries-no-unemployment-effect",
+  title: "Anthropic's Economic Index Finds Productivity 20 Per Cent Above 2022 in AI-Exposed Industries, Against 3 Per Cent Elsewhere, and No Effect on Unemployment Yet",
+  teaser: "The company's own December report, covered by The Decoder, estimates AI's contribution at 0.3 to 1 percentage point of annual US productivity growth since 2025. A naive extrapolation of the gap would give 4.4 points, which Anthropic says it rejects.",
+  publishedAt: "2026-12-18T06:30:00.000Z",
+  imageUrl: UNSPLASH("photo-1551288049-bebda4e38f71", 600),
+  imageAlt: "Charts on a screen — Anthropic's Economic Index compares productivity across 63 industries",
+  keywords: ["Anthropic", "Economic Index", "productivity", "unemployment", "AI exposure", "labour market", "Frontier Watch"],
+  url: "/articles/anthropic-economic-index-december-2026-productivity-20-per-cent-exposed-industries-no-unemployment-effect",
+  content: `Anthropic's December 2026 Economic Index report finds that output per hour in the most AI-exposed US industries is more than 20 per cent above its late-2022 level, against a gain of 3 per cent in the least exposed, such as trucking and retail. The Decoder, which reported the findings on 16 December, says the analysis combines public US economic data, Anthropic's own surveys and anonymised Claude usage data, and groups 63 industries by how often people already use Claude for the tasks typical of each. The author of the report is the maker of the product whose exposure is being measured, and every number below should be read with that in mind.
+
+The productivity gap is the part Anthropic is most confident about. Since 2025, productivity growth has accelerated by more in AI-exposed industries: the most exposed quarter of industries grew 6 percentage points faster per year than the rest of the economy. According to The Decoder's summary, the gap holds after accounting for interest rates and trade, and Anthropic rules out remote work as the cause. What it declines to do is attribute the whole gap to AI. A direct extrapolation would put AI's contribution at 4.4 percentage points of annual growth; Anthropic's own estimate is 0.3 to 1 percentage point. The upper end is therefore less than a quarter of the naive figure, by this desk's arithmetic, and the lower end is under a tenth of it. For a company with an interest in a large number, the restraint is notable, and it is the figure that macroeconomists will probably cite.
+
+The labour-market finding is a null result with qualifications. US unemployment is 4.0 per cent in official data, and the report finds no AI effect on either unemployment or real wages when high-exposure and low-exposure occupations are compared. Wages have stagnated in both groups since 2025. The report notes that some studies point to a weaker job market for young college graduates in exposed fields, and it says AI so far handles individual tasks and not whole jobs. A related data point from the National Student Clearinghouse, cited in the report, is that computing enrolment at four-year US colleges has fallen by nearly 20 per cent from its 2024 peak, after rising 54 per cent between 2017 and 2024. Enrolment is a lagging and noisy signal, and the report does not claim it is caused by AI.
+
+The survey evidence is small and self-reported. About 650 workers were surveyed in April and October 2026. The share reporting large productivity gains rose from 73 to 84 per cent in high-exposure occupations and from 61 to 67 per cent elsewhere. The share who think AI could fully handle their tasks rose from 36 to 44 per cent. About 10 per cent expected to lose their own job within 12 months, but the same respondents put the risk at 21 per cent for senior colleagues and 34 per cent for junior ones. That pattern, in which people judge others to be more exposed than themselves, is common in labour surveys and should temper the headline of 10 per cent.
+
+Interviews with 58 enterprise customers add colour without numbers. AI is more likely to replace modular, easily outsourced work than complex, multifaceted roles, and some companies have scaled back offshore customer-service contracts. Anthropic also reports that outside information technology, law and education, workers use Claude more for programming than for their core professional work: in sales, 34 per cent of work-related conversations involved technical tasks and 6 per cent involved selling. The sample covers personal accounts only, which skews towards individual users who choose to use the product at work.
+
+For readers deciding on investment, the report supports a cautious reading. A productivity effect is visible and probably real, but at 0.3 to 1 point of annual growth it is an order of magnitude smaller than the headline gap, and it has not yet shown up in joblessness or pay. Anthropic now publishes the index monthly, with data on Hugging Face, which will allow outside economists to test the claims, and the next releases will show whether the junior-employment signal strengthens.
+
+Sources: Anthropic, Economic Index December 2026 report (anthropic.com/research/economic-index-december-2026-report), as summarised by The Decoder, "AI isn't killing US jobs yet, Anthropic says", 16 December 2026; National Student Clearinghouse enrolment data as cited in the report. The comparison of the 4.4-point and 0.3-to-1-point estimates is a Terekhin Digital calculation. The report's findings come from the company that sells the product measured, and its survey sample of about 650 is small.`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "md",
+  source: "seed",
+}
+
+const i218_agents: Article = {
+  slug: "openai-says-chatgpt-agent-blocking-fell-more-than-half-top-1000-sites-amazon-ebay-united-still-block",
+  title: "OpenAI Says Sites Block ChatGPT Agents Less Than Half as Often, but Publishes No Rates; Amazon, eBay and United Still Refuse",
+  teaser: "The claim, reported by TNW citing Bloomberg, covers the top 1,000 websites over a few weeks in November. OpenAI's head of app platform did not disclose starting or ending rates, so the drop cannot be sized.",
+  publishedAt: "2026-12-18T07:00:00.000Z",
+  imageUrl: UNSPLASH("photo-1559136555-9303baea8ebd", 600),
+  imageAlt: "Shoppers at a checkout counter — OpenAI is negotiating how agents may pay on retailers' sites",
+  keywords: ["OpenAI", "ChatGPT agents", "bot blocking", "Cloudflare", "Shopify", "ChatGPT Wallet", "agentic commerce", "GEO Signal"],
+  url: "/articles/openai-says-chatgpt-agent-blocking-fell-more-than-half-top-1000-sites-amazon-ebay-united-still-block",
+  content: `OpenAI says that blocking of its ChatGPT agents fell by more than half across the top 1,000 websites over a couple of weeks in November, according to TNW, which cited Bloomberg's report of 16 December. The claim was made by Glen Coates, OpenAI's head of app platform. He did not publish the underlying rates, and neither article describes how they were measured, so the claim cannot be converted into a number of sites. A fall from 40 per cent to 19 per cent and a fall from 4 per cent to 1.9 per cent are both "more than half", and they mean very different things for a retailer deciding whether agents will reach its shelves.
+
+The holdouts are named. Amazon, eBay and United Airlines keep blanket bans on third-party agents. The reasons given in the report are the protection of customer data and the scraping of copyrighted material. Walmart takes the opposite course: it gives agents their own spending limits, which Amazon does not. That contrast describes the two strategies available to a large retailer. One treats an agent as an intruder on a page that was designed for a person. The other treats it as a new kind of customer with its own credentials and limits.
+
+The technical change behind the fall is about identity. OpenAI is building ways to tell a site that an agent is acting for a real ChatGPT user, and its guide for site owners covers letting its cloud browser through Cloudflare and Vercel, both of which can verify its signed traffic. Cloudflare matters here because it has blocked agent bots by default on the ad-supported pages of new sites since September, so a verification route through Cloudflare is what turns a default block into an allowed visit. The report does not say how many of the sites that stopped blocking did so because of this route.
+
+Payment is the second change. OpenAI launched ChatGPT Wallet in November so that agents can pay without seeing a user's card, and it is in talks with Shopify, Coates's former employer, on checkout approvals that would, in the report's words, "attest that the user gave their explicit consent." The same report cites a McKinsey estimate that AI shopping agents will drive $1 trillion of US economic activity by 2030. This desk has not seen the McKinsey document, and a forecast of that kind is a statement of ambition and not a measurement.
+
+The consequence for marketers is a measurement problem as much as an access problem. A visit by an agent that is allowed in produces a session in analytics with no person behind it, and an agent that is blocked produces nothing at all. Publishers and merchants that have treated agent traffic as a cost to be minimised will now have to separate it from human traffic, decide which agents they want and set terms for those they do. The earlier data on this title's pages, that ChatGPT referrals are about 200 times smaller than Google's, suggests how little of today's traffic agents account for, and why a halving of blocks from an unstated base does not yet show up in referral logs.
+
+The practical step for a site owner is to review the bot-management rules at the content-delivery layer now and to log agent user-agents separately, because the default will change from block to verify. Whether OpenAI's identity scheme becomes a standard or one vendor's convention will depend on how many other agent makers adopt something similar.
+
+Sources: TNW, "OpenAI says big websites block its ChatGPT agents half as often", 16 December 2026, citing Bloomberg and statements by Glen Coates; McKinsey estimate as cited there (not seen by this desk); this title's coverage of ChatGPT referrals, 14 December 2026. The illustrative percentages are hypothetical and are not OpenAI data.`,
+  category: "MarTech",
+  author: "H. Terekhin",
+  size: "md",
+  source: "seed",
+}
+
+const i218_allpurpose: Article = {
+  slug: "all-purpose-180-million-nea-series-a-agent-swarms-no-revenue-four-months-old-december-2026",
+  title: "All Purpose Raises $180 Million at Over $1 Billion for Agent Swarms Four Months After Launch, With No Revenue",
+  teaser: "SiliconANGLE reports that NEA led the Series A, with more than 20 other investors; the Wall Street Journal says the money came across three rounds. The company, founded in August 2026, has generated no revenue, so no multiple can be given.",
+  publishedAt: "2026-12-18T07:15:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["All Purpose", "NEA", "Series A", "AI agents", "swarms", "Andrew Schoen", "Round Report"],
+  url: "/articles/all-purpose-180-million-nea-series-a-agent-swarms-no-revenue-four-months-old-december-2026",
+  content: `All Purpose Inc., a start-up that launched in August 2026, announced on 15 December that it has raised $180 million at a post-money valuation above $1 billion, according to a report by Diego Almada Lopez that cites SiliconANGLE. NEA led the Series A. More than 20 other investors took part, among them Menlo Ventures, First Round Capital, Sequoia Capital, Mozilla Ventures and Databricks. The Wall Street Journal reported that the money arrived in three separate rounds, which means $180 million is a cumulative figure and the valuation applies to the latest of them.
+
+The company sells what it calls an adaptive configuration layer that coordinates teams of AI agents, described as "swarms", to enterprise customers in the private and public sectors. It says the system is "built around safety and human oversight", so that people can monitor and control what agents do. Andrew Schoen is chief executive, Furong Huang chief science officer and John Dickerson chief technology officer. The funds are to go to research staff, compute and academic partnerships.
+
+The numbers that normally anchor a Round Report are missing. All Purpose was about four months old at the announcement and has generated no revenue, so there is no annual recurring revenue to divide into the valuation. The only ratio available is time: a valuation of more than $1 billion on a company that is roughly 120 days old. Investors here are paying for a team and a thesis, namely that coordinating many agents is a separate layer from building one. This desk cannot assess the product, which the reports describe only in general terms.
+
+The round belongs to a pattern in this month's coverage: Exa raised $500 million at $7 billion, and Cyera $1 billion at $20 billion, but both of those companies disclosed customers or revenue-linked claims. All Purpose has disclosed neither. The round's three tranches, and the presence of a data platform, Databricks, among the investors, suggest strategic interest alongside financial interest. A reader should treat the valuation as a statement about the cost of securing a place in the cap table of a research-led company, not about the business it has built.
+
+Sources: SiliconANGLE and Crypto Briefing report by Diego Almada Lopez, 15 December 2026; Wall Street Journal as cited there. The 120-day estimate is a Terekhin Digital calculation from the August launch. Investors and valuation are as reported and not checked against a filing.`,
+  category: "Venture",
+  author: "P. Castellan",
+  size: "xs",
+  source: "seed",
+}
+
+const i218_nvidia: Article = {
+  slug: "nvidia-chips-200-million-recovered-stolen-trailers-state-department-cable-1-2-billion-diverted-lutnick-senate",
+  title: "Police Recover More Than $200 Million of Nvidia Chips From Stolen Trailers as a State Department Cable Alleges $1.2 Billion Reached China",
+  teaser: "Fontana police announced the recovery on 16 December; CBS reports a June cable describing an industrial-scale diversion network. Commerce Secretary Lutnick called its findings \"completely false and bogus\" before the Senate Banking Committee on 17 December.",
+  publishedAt: "2026-12-18T07:30:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Nvidia", "export controls", "chip diversion", "State Department", "Lutnick", "Senate Banking Committee", "Blackwell Ultra", "Compute & Capital"],
+  url: "/articles/nvidia-chips-200-million-recovered-stolen-trailers-state-department-cable-1-2-billion-diverted-lutnick-senate",
+  content: `Police in Fontana, California, announced on 16 December that more than $200 million of Nvidia chips had been recovered from two stolen tractor-trailers in Southern California, with a third load identified and protected, according to CNBC. Two men, aged 25 and 36, were arrested. The recovery is a theft case, and it arrived the same day as a separate and more consequential report on where such chips end up.
+
+CBS News reported that a State Department cable from June 2026 describes a "systemic, industrial-scale diversion network". The cable, as summarised, says at least $1.2 billion of chips reached China over 18 months through networks in and around Taiwan, and that the shipments included Blackwell Ultra parts that were never legally exportable to China. It also notes that Commerce has taken no action on 12 proposed entities and has made no Entity List additions for 13 months, the longest gap since 2008.
+
+Commerce Secretary Howard Lutnick rejected the findings. Politico reports that he called them "completely false and bogus" at a Senate Banking Committee hearing on 17 December, citing charges against 18 people in six investigations and a 20-fold rise in penalties. The two accounts can both be true, since prosecutions of individuals and the pace of entity listings measure different things. The cable's $1.2 billion over 18 months, which is about $67 million a month by this desk's arithmetic, is small beside Nvidia's revenue but large beside the value of a single stolen-trailer haul.
+
+For infrastructure investors the point is the cost of compliance and custody. Chips worth $200 million were moving by road in trailers, and the value in one load exceeds the annual revenue of many of the start-ups funded this month. Insurers, data-centre developers and chip distributors will price that risk, and Senator Mark Warner has said he will examine whether smuggling extended to other businesses linked to the parent of Megaspeed, according to Bloomberg as relayed by The Neuron. This desk has not seen the cable and relies on press accounts of it.
+
+Sources: CNBC, 16 December 2026; CBS News on the State Department cable, 16 December 2026; Politico on Lutnick's testimony, 17 December 2026; Bloomberg on Warner, as relayed by The Neuron, 17 December 2026. The monthly rate is a Terekhin Digital calculation. The cable itself was not reviewed by this desk.`,
+  category: "Venture",
+  author: "P. Castellan",
+  size: "xs",
+  source: "seed",
+}
+
+const i218_conjectures: Article = {
+  slug: "anthropic-claude-conjectures-catalog-100-million-grants-120000-per-project-biology-december-2026",
+  title: "Anthropic Publishes Claude Conjectures, a Catalog of Biology Claims, With Up to $100 Million in Grants at $120,000 Plus $100,000 in Credits Each",
+  teaser: "The company says Claude agents produced tens of thousands of candidate claims over two months and that several hundred are catalogued. Four have had preliminary lab tests; none of the results is independently confirmed.",
+  publishedAt: "2026-12-18T07:45:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Anthropic", "Claude Conjectures", "biology", "genomics", "grants", "scientific discovery", "Frontier Watch"],
+  url: "/articles/anthropic-claude-conjectures-catalog-100-million-grants-120000-per-project-biology-december-2026",
+  content: `Anthropic published Claude Conjectures on 17 December, an open catalog of several hundred biology claims for scientists to test, drawn from tens of thousands of candidates that Claude agents generated over two months of reading public genomics data. The company will fund up to $100 million in grants. Each accepted project receives $120,000 in cash, of which up to $20,000 may cover indirect costs, and $100,000 in Claude credits, with one grant per conjecture. By this desk's arithmetic, that is $220,000 of value per project, so the pool supports at most 450 projects if every award is made at full size. Review begins in the first week of January 2027.
+
+Eligibility is narrow. Applicants must belong to an academic or nonprofit institution with institutional approval, and must already hold a Claude Enterprise or Team plan, a condition that routes part of the grant back to the sponsor. Grantees who publish results within six months, null results included, can ask for further funding, which is a useful incentive against the file-drawer problem.
+
+The evidence offered so far is preliminary. Anthropic says four conjectures have had early lab tests: a proposed new family of RNA-guided DNA-cutting enzymes, which it names FRIDGE; a bacterial enzyme that has puzzled scientists for 50 years; a DNA-cutting enzyme in corals; and possible self-splicing proteins in animals. The company has also released two tools, VIA-align for comparing protein shapes and mgdb, a database of billions of protein sequences for use with Claude. Its technical paper is titled "Scaling agentic discovery reveals anomalous biological phenomena".
+
+The reader should weigh the ratio. Several hundred catalogued claims from tens of thousands of candidates is a filter of perhaps one in a hundred, and the filter was applied by the same system family, so the catalog says more about how cheaply claims can be generated than about how many are true. The scientific test is the one in the lab, and the first independent replications, which have not been reported, will settle it.
+
+Sources: Anthropic, "Claude Conjectures" and the technical paper, 17 December 2026 (anthropic.com/conjectures), as summarised in a DEV Community briefing of 18 December 2026. The $220,000 per project and the 450-project ceiling are Terekhin Digital calculations. Lab results are Anthropic's and unreplicated.`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "xs",
+  source: "seed",
+}
+
+const i218_schools: Article = {
+  slug: "google-lets-schools-switch-off-ai-in-search-after-1-billion-ftc-coppa-settlement-december-2026",
+  title: "Google Will Let Schools Switch Off AI in Search After a $1 Billion FTC Settlement, Reversing Its November Position",
+  teaser: "TechCrunch reports that a school version of Search would drop AI Overviews, AI Mode and Lens, keeping five tabs. The settlement, the largest under COPPA according to Reuters, still needs court approval.",
+  publishedAt: "2026-12-18T08:00:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Google", "AI Mode", "AI Overviews", "FTC", "COPPA", "schools", "Google Watch"],
+  url: "/articles/google-lets-schools-switch-off-ai-in-search-after-1-billion-ftc-coppa-settlement-december-2026",
+  content: `Google will let K-12 administrators choose a version of Search with no AI features, including AI Overviews, AI Mode and Google Lens, TechCrunch reported on 16 December. The version would keep only the web, images, videos, news and books tabs. Google plans similar controls for parents, and the changes will roll out over the coming months. AI Mode, the product at the centre of the change, is the search term this desk tracks for the Google Trends slot; Google's year-end lists, covered here on 15 December, do not publish its volumes.
+
+The change follows a settlement. Google agreed to pay $1 billion to resolve Federal Trade Commission claims that it deceptively rolled out Gemini to users under 13 without parental consent, in breach of the Children's Online Privacy Protection Act. Reuters called it the largest COPPA settlement to date, ahead of TikTok's $400 million, which makes it 2.5 times that amount by this desk's arithmetic. The settlement was expected to be filed in court on 16 December and still needs approval.
+
+The reversal is the more interesting part. In November Google said schools that restricted AI features could lose access to Search, because AI and Search were "deeply integrated" and could not be separated. After pushback from schools, parents and politicians, it has separated them. Chris Phillips, Google's vice-president and general manager for education, said: "schools and families want more control over AI products for students."
+
+For marketers the implication is a new segment of searches that will return no AI answer. Query volume from schools is a small share of the total and has little commercial value, but the existence of a switch shows that AI-free Search is technically straightforward, which strengthens the case for the opt-out that publishers have been seeking.
+
+Sources: TechCrunch, "Google will let schools switch off AI in Search after $1B FTC settlement", 16 December 2026; FTC press release, December 2026, as linked in a Neuron digest of 17 December; Reuters comparison as cited by TechCrunch. The 2.5 multiple is a Terekhin Digital calculation.`,
+  category: "MarTech",
+  author: "H. Terekhin",
+  size: "xs",
+  source: "seed",
+}
+
+const i218_workspace: Article = {
+  slug: "google-workspace-ai-tools-addendum-third-party-agents-must-use-google-mcp-servers-enforcement-february-2027",
+  title: "Google's Workspace Addendum Requires Third-Party Agents to Use Its MCP Servers, With Enforcement Reported From 1 February 2027",
+  teaser: "The terms, last modified on 24 November, also bar use of user data for model training and cap storage of Google technical information at 30 days. The February date comes from OpenTools, not from Google's page.",
+  publishedAt: "2026-12-18T08:15:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Google Workspace", "MCP", "AI agents", "Gmail", "Drive", "terms of service", "agentic commerce", "Google Watch"],
+  url: "/articles/google-workspace-ai-tools-addendum-third-party-agents-must-use-google-mcp-servers-enforcement-february-2027",
+  content: `Google's Workspace AI Tools Addendum, last modified on 24 November 2026, requires third-party agents and tools that access Gmail, Drive or other Workspace data to do so through Google's own MCP servers, according to a briefing of 18 December that links the terms. The text bans obfuscation intended to avoid being classed as an agent, limits the storage of Google technical information to 30 days, and prohibits the use of user data for model training, evaluation or distillation. Google may restrict or suspend access on its own determination.
+
+The date of enforcement is not in the terms as summarised. OpenTools reports that it begins on 1 February 2027, about 45 days after the report, by this desk's count, and this desk has not confirmed it with Google. A developer running an agent on a customer's mailbox through standard APIs has therefore until roughly the end of January to move to Google's servers, if the report is right.
+
+The significance is control of the agent layer. Routing through Google's MCP servers puts Google between the agent and the data, which allows it to meter, log and limit access in a way that direct API calls do not. It is a mirror of the identity question facing OpenAI's agents, covered in this issue: the owner of the data sets the terms of entry. The training and distillation ban also closes a use that smaller assistants have relied on.
+
+The risk is already visible in a separate episode. A two-person start-up in Riga, Canarics, wrote on 14 December that Google suspended its entire cloud project with no stated violation, taking down its Cloud Run, Firestore and Vertex AI services, and restored it about two hours after the founder's Hacker News post. That is one company's account, not a pattern, but it shows what discretionary suspension looks like for a small business.
+
+Sources: Google Workspace AI Tools Addendum, modified 24 November 2026 (workspace.google.com/terms/ai-tools); OpenTools, 17 December 2026, on the enforcement date; Canarics blog, December 2026. The 45-day figure is a Terekhin Digital calculation.`,
+  category: "MarTech",
+  author: "H. Terekhin",
+  size: "xs",
+  source: "seed",
+}
+
 export const ISSUES: Issue[] = [
+  {
+    number: 218,
+    date: "2026-12-18",
+    label: "Friday, 18 December 2026",
+    lead: i218_lead,
+    secondary: [i218_index, i218_agents],
+    briefs: [
+      i218_allpurpose,
+      i218_nvidia,
+      i218_conjectures,
+      i218_schools,
+      i218_workspace,
+    ],
+  },
   {
     number: 217,
     date: "2026-12-17",
