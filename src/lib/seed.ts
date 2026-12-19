@@ -6069,7 +6069,223 @@ Sources: Google Workspace AI Tools Addendum, modified 24 November 2026 (workspac
   source: "seed",
 }
 
+// ─── ISSUE 219 — SATURDAY, 19 DECEMBER 2026 ──────────────────────────────────
+
+const i219_lead: Article = {
+  slug: "thinking-machines-inkling-interaction-410b-11-6b-active-0-55-second-latency-december-2026",
+  title: "Thinking Machines' Inkling Interaction Answers in 0.55 Seconds, 2.4 Times Faster Than OpenAI's Pairing, but Wins Only Five of Nine Benchmarks Without a Bigger Model Behind It",
+  teaser: "The 17 December research preview, by Thinking Machines Lab, uses 11.6 billion of 410 billion parameters per token and listens while it speaks. Every score comes from the company's own post, and no API price has been given.",
+  publishedAt: "2026-12-19T06:00:00.000Z",
+  imageUrl: UNSPLASH("photo-1620712943543-bcc4688e7485"),
+  imageAlt: "A circuit board in close-up — Thinking Machines Lab has released a model that listens and speaks at the same time",
+  keywords: ["Thinking Machines Lab", "Inkling Interaction", "voice AI", "full-duplex", "latency", "Gemini 4 Live", "GPT-Live-1", "Frontier Watch"],
+  url: "/articles/thinking-machines-inkling-interaction-410b-11-6b-active-0-55-second-latency-december-2026",
+  content: `Thinking Machines Lab released a research preview of Inkling Interaction on 17 December, a model that listens and speaks at the same time while following a video or screen feed, and that can hand harder tasks to a larger model behind it. The company's post gives 410 billion total parameters, of which about 11.6 billion are active on any one token. That is 2.8 per cent, a figure this desk derived from the post. The model's first audio arrives 0.55 seconds after a user stops speaking, against 1.34 seconds for the OpenAI pairing in the company's latency table. On benchmarks, however, the standalone model wins five of the nine that the post reports and loses four, and the largest gains arrive only when it is paired with a heavier model.
+
+The design claim is in the post's introduction: "Interactivity should be part of the model itself rather than external scaffolding." It is a statement about architecture rather than speed. A conventional voice assistant uses a separate component to decide when the speaker has finished; Thinking Machines argues that this decision belongs inside the model, which then handles interruptions, overlapping speech and visual cues as part of one stream. The post does not publish a paper-length description of how this is done, so the claim can be tested only through the outputs.
+
+Three changes in training are disclosed. The audio token rate was halved from 20 hertz to 10, so each 200-millisecond frame now carries two tokens rather than four. The full-duplex training data grew fourfold to 400 billion tokens, which implies about 100 billion before, by this desk's arithmetic. Mid-training used a further 500 billion tokens. Halving the audio rate halves the number of audio tokens the model must process for each second of conversation, which is the likeliest source of the cost and latency gain, though the post does not break the saving down.
+
+On latency, the table is the strongest part of the release. Time to first audio is 0.41 seconds for Gemini 4 Live at high thinking, 0.55 for Inkling Interaction standalone, 0.57 for Eleven Realtime v1 Max, 0.80 for Phonic 1.1, 0.81 for Grok Voice 3, 1.18 for Gemini 3.8 Live, 1.21 for GPT-Realtime-2.1, 1.34 for GPT-Live-1 with Astra, and 1.54 for Qwen Audio 3.0 Realtime Plus. Inkling is 0.14 seconds behind the fastest entry, or 34 per cent slower, but 2.2 times faster than GPT-Realtime-2.1 and 2.4 times faster than the Astra pairing. The comparison is not like for like: the rivals are listed at different reasoning settings, and the post does not say which setting Inkling used.
+
+The benchmark picture is mixed. Standalone, Inkling scores 86.9 on the Speech to Speech Index against 86.6 for the best rival, 57.0 on τ-Entity against 33.5, 80.9 on QIVD against 70.1, 52.3 on ProactiveQA against 49.8, and 48.9 on InteractionBench against 31.3. It trails on τ-Voice 2.0 (78.9 against 80.4), on Big Bench Audio (97.7 against 98.5), on Omni-Interactive (61.2 against 62.0) and, most sharply, on τ-Banking, where it scores 12.4 against 32.0. The wins are concentrated in tests of interaction and perception, which the model was built for. The losses are in tasks that need reasoning over a transaction.
+
+That is why the second configuration matters. Paired with the company's Inkling 2 Small as a backend, a model of 594 billion total parameters run at low reasoning effort, Inkling scores 88.4 on τ-Voice 2.0, 8.0 points above the best rival, and 34.0 on τ-Banking, 2.0 points above. The jump in τ-Banking from 12.4 to 34.0 shows that the interaction model is not the reasoning engine. It is a front end that talks, listens and watches, while a larger model does the thinking. The backend is also the bigger of the two by 184 billion parameters, which means the headline parameter count understates what a deployment would run.
+
+Two caveats govern how far any of this can be trusted. The first is provenance: every figure is from the company's own post, which credits Artificial Analysis among its collaborators but does not say, in the text this desk reviewed, which scores were run independently. The second is coverage: for live translation the post says Inkling has the shortest delay of any model tested and trails Gemini 4 Live Translate slightly on quality, but gives no figures on the mTEDx test it uses.
+
+The access terms limit outside testing. The playground is free to users in the United States who are 18 or older and have a verified payment method, with up to 15 sessions a day of up to 6 minutes each, a ceiling of 90 minutes daily by this desk's arithmetic. Video is processed at one frame per second and the camera is off by default. Sessions are recorded and stored for trust and safety, and the post says they are not used for training. The API is a preview for select design partners, with a waitlist and a promise to open to everyone in the coming months. No price is given.
+
+For a buyer of voice agents the decision turns on two things the post does not supply. One is price per minute for the interaction model and for the pairing, since a 594-billion-parameter backend will dominate the cost of any call that needs reasoning. The other is an independent latency test at matched reasoning settings, because a gap of 0.14 seconds to the fastest rival is within the range that setting changes can produce. Until both exist, the release is best read as a claim about where the intelligence in a voice product should sit, backed by a latency table that favours the company and benchmark results that, taken alone, are split.
+
+Sources: Thinking Machines Lab, "Inkling Interaction", 17 December 2026 (thinkingmachines.ai/news/inkling-interaction), for all parameters, benchmark scores, latency figures, training-data figures and playground terms; The Neuron, 18 December 2026, for the release date summary. The 2.8 per cent active share, the 34 per cent latency gap, the 2.2 and 2.4 times speed ratios, the 100 billion prior-data estimate, the 184-billion difference and the 90-minute ceiling are Terekhin Digital calculations. All benchmark results are the vendor's own and unreplicated.`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "xl",
+  source: "seed",
+}
+
+const i219_loan: Article = {
+  slug: "anthropic-17-billion-nvidia-chip-loan-blackstone-apollo-goldman-nvidia-backstop-25-per-cent-december-2026",
+  title: "Anthropic Is Reported to Seek a $17 Billion Loan for Nvidia Chips, With Nvidia Backstopping 25 Per Cent, Weeks After OpenAI Met Bank Resistance",
+  teaser: "Bloomberg first reported the talks and Semafor confirmed them on 17 December, naming Blackstone, Apollo and Goldman Sachs. The Nvidia backstop comes from one anonymous source, and no interest rate or collateral has been disclosed.",
+  publishedAt: "2026-12-19T06:30:00.000Z",
+  imageUrl: UNSPLASH("photo-1551288049-bebda4e38f71", 600),
+  imageAlt: "Financial charts on a screen — Anthropic is reported to be borrowing $17 billion to buy Nvidia chips",
+  keywords: ["Anthropic", "Nvidia", "Blackstone", "Apollo", "Goldman Sachs", "OpenAI", "Broadcom", "AI financing", "Compute & Capital"],
+  url: "/articles/anthropic-17-billion-nvidia-chip-loan-blackstone-apollo-goldman-nvidia-backstop-25-per-cent-december-2026",
+  content: `Anthropic is in talks to borrow about $17 billion from Wall Street lenders to buy more Nvidia chips, Bloomberg first reported and Semafor confirmed on 17 December. Blackstone, Apollo and Goldman Sachs are leading the deal. Nvidia, which assembled a $500 billion financing framework of banks and asset managers, would effectively back 25 per cent of it, which is $4.25 billion if the share applies to the full sum, by this desk's arithmetic. A person familiar with the matter told Semafor that Nvidia would "support the future value of the chips". The source is anonymous, and the report gives no interest rate, maturity, repayment schedule or named collateral.
+
+The structure is the story. Semafor describes the arrangement as a credit enhancement, a device that makes lenders more comfortable with what it calls junk-rated borrowers such as Anthropic. The supplier of the chips is, in effect, standing behind their resale value. That shifts the main risk in a chip-backed loan, which is that the hardware loses value faster than the debt is repaid, from the lender to the seller. It also ties Nvidia's balance sheet more closely to the fortunes of one of its largest customers, and the report does not say what Nvidia would receive in return.
+
+This is the second large financing of its kind in about six months. In the summer, Semafor reports, Broadcom lent Anthropic up to $42 billion to buy Google chips, partly by lending Anthropic the benefit of its own credit rating. Taken together, the two arrangements come to as much as $59 billion of chip-linked borrowing, by this desk's sum, although they cover different hardware and the Broadcom figure is a ceiling rather than a drawn amount. Both rely on a stronger party lending its credit to a weaker one, which suggests that lenders, for now, will not underwrite the chip build-out on the borrower's credit alone.
+
+The context is less benign for others. On 16 December Semafor, citing Reuters, reported that OpenAI faces resistance from US banks in its push for more funding, following new reporting on weak fourth-quarter revenue. It cited the Wall Street Journal for the claim that OpenAI is under pressure to grow fast enough to cover roughly $750 billion in computing contracts. The two stories differ in kind: Anthropic's lenders are reported to be assembling, and OpenAI's to be hesitating. Neither report is a filing, and each rests on unnamed sources at its origin.
+
+For the supply chain, the sums matter because they set the pace at which capacity can be added. This title reported on 14 December that Nscale had paused its $69 billion West Virginia campus and that Anthropic's $44.6 billion contract with it depended on financing that had not closed. A $17 billion loan for chips does not solve a site problem, but it shows that the buyer is still raising money in volume. Semafor also cited the writer Derek Thompson, who argued that AI is getting cheaper for customers and costlier for builders, and who answered the question of whether that can square with rising valuations with "For now, the answer is… No."
+
+What to watch is the pricing. If the loan closes, its interest rate against the Broadcom deal will show whether Nvidia's support narrows the spread that lenders demand. A tight spread would suggest that the backstop is treated as real protection; a wide one, that lenders still price Anthropic's credit and discount the guarantee. Neither number is public, and until they are the report is a sign of intent, not a measure of risk.
+
+Sources: Semafor, "Anthropic's $17B chip deal takes shape", 17 December 2026, citing Bloomberg; Semafor, "AI cash crunch intensifies as Anthropic, OpenAI seek new funds", 16 December 2026, citing Reuters and the Wall Street Journal. The $4.25 billion backstop and the $59 billion combined ceiling are Terekhin Digital calculations. The Nvidia backstop rests on one anonymous source.`,
+  category: "Venture",
+  author: "P. Castellan",
+  size: "md",
+  source: "seed",
+}
+
+const i219_clicks: Article = {
+  slug: "google-ai-click-data-search-console-publishers-1000-row-export-no-baseline-referrals-down-40-per-cent-december-2026",
+  title: "Publishers Get Google's AI Click Data, but a 1,000-Row Export Cap and No Baseline Limit What It Can Forecast While Referrals Are Down 40.2 Per Cent",
+  teaser: "Digiday's sources say clickthrough from AI Overviews and AI Mode is above 1 per cent at one entertainment publisher and half of last year's at another. Google's own claims on Favorites come from its blog and have not been independently tested.",
+  publishedAt: "2026-12-19T06:45:00.000Z",
+  imageUrl: UNSPLASH("photo-1460925895917-afdab827c52f", 600),
+  imageAlt: "An analytics dashboard on a laptop — Search Console now reports clicks from Google's AI Overviews and AI Mode",
+  keywords: ["Google", "AI Mode", "AI Overviews", "Search Console", "publishers", "Favorites", "zero-click", "Google Watch", "GEO Signal"],
+  url: "/articles/google-ai-click-data-search-console-publishers-1000-row-export-no-baseline-referrals-down-40-per-cent-december-2026",
+  content: `Google began showing publishers clicks and click-through rates from AI Overviews and AI Mode in Search Console on 1 December, adding them to impression data that was already available. It is also adding query groups, which show the topics searched when a publisher's site appeared in AI answers and the publisher's share of impressions in each. Google said the click data would reach publishers globally "soon". Two and a half weeks on, the first readings are in, and the verdict of the people using them is that the data is useful for refinement but not for decisions. AI Mode, the search term this desk tracks for its Google Trends slot, is where the numbers now matter.
+
+The first reported figures are mixed. Digiday found an entertainment publisher with a click-through rate above 1 per cent, which its executive called "pleasantly surprised" territory, and Candr Media with a rate half of last year's. For scale, an OpenAI report cited by Search Engine Journal put ChatGPT's click-through rate generally below 1 per cent. The comparison is loose, since the two measure different things, but it shows how low the bar is. Google says half of the sites with daily impressions from AI features see a higher click-through rate there than from search overall, and that nearly a third of clicks from AI search features go to sites users have not visited in the past year. Both are Google's claims and neither has been independently tested.
+
+The limits of the data are practical. Google's export is capped at 1,000 rows, and there is no pre-rollout baseline against which to measure change. Chris Dicker, chief executive of Candr Media, told Digiday: "Until that changes, it's difficult to see how anyone can build reliable forecasts." Of the missing baseline he said: "I don't think that's an accident." Without a baseline a publisher cannot separate a change in AI-feature clicks from other changes in the results page, which is the question an opt-out decision would need answered.
+
+Few publishers expect to opt out. A head of search optimisation told Digiday "I'd rather be there than not", and a news executive warned that "pulling out could hurt our visibility long term." Barry Adams of Polemic Digital said he did not expect publishers to opt out of AI Overviews on any meaningful scale. The cost of staying is rising in plain numbers: search traffic to publishers fell 34 per cent over the year to July, according to Axios, and reached a 40.2 per cent decline by October, according to markgrid.ai, while 73 per cent of publishers in a Media Leader survey reported falling Google traffic. Those are three different sources with different methods, so they bound the problem and do not measure it.
+
+Google's own offer is a product, not a payment. Preferred Sources, launched on 20 August, was renamed Favorites on 1 December and now spans AI Mode, AI Overviews, Top Stories and Discover. Google says its use grew more than sevenfold this year and that users are twice as likely to click through to a site they have marked. TechCrunch notes that Google says AI search earns less than traditional search and that it is "fixing" this by raising the ad load, which is the opposite of sharing revenue.
+
+What changes in practice is the quality of the argument. Publishers now hold a click figure, however partial, to set against Google's claims. The analytical use is by content category and format, to see where AI-feature clicks are highest, and in advertiser pitches built on impression share. The regulatory use depends on the UK order that took effect on 17 December, covered in this title that day, which obliges Google to let publishers opt out without losing search placement. Whether the data supports leaving is a question the current export cannot answer.
+
+Sources: Digiday, "Google expands AI search click data to publishers globally", 1 December 2026, and "Media Briefing: the anatomy of publishers' Google AI click-data dilemma", 3 December 2026; TechCrunch, "Google expands its tools for publishers as search traffic dries up", 1 December 2026, citing Axios, markgrid.ai and The Media Leader; Google's announcements as cited by both outlets. Search Engine Journal's OpenAI click-rate report is cited by Digiday. No figure here was independently verified by this desk.`,
+  category: "MarTech",
+  author: "H. Terekhin",
+  size: "md",
+  source: "seed",
+}
+
+const i219_goodfire: Article = {
+  slug: "goodfire-200-million-series-c-nea-interpretability-frontier-labs-december-2026",
+  title: "Goodfire Raises $200 Million in a Series C Led by NEA to Make Model Training Less Trial and Error, With Valuation Undisclosed",
+  teaser: "The interpretability company's own post names NEA as lead and does not state a valuation; a funding tracker puts it at a reported $2.1 billion. Researchers are embedded inside frontier labs, including OpenAI.",
+  publishedAt: "2026-12-19T07:00:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Goodfire", "interpretability", "NEA", "Series C", "AI safety", "Round Report"],
+  url: "/articles/goodfire-200-million-series-c-nea-interpretability-frontier-labs-december-2026",
+  content: `Goodfire, which builds tools for understanding what happens inside AI models, announced a $200 million Series C on 15 December. NEA led the round. New investors include Battery Ventures, Sound Ventures and Zanbato; returning backers include Juniper Ventures, B Capital, South Park Commons, Lightspeed Venture Partners, Menlo Ventures, DFJ Growth, Salesforce Ventures, Wing Venture Capital and Work-Bench. The company's post, by Eric Ho, does not state a valuation. A weekly funding tracker lists a reported $2.1 billion, which this desk could not confirm from a primary source.
+
+The post's argument is brief: "Models are still trained by trial and error." Goodfire says it partners with the safety, preparedness and alignment teams of frontier labs and that its researchers are embedded inside them, OpenAI among them, and that the money will fund work to "solve interpretability". It gives no revenue, customer count or spending breakdown.
+
+The round sits in a month of large rounds for companies that sell scrutiny of AI rather than capability. Irregular, an AI-security evaluator, announced $200 million the same day, covered in this issue. Two rounds of equal size in one week suggest that investors treat model oversight as a category in its own right. The test is revenue, which neither company has disclosed.
+
+Sources: Goodfire, "Our Series C", 15 December 2026 (goodfire.com/blog/our-series-c); the valuation figure is from the presspool.ai weekly funding tracker for the week of 14 December and is not confirmed by the company.`,
+  category: "Venture",
+  author: "P. Castellan",
+  size: "xs",
+  source: "seed",
+}
+
+const i219_irregular: Article = {
+  slug: "irregular-200-million-series-b-greenoaks-thrive-sequoia-ai-security-cyber-cost-100-times-lower-december-2026",
+  title: "Irregular Raises $200 Million in a Series B Led by Greenoaks, and Says a Hard Cyber Task Fell From $2,000 to $20 in Two Months",
+  teaser: "The AI-security company's post, dated 15 December, names Thrive, Sequoia and Redpoint as investors and states no valuation; CNBC and a funding tracker report $1.5 billion. The cost claim is Irregular's own.",
+  publishedAt: "2026-12-19T07:15:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Irregular", "AI security", "Greenoaks", "Series B", "cyber", "frontier models", "Round Report"],
+  url: "/articles/irregular-200-million-series-b-greenoaks-thrive-sequoia-ai-security-cyber-cost-100-times-lower-december-2026",
+  content: `Irregular, a company that tests and secures frontier AI models, announced a $200 million Series B on 15 December, led by Greenoaks with Thrive Capital, Sequoia Capital, Redpoint Ventures and Swish Ventures, plus unnamed funds and angels. The company's post states no valuation. CNBC and a weekly funding tracker report $1.5 billion; this desk has not seen that figure in a primary document.
+
+The post carries the round's one measurable claim. In February, Irregular says, no model could solve a cyber challenge it had set. By April the strongest model solved it occasionally at an expected inference cost of roughly $2,000. By June several models solved it reliably for about $20. That is a 100-fold fall in cost in about two months on one task, by this desk's arithmetic, and the post presents a tenfold annual decline as an expectation rather than a measured result. It is a single task chosen by the vendor, so it illustrates the trend and does not establish it.
+
+Irregular says it will use the money to expand compute, infrastructure, engineering and research, and to work with AI labs, governments and industry on evaluations, containment and what it calls differential defensive acceleration. The post gives no revenue or customer figures.
+
+Sources: Irregular, "Frontier AI security cannot trail capability", 15 December 2026 (irregular.com/research/frontier-ai-security-cannot-trail-capability); CNBC, 15 December 2026, and the presspool.ai weekly funding tracker for the valuation. The 100-fold figure is a Terekhin Digital calculation.`,
+  category: "Venture",
+  author: "P. Castellan",
+  size: "xs",
+  source: "seed",
+}
+
+const i219_impact: Article = {
+  slug: "openai-first-public-benefit-impact-report-1-2-billion-weekly-users-90-per-cent-free-december-2026",
+  title: "OpenAI's First Impact Report Counts 1.2 Billion Weekly Users, More Than 90 Per Cent on Free Plans, and Contains No Financial Figures",
+  teaser: "The report, published under OpenAI's public benefit corporation structure, gives usage as of September and October. It names no revenue, philanthropy or environmental numbers.",
+  publishedAt: "2026-12-19T07:30:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["OpenAI", "public benefit corporation", "impact report", "ChatGPT", "weekly active users", "Frontier Watch"],
+  url: "/articles/openai-first-public-benefit-impact-report-1-2-billion-weekly-users-90-per-cent-free-december-2026",
+  content: `OpenAI published its first Public Benefit Impact Report on 17 December, the first under the structure in which OpenAI Group PBC, a public benefit corporation, is controlled by the OpenAI Foundation after the 2025 recapitalisation. The report says it will be annual. It gives 1.2 billion weekly active users as of October 2026 and use in 180 countries and territories as of September. Products are offered in nearly 150 languages, over 300 million users a week ask about health, and over half of active adult users on individual plans mainly use a language other than English.
+
+The figure with most consequence is the free share. More than 90 per cent of weekly users, as of September, use ChatGPT without paying. By this desk's arithmetic that is over 1.08 billion free users and at most about 120 million on paid plans, if the two dates are treated as one. That ratio frames the company's financing problem: Semafor reported on 16 December, citing Reuters, that US banks are resisting its funding push, and, citing the Wall Street Journal, that OpenAI must grow fast enough to cover roughly $750 billion of compute contracts.
+
+The report does not address that directly. It carries no revenue, funding, philanthropy, energy or water figures, and its safety section says OpenAI paused some work and held back releases for more time on safety and security. Those statements are unquantified.
+
+Sources: OpenAI, "Public Benefit Impact Report 2026" (openai.com/index/pbc-impact-report-2026), 17 December 2026; Semafor, 16 December 2026. The free and paid user counts are Terekhin Digital calculations and mix September and October data.`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "xs",
+  source: "seed",
+}
+
+const i219_quokka: Article = {
+  slug: "maincode-matilda-quokka-1-40b-open-model-88-1-average-240-to-580-times-less-compute-december-2026",
+  title: "Maincode's Matilda Quokka 1 Splices Two Qwen Models Into a 40B Open Model Scoring 88.1 on 24 Benchmarks, by Its Own Estimate 240 to 580 Times Cheaper",
+  teaser: "The Melbourne lab's own report puts its model 1.0 point ahead of the best of 12 open rivals, with an interval of 0.5 to 1.5. The method paper is not yet published, and the compute saving is a from-scratch estimate.",
+  publishedAt: "2026-12-19T07:45:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Maincode", "Matilda Quokka", "Qwen", "open weights", "model merging", "Frontier Watch"],
+  url: "/articles/maincode-matilda-quokka-1-40b-open-model-88-1-average-240-to-580-times-less-compute-december-2026",
+  content: `Maincode, a Melbourne AI lab, released Matilda Quokka 1 on 17 December, an open-weights reasoning model of about 40 billion parameters (39.1 billion by its compute section) under an Apache 2.0 licence. It joins the front layers of one open 27-billion-parameter model to the rear layers of another, with a small linear map, the Relay, as the only new part. Maincode's report scores it 88.1 on the average of 24 benchmarks, the highest of 13 open-weights models, ahead of Qwen3.8-27B at 87.1. The 1.0-point lead has a bootstrap interval of 0.5 to 1.5.
+
+The cost claim is the notable one. The base model took 8,800 GPU-hours, about eight days, excluding post-training, on AMD Instinct MI355X accelerators. Maincode estimates that training a comparable model from scratch would take 2.14 to 5.13 million GPU-hours, hence a saving of 240 to 580 times. That is an estimate against a hypothetical, and Quokka costs about 1.48 times the inference compute per token of either source model.
+
+The results are Maincode's own, run in one harness, and the model does not lead everywhere: it trails on some science, professional and coding tests, including SWE-bench Pro, where Qwen4-35B-A3B scores 75.2 per cent against its 62.9. The technical report on the method is listed as coming soon.
+
+Sources: Maincode, "Matilda Quokka" (maincode.com/research/matilda-quokka), 17 December 2026. All figures are the lab's and unreplicated.`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "xs",
+  source: "seed",
+}
+
+const i219_ghost: Article = {
+  slug: "semrush-ghost-citations-study-61-7-per-cent-ai-citations-no-brand-mention-115-prompts-vendor-data",
+  title: "Semrush Finds 61.7 Per Cent of AI Citations Name No Brand, but the Sample Is 115 Prompts and the Seller of the Tool Collected the Data",
+  teaser: "The June study, with Kevin Indig and Growth Memo, logged 3,981 domain appearances across four engines. Its own caveats, and the vendor's interest in the result, matter more than the headline.",
+  publishedAt: "2026-12-19T08:00:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Semrush", "AI citations", "brand mentions", "GEO", "AI Overviews", "ChatGPT", "Gemini", "GEO Signal"],
+  url: "/articles/semrush-ghost-citations-study-61-7-per-cent-ai-citations-no-brand-mention-115-prompts-vendor-data",
+  content: `Why measure a citation and a mention separately? A Semrush study published on 9 June, with Kevin Indig and Growth Memo, shows what happens if they are not. It logged 3,981 domain appearances from 115 prompts in 14 countries across ChatGPT, Google AI Overviews, Gemini and Google AI Mode. Of those, 61.7 per cent were "ghost citations", where a source was cited and the brand not mentioned; 13.2 per cent were both; and 25.1 per cent were mentions without a citation. Overall, 74.9 per cent of appearances included a citation and 38.3 per cent a mention.
+
+The engines differ sharply. ChatGPT cited in 87 per cent of appearances and mentioned a brand in 20.7 per cent; Gemini mentioned in 83.7 per cent and cited in 21.4 per cent. Engines disagreed on 100 of 454 prompt-domain combinations, 22 per cent. The practical implication is that a visibility count based on citations alone can overstate how often a brand is named to a reader, and one based on mentions can understate how often it is the source.
+
+The study's weaknesses are listed by its own account and by inspection. Semrush sells the AI Visibility Toolkit that supplied the data, 115 prompts is modest once split by country, engine and intent, and results depend on prompt wording. The study is six months old, but its method question remains current, as measurement vendors compete on definitions.
+
+Sources: Semrush, "Why 62% of AI citations don't lead to brand mentions", 9 June 2026 (semrush.com/blog/the-ghost-citations-study). Vendor-collected data, not independently verified.`,
+  category: "MarTech",
+  author: "H. Terekhin",
+  size: "xs",
+  source: "seed",
+}
+
 export const ISSUES: Issue[] = [
+  {
+    number: 219,
+    date: "2026-12-19",
+    label: "Saturday, 19 December 2026",
+    lead: i219_lead,
+    secondary: [i219_loan, i219_clicks],
+    briefs: [
+      i219_goodfire,
+      i219_irregular,
+      i219_impact,
+      i219_quokka,
+      i219_ghost,
+    ],
+  },
   {
     number: 218,
     date: "2026-12-18",
