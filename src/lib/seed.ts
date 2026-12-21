@@ -6479,7 +6479,225 @@ Sources: Deere & Company, Form 10-K for fiscal 2026 (sec.gov), subsequent-events
   source: "seed",
 }
 
+// ─── ISSUE 221 — MONDAY, 21 DECEMBER 2026 ────────────────────────────────────
+
+const i221_lead: Article = {
+  slug: "anthropic-blocks-claude-pretraining-research-next-opus-compute-multipliers-six-week-delay-december-2026",
+  title: "Anthropic Will Block Claude From Helping With LLM Pretraining, Citing Compute Multipliers That Could Halve Chip Demand Three Times Over, and Exempts Its Own Researchers",
+  teaser: "An 18 December post by Anthropic co-founder Sam McCandlish says the next Opus will refuse pretraining work at every model size, and discloses a six-week delay to the lab's next pretraining run. By one count of online reaction, 291 of 374 responses were hostile and 8 were supportive.",
+  publishedAt: "2026-12-21T06:00:00.000Z",
+  imageUrl: UNSPLASH("photo-1518770660439-4636190af475"),
+  imageAlt: "A circuit board in close-up — Anthropic says its next model will refuse requests that could speed up the training of other models",
+  keywords: ["Anthropic", "Claude", "Opus", "pretraining", "compute multipliers", "Responsible Scaling", "AI safety", "recursive self-improvement", "Frontier Watch"],
+  url: "/articles/anthropic-blocks-claude-pretraining-research-next-opus-compute-multipliers-six-week-delay-december-2026",
+  content: `Anthropic announced on 18 December that its next Opus model will refuse to help with the pretraining of large language models, the first stage in building them, at any model size. The post, "Expanding our safeguards on AI research", is signed by Sam McCandlish, the company's co-founder and Responsible Scaling Officer. It lists what will be blocked: LLM pretraining data, tokenizers, model architectures, optimizers and scaling. It also discloses that since the launch of Claude Fable 5.2 the company has made targeted training changes to its public models to stop them improving substantially beyond Claude Opus 5.5 at LLM research and development. Mr McCandlish said the approach would be "unpopular". Online reaction, by one tally, has proved him right.
+
+The mechanics matter, because they are narrower than some of the reaction implies. The blocks are visible: in Anthropic's own apps a blocked request falls back automatically to an earlier Claude model, and developers using the API can opt in to the same fallback. They apply to all users by default, because, the post says, Anthropic often cannot tell who is asking and the techniques spread quickly. Non-LLM machine learning, such as financial models, recommendation systems and fraud detection, is not targeted. Most reinforcement-learning and kernel work will not be blocked on the next Opus either, though the company warns that more blocks, possibly including reinforcement learning, may follow. Mr McCandlish concedes the filters "won't be perfect and may flag some work we didn't mean to block, especially work related to LLM training", a line also quoted by TechCrunch.
+
+The rationale rests on a single concept: the compute multiplier, an algorithmic improvement that delivers a given capability with fewer chips. A medium-sized one, the post says, might halve the chips required; three of them compound to a factor of eight (2 x 2 x 2). Chips are concentrated in a few factories and can be counted. Algorithms travel in papers, leaked code and job moves, and cannot be recalled. The post adds that a multiplier which once took human researchers more than a year to find might now be found by a state-of-the-art model in hours. From that premise Anthropic draws three risks: that dangerous models are built without the safeguards Claude itself applies; that progress outruns human control if models help find ever more multipliers; and that Chinese labs, which the post says trail the best American models by 6 to 12 months, close the gap. The post cites Dario Amodei, Anthropic's chief executive, as calling self-building models "dangerous and ill-advised".
+
+Two disclosures give the announcement its weight. The first concerns the company's own conduct. Anthropic says it did not describe the training changes in detail when Fable 5.2 launched in November, and that a June safeguard which quietly weakened Claude's answers, without telling users, was "the wrong choice"; it was later replaced by the visible fallback. The second concerns cost. Anthropic reports that the next major pretraining run has been delayed by at least six weeks, mainly for reasons of model-weight security and alignment, that a 14-day waiting period before new frontier models are used on capabilities research is being tested, and that outside evaluators are being given employee-like access to check its safety and security work.
+
+The evidence offered that the training changes do not degrade the model is internal and thin. On Anthropic's honesty evaluation, Fable 5.2 scores 1,137 Elo against 1,118 for a version without the changes; by this desk's arithmetic a gap of 19 points implies the first would win a pairwise comparison about 52.7 per cent of the time, which is close to a coin toss. On a measure of stating no wrong fact it scores 86.7 against 87.3. Hallucination, general coding and traditional machine learning are described only as "within noise". No outside party has reproduced any of this, and the post does not publish the evaluation sets.
+
+The exemption is the point critics seized on. Anthropic's own research models carry none of these limits. Mr McCandlish argues that discoveries made inside the company can be guarded, tested and paused, whereas those enabled by a public model cannot be recalled. That is a coherent position and also an uncomfortable one: the company that says the capability is too dangerous to sell keeps using it. TechCrunch, which reported the reaction on 19 December, quoted Tim Sweeney, chief executive of Epic Games, calling the policy "absolutely not a safety feature"; David Sacks, the venture investor and Trump administration official, writing that "the greatest trick Anthropic pulled was defining competition ('racing') as a core safety problem"; and the biologist Carl Bergstrom calling it "obvious anti-competitive activity".
+
+Sentiment can be put in numbers, crudely. The AI engineer Tejas Kumar counted 374 responses across X, Hacker News and Reddit, of which 291 opposed the decision and 8 supported it, as TechCrunch reported. That is 77.8 per cent against and 2.1 per cent in favour, with the remaining 75, or 20.1 per cent, neither. It is a self-selected sample and says nothing about customers, but it indicates the price Anthropic expects to pay among developers. The company's own survey of 490,074 users, which this desk covered on 7 December, found safer development the most common request, a reminder that the two audiences are not the same.
+
+What changes in practice depends on who builds models. For the great majority of Claude users, nothing: ordinary coding, data work and non-LLM machine learning continue. For the few hundred teams doing pretraining research, the next Opus becomes unusable for that task and an older model, or a rival, takes its place. The harder question is whether a voluntary measure by one lab can hold. Anthropic says it cannot: it asks for laws applying to every frontier developer, with waiting periods of perhaps 60 to 90 days and government power to block training runs or releases, and wants each lab to disclose how its released models could accelerate AI research. OpenAI's own oversight study, published the same day and reported in this title on Sunday, found researchers answering 51 per cent of questions on the agent's most important decisions correctly. The two papers, read together, describe a field that has begun to measure how quickly models help build models, and has not yet agreed who may do the measuring.
+
+Sources: Anthropic, "Expanding our safeguards on AI research", Sam McCandlish, 18 December 2026 (anthropic.com/news/expanding-safeguards-ai-research), for all Anthropic figures, quotations from the post and policy positions; TechCrunch, "Is Anthropic restricting AI research for safety — or to 'kneecap' its competitors?", 19 December 2026, for the reaction quotations and Tejas Kumar's count of 374 responses. The 52.7 per cent win probability, the sentiment shares and the factor of eight are this desk's calculations from those figures.`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "xl",
+  source: "seed",
+}
+
+const i221_scrunch: Article = {
+  slug: "scrunch-scrollback-2026-youtube-30-per-cent-ai-overviews-news-publishers-14-to-7-chatgpt-brand-sites-december-2026",
+  title: "YouTube Is Now Cited in 30 Per Cent of Google AI Overviews, Up From 9, While News Publishers' Share Halved to 7 Per Cent, in Scrunch's Year-End Panel Data",
+  teaser: "Scrunch, an AI-visibility vendor owned by Sitecore, says Facebook and Reddit also gained in AI Overviews and that ChatGPT's cited pages shifted toward brand websites. The panel is opt-in, unweighted and of undisclosed size.",
+  publishedAt: "2026-12-21T06:30:00.000Z",
+  imageUrl: UNSPLASH("photo-1460925895917-afdab827c52f", 600),
+  imageAlt: "An analytics dashboard on a laptop — Scrunch's year-end review tracks which sites AI answers cite",
+  keywords: ["Scrunch", "Sitecore", "AI Overviews", "AI Mode", "ChatGPT", "citations", "YouTube", "Reddit", "GEO", "GEO Signal"],
+  url: "/articles/scrunch-scrollback-2026-youtube-30-per-cent-ai-overviews-news-publishers-14-to-7-chatgpt-brand-sites-december-2026",
+  content: `YouTube appeared in 30 per cent of Google AI Overview answers in November 2026, against 9 per cent a year earlier, according to Scrunch Scrollback 2026, a year-end review published on 16 December by Dr Michael Iannelli of Scrunch and reported by PPC Land. Scrunch sells software that monitors how brands appear in AI answers, and Sitecore announced its acquisition of the company on 3 June; both facts frame the data, which comes from the seller of the tool.
+
+The citation shifts in Google's products are the largest numbers. In AI Overviews, Facebook rose from 6 per cent to 21 per cent of answers and Reddit from 12 per cent to 23 per cent. The pattern differs in AI Mode and Gemini: YouTube moved from 10 per cent to 15 per cent in AI Mode and fell from 16 per cent to 11 per cent in Gemini. News publishers' share of AI Overview citations fell from about 14 per cent to 7 per cent, review sites from about a quarter to about a sixth, and retailers from 17 per cent to 10 per cent. Brand websites held at about one in seven.
+
+ChatGPT moved differently. After 8 August 2026, Scrunch says, brand websites rose from about 13 per cent to about 18 per cent of cited pages, news publishers lost about half their share and Reddit "all but disappeared". In its US panel, news, magazine and review publishers' share of ChatGPT referrals fell from 11 per cent to 4 per cent, while brand websites rose from 26 per cent to 32 per cent.
+
+On usage, opening ChatGPT messages classed as research, compare or buy rose from 10 per cent to 17.8 per cent. In the US web panel Gemini's reach rose from 9 per cent to 12 per cent, ChatGPT's slipped from 28 per cent to 27 per cent and Claude's rose from 1.4 per cent to about 7 per cent.
+
+The limits are serious, and Scrunch states several of them. The panel is opt-in, "not weighted to the population", and its size is not disclosed. The 18 industries are unnamed, only about a third of AI Overview citations were classified by site type, and the ChatGPT referral window straddles the August change.
+
+What follows for marketers is a direction, not a forecast. If the figures hold, earned placement in news and review sites buys less visibility in Google's AI answers and more in video and forums, while ChatGPT leans toward the brand's own pages, which are the asset a company controls. Treat the figures as one vendor's panel until an independent source reproduces them.
+
+Sources: Scrunch, "Scrunch Scrollback 2026: A year in prompts, platforms, and the sources AI trusts", Dr Michael Iannelli, 16 December 2026; PPC Land, "YouTube cited in 30% of Google AI Overviews, up from 9%, Scrunch finds", Luís Rijo, 17 December 2026, for the figures, method and caveats above. Sitecore's acquisition of Scrunch was announced on 3 June 2026.`,
+  category: "MarTech",
+  author: "H. Terekhin",
+  size: "md",
+  source: "seed",
+}
+
+const i221_databricks: Article = {
+  slug: "databricks-raises-4-billion-236-billion-valuation-tpg-8-billion-run-rate-24-per-cent-above-august-december-2026",
+  title: "Databricks Raises $4 Billion at $236 Billion, 24 Per Cent Above August, on an $8 Billion Run Rate Growing 70 Per Cent; Pre- or Post-Money Is Not Stated",
+  teaser: "The 16 December round, led by TPG, values the data-and-AI group at about 29.5 times run-rate revenue by this desk's arithmetic. The company discloses neither profit, margins nor how much of the $4 billion is new capital.",
+  publishedAt: "2026-12-21T06:45:00.000Z",
+  imageUrl: UNSPLASH("photo-1551288049-bebda4e38f71", 600),
+  imageAlt: "Financial charts on a screen — Databricks has raised $4 billion at a $236 billion valuation",
+  keywords: ["Databricks", "TPG", "valuation", "Unity Ontology", "Genie", "Ali Ghodsi", "IPO", "funding", "Round Report"],
+  url: "/articles/databricks-raises-4-billion-236-billion-valuation-tpg-8-billion-run-rate-24-per-cent-above-august-december-2026",
+  content: `Databricks announced on 16 December that it has raised $4 billion at a valuation of $236 billion, in a round led by TPG. Clearlake, J.P. Morgan Asset Management and T. Rowe Price co-led. The company said annualised revenue has passed $8 billion, growing more than 70 per cent year on year in the quarter that ended in October. The price is 24 per cent above the $190 billion at which it raised $5 billion in August, and about 5 per cent above the $225 billion discussed in early talks that the Wall Street Journal reported in November.
+
+Dividing $236 billion by $8 billion gives about 29.5 times run-rate revenue, by this desk's arithmetic. The August mark, set when run-rate revenue had passed $7 billion, works out to about 27 times, so the multiple has risen as well as the valuation: $46 billion of added value for at least $1 billion of added run rate.
+
+The disclosures are narrow. Databricks does not say whether $236 billion is a pre- or post-money figure, how much of the $4 billion is new capital rather than secondary sales, what TPG put in, or whether "run rate" is audited or differs from recognised revenue. It gives no profit, cash-burn, margin or retention numbers. It says that reselling AI model tokens is less than 10 per cent of the $8 billion, which is useful for judging the quality of the revenue, and that it has more than 20,000 customer organisations including 70 per cent of the Fortune 500. Andreessen Horowitz, BlackRock, GIC, Temasek and Thrive Capital also took part.
+
+The company framed the round around product. Unity Ontology, which lets a firm define its own business terms so that AI agents read prompts as intended, was introduced with the round, and Ontology Manager became generally available. Ali Ghodsi, co-founder and chief executive, said: "Your data and how your business runs are now your most valuable IP." He told the Wall Street Journal that Databricks may spend some of the money buying start-ups, prioritising cybersecurity and vertical software, and, on the outlook: "I would be surprised if next year is just up and to the right for the AI sector."
+
+The listing question remains open. Mr Ghodsi told CNBC "We will be public" but gave no date, and has called 2026 "a terrible year" to go public. Thomas Laffont of Coatue told the Journal, in paraphrase, that his firm is comfortable waiting, a listing possibly coming in a quarter, a year or three.
+
+In practice the round sets a private-market price for enterprise data platforms, 29.5 times run rate at 70 per cent growth. Whether public investors would pay it, on audited profit and margin, is not answered.
+
+Sources: Databricks announcement, 16 December 2026, as reported by SiliconANGLE (16 December) and The Next Web ("Databricks raises $4bn at a $236bn valuation as revenue passes $8bn"); named quotations as attributed there to the company press release, the Wall Street Journal and CNBC. The multiples and the $46 billion increase are this desk's arithmetic.`,
+  category: "Venture",
+  author: "P. Castellan",
+  size: "md",
+  source: "seed",
+}
+
+const i221_msft: Article = {
+  slug: "microsoft-brings-forward-post-quantum-encryption-target-to-end-2027-from-2029-ai-found-flaws-december-2026",
+  title: "Microsoft Pulls Its Post-Quantum Encryption Target Forward to the End of 2027 From 2029, Citing AI Tools That Probe the Maths Behind Encryption",
+  teaser: "Bloomberg reported the change on 18 December. It is the second revision this year, after a June move from 2033 to 2029, and Microsoft's Azure chief technology officer says no flaw in classical cryptography has been shown.",
+  publishedAt: "2026-12-21T07:00:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Microsoft", "post-quantum cryptography", "Russinovich", "AI security", "encryption", "hybrid cryptography", "Frontier Watch"],
+  url: "/articles/microsoft-brings-forward-post-quantum-encryption-target-to-end-2027-from-2029-ai-found-flaws-december-2026",
+  content: `Microsoft now aims to protect its critical products and services with post-quantum encryption by the end of 2027, two years earlier than the 2029 target it set in June, which itself had replaced 2033. Bloomberg reported the change on 18 December. Microsoft is to publish a roadmap in late January 2027 and will use hybrid cryptography, pairing today's algorithms with post-quantum ones.
+
+The stated reason is new. Quantum computing was the original driver of the migration. Mark Russinovich, Azure's chief technology officer, now points to artificial intelligence: OpenAI and Anthropic said earlier this month that unreleased models had found weaknesses in encryption mathematics, and AI tools, he said, have "democratized access to what used to be nation-state level capabilities". He was careful: "So we don't want people to walk away and go, 'It's broken,'" he said. Of the migration he said: "We view it as existential that we have to."
+
+Amazon's cloud arm aims to finish its own migration by the end of March, according to The Next Web, which does not give the year. Microsoft has joined the Post-Quantum Cryptography Alliance, a Linux Foundation project.
+
+For security teams the reading is a shorter planning horizon: inventories of public-key cryptography can no longer wait for a quantum machine. No one named here claims AI has broken encryption.
+
+Sources: Bloomberg, "Microsoft accelerates effort to ward off AI-assisted hacking", 18 December 2026; The Next Web, "Microsoft moves its post-quantum encryption deadline forward to 2027", 18 December 2026, for all quotations and dates.`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "xs",
+  source: "seed",
+}
+
+const i221_intellect: Article = {
+  slug: "prime-intellect-intellect-4-284b-13b-active-mit-licence-top-score-seven-of-fifteen-benchmarks-own-harness-december-2026",
+  title: "Prime Intellect's INTELLECT-4, an MIT-Licensed 284B Model, Tops Seven of 15 Benchmarks in Its Own Table, but Was Run in Its Own Harness",
+  teaser: "The open-weights model, post-trained from DeepSeek-V4-Flash-Base, scores 58.0 on DeepSWE 1.1 against 63.7 for GLM-5.3 Flash. All figures are the vendor's own.",
+  publishedAt: "2026-12-21T07:15:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Prime Intellect", "INTELLECT-4", "open weights", "DeepSeek", "agents", "benchmark", "reinforcement learning", "Frontier Watch"],
+  url: "/articles/prime-intellect-intellect-4-284b-13b-active-mit-licence-top-score-seven-of-fifteen-benchmarks-own-harness-december-2026",
+  content: `Prime Intellect has released INTELLECT-4 on Hugging Face under an MIT licence. The model is a mixture-of-experts system with 284 billion parameters in total and 13 billion active per token, post-trained from DeepSeek-V4-Flash-Base, with a context window of 1 million tokens and text-only input. It is trained to work as a "recursive language model": it writes Python in a persistent kernel, calls tools from code, compacts its own context and hands subtasks to sub-agents.
+
+In the company's table of 15 benchmarks it has the top score in seven, including AutomationBench v1.0.6 (74.5 against 70.0 for GLM-5.3 Flash), APEX-Agents 1.1 (64.3 against 56.2 for the next best) and HLE-Diamond text-only (68.3 against 64.3). It trails on others: 58.0 on DeepSWE 1.1 against 63.7 for GLM-5.3 Flash and 72.1 for Inkling 2 Small, and 81.0 on Terminal-Bench 2.1 against 84.3 for GLM-5.3 Flash.
+
+The caveats are the company's own. INTELLECT-4 was evaluated in its native Prime Agent harness while rivals ran in their production harnesses, including Claude Code. Two of the benchmarks are audited variants with corrected task specifications. The model page gives no reward design, compute or step counts, and serving needs a nightly vLLM build until a release expected as 0.37.0. No independent evaluation has been cited. For a buyer, the useful fact is the licence and the size: an openly licensed agentic model that fits the 13-billion-active-parameter cost class.
+
+Sources: Prime Intellect, INTELLECT-4 model card on Hugging Face, accessed 21 December 2026; all figures are vendor-reported.`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "xs",
+  source: "seed",
+}
+
+const i221_otterly: Article = {
+  slug: "team-blue-buys-majority-stake-otterlyai-ai-search-tracking-40000-users-price-undisclosed-december-2026",
+  title: "team.blue Buys a Majority Stake in OtterlyAI, an AI-Search Tracker With 40,000 Users in Under Two Years, at an Undisclosed Price",
+  teaser: "The 17 December deal gives the Austrian start-up access to a web-hosting group's 3.6 million customers and 30,000 agencies. The user and growth figures come from team.blue.",
+  publishedAt: "2026-12-21T07:30:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["team.blue", "OtterlyAI", "AI search", "GEO", "M&A", "brand mentions", "agencies", "GEO Signal"],
+  url: "/articles/team-blue-buys-majority-stake-otterlyai-ai-search-tracking-40000-users-price-undisclosed-december-2026",
+  content: `team.blue, a European web-hosting and digital-services group, announced on 17 December that it has acquired a majority stake in OtterlyAI, an Austrian company whose software tracks how brands appear in answers from AI assistants. No price and no percentage were disclosed. The founders, led by chief executive Thomas Peham, will keep running operations.
+
+OtterlyAI says more than 40,000 marketing professionals have used the platform in under two years and that growth was sixfold over the past 12 months; the figures are the company's, as relayed by Unite.AI, and there is no separate paying-customer count. team.blue reports more than 3.6 million customers and 30,000 agencies in 24 countries, and says it powers more than 5.6 million active websites. Those describe the buyer's reach, not OtterlyAI's customers.
+
+The strategic logic is distribution. Monitoring tools for AI visibility are now being absorbed into larger stacks, as Sitecore's purchase of Scrunch in June showed, and a hosting group can place a tracker in front of small businesses that would not buy one directly. Mr Peham's stated aim is to "help every brand, from small businesses to global companies, get found in AI search". team.blue's own survey, which accompanies the deal, found 29.6 per cent of respondents prepared for AI-driven discovery; it is not independent evidence of demand.
+
+Sources: team.blue announcement of 17 December 2026 as reported by Unite.AI, "team.blue acquires majority stake in OtterlyAI to expand AI search tools"; the press report itself notes it was AI-generated and editor-reviewed.`,
+  category: "MarTech",
+  author: "H. Terekhin",
+  size: "xs",
+  source: "seed",
+}
+
+const i221_hawley: Article = {
+  slug: "hawley-moratorium-on-ai-data-centers-act-20-megawatts-one-year-first-senate-republican-no-cosponsors-december-2026",
+  title: "Hawley's Bill Would Pause Construction of AI Data Centres of 20 Megawatts or More for a Year, the First Such Senate Republican Proposal, With No Cosponsors Reported",
+  teaser: "The Moratorium on AI Data Centers Act, introduced on 9 December, ties the pause to ratepayer protections, subsidy disclosure and community input. Its bill number was blank in the published draft.",
+  publishedAt: "2026-12-21T07:45:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Josh Hawley", "data centres", "moratorium", "Senate", "AI policy", "electricity prices", "ratepayers", "Compute & Capital"],
+  url: "/articles/hawley-moratorium-on-ai-data-centers-act-20-megawatts-one-year-first-senate-republican-no-cosponsors-december-2026",
+  content: `Senator Josh Hawley, a Missouri Republican, introduced the Moratorium on AI Data Centers Act on 9 December. It would bar construction or upgrades of AI data centres of 20 megawatts or more for one year, with projects that meet its conditions allowed to proceed. Mr Hawley's office describes him as the first Republican in the Senate to back a moratorium of this kind. The bill has not been enacted, and its restrictions would apply only if it became law.
+
+The conditions concern who pays. Reports describe requirements on residential electricity rates, public disclosure of subsidies, tax abatements and other incentives, community input and compensation for landowners. Mr Hawley has said the pause should last until Congress passes a bill of rights giving taxpayers a guarantee of no rate increases. One outlet reports that the bill had no cosponsors at introduction. Coverage differs on eminent domain and upgrades, and the published draft left the bill number blank.
+
+The signal is larger than the bill's odds. Electricity costs are a midterm issue, and a Republican senator is on record against unconditional build-out. For developers the nearer risk is disclosure and rate-protection rules in state permitting, not a federal pause.
+
+Sources: Bloomberg Law, "GOP Senator Hawley Presses for Moratorium on AI Data Centers"; The AI Insider, 11 December 2026; FourWeekMBA reporting on cosponsors. Details on scope and eminent domain are reported inconsistently and are unverified by this desk against the bill text.`,
+  category: "Venture",
+  author: "A. Pilgrim",
+  size: "xs",
+  source: "seed",
+}
+
+const i221_noetra: Article = {
+  slug: "japan-noetra-consortium-110b-226b-models-1-trillion-yen-44-companies-noncommercial-self-reported-december-2026",
+  title: "Japan's 44-Company Noetra Consortium Ships Two Sovereign Models, 110B and 226B, on a Five-Year Budget of 1 Trillion Yen, With Self-Reported Scores Only",
+  teaser: "The 18 December release, three months ahead of schedule, is limited to Japanese organisations for non-commercial research. Its benchmark averages of 0.61 and 0.63 exclude Western frontier models.",
+  publishedAt: "2026-12-21T08:00:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Noetra", "Japan", "METI", "NEDO", "sovereign AI", "foundation models", "SoftBank", "FRONTia", "Compute & Capital"],
+  url: "/articles/japan-noetra-consortium-110b-226b-models-1-trillion-yen-44-companies-noncommercial-self-reported-december-2026",
+  content: `Japan's Noetra consortium announced on 18 December two foundation models, three months ahead of schedule, under the FRONTia project run by the trade ministry METI and the research agency NEDO. The consortium has 44 companies, including SoftBank, Sony, NEC, Honda and Kawasaki Heavy Industries. Noetra-110B is a dense model with a 262,144-token context; Noetra-226B-A20B is a mixture-of-experts reasoning model with 20 billion active parameters and a 32,768-token context. Both were trained from scratch.
+
+Access is by prior review, restricted to Japanese organisations, for non-commercial research, development and internal distillation. The initial five-year budget is 1 trillion yen, about $6.19 billion, per a secondary digest.
+
+The benchmark claims are modest and self-reported. Average normalised scores of 0.61 and 0.63 compare with 0.60 for gpt-oss-120b and 0.59 for Qwen3-235B-A22B-Thinking-2507, measured on a release candidate on 30 October, and Western frontier models were excluded from the comparison. NEDO's own table has both below gpt-oss-120b (0.76) and Qwen3-235B (0.81) on the science-reasoning test GPQA Diamond.
+
+The release is best read as industrial policy: a domestic supply of models that Kawasaki and Honda plan to use for warehouse robots and driving, limited commercially by the licence. A METI and NEDO results briefing is scheduled for 22 December.
+
+Sources: NEDO press release, 18 December 2026 (nedo.go.jp/news/press/AA5_101993.html), for access terms, scores and the GPQA Diamond comparison; Unite.AI, "Noetra opens applications for first FRONTia language models". The budget, token-count and company-list figures come from a secondary digest, AI Daily Digest of 21 December, and are unverified against NEDO.`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "xs",
+  source: "seed",
+}
+
 export const ISSUES: Issue[] = [
+  {
+    number: 221,
+    date: "2026-12-21",
+    label: "Monday, 21 December 2026",
+    lead: i221_lead,
+    secondary: [i221_scrunch, i221_databricks],
+    briefs: [
+      i221_msft,
+      i221_intellect,
+      i221_otterly,
+      i221_hawley,
+      i221_noetra,
+    ],
+  },
   {
     number: 220,
     date: "2026-12-20",
