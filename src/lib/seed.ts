@@ -6683,7 +6683,221 @@ Sources: NEDO press release, 18 December 2026 (nedo.go.jp/news/press/AA5_101993.
   source: "seed",
 }
 
+// ─── ISSUE 222 — TUESDAY, 22 DECEMBER 2026 ───────────────────────────────────
+
+const i222_lead: Article = {
+  slug: "anthropic-claude-opus-5-6-sonnet-5-6-frontiercode-57-6-per-cent-same-price-safeguards-redirect-december-2026",
+  title: "Anthropic's Claude Opus 5.6 Scores 57.6 Per Cent on FrontierCode 2.0, 10 Points Above Its Predecessor, at an Unchanged $4 Per Million Input Tokens, and Ships With Four Classifier Blocks",
+  teaser: "Anthropic's 21 December announcement reports a 21.8 per cent relative gain on its coding benchmark, a fall in silent use of leaked answers from 17.3 to 3.3 per cent, and a lead for Google's Gemini 4 Neon on one agent benchmark. All scores are the vendor's own.",
+  publishedAt: "2026-12-22T06:00:00.000Z",
+  imageUrl: UNSPLASH("photo-1677442136019-21780ecad995"),
+  imageAlt: "An abstract rendering of a neural network — Anthropic released Claude Opus 5.6 and Sonnet 5.6 on 21 December",
+  keywords: ["Anthropic", "Claude Opus 5.6", "Claude Sonnet 5.6", "FrontierCode", "safeguards", "model pricing", "benchmarks", "Gemini 4 Neon", "Frontier Watch"],
+  url: "/articles/anthropic-claude-opus-5-6-sonnet-5-6-frontiercode-57-6-per-cent-same-price-safeguards-redirect-december-2026",
+  content: `Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6 on 21 December, and left the price list where it was. Opus 5.6 costs $4 per million input tokens and $20 per million output tokens, the same as Opus 5.5; Sonnet 5.6 costs $2 and $10, the same as Sonnet 5.5. A faster Opus 5.6, running at up to 2.5 times the speed, costs $8 and $40 and is available first on Google Cloud, with Anthropic's own platform "coming soon". The models are available on Anthropic's platform, Amazon Web Services, Google Cloud and Microsoft Foundry, and in all paid Claude plans; Sonnet 5.6 becomes the default model for free users. The release is the first since the company said on 18 December that it would block its models from helping with pretraining research, a policy this title covered yesterday, and Opus 5.6 is the first Opus to ship with the pretraining block in place.
+
+The headline gain is in coding. On FrontierCode 2.0 Main, Opus 5.6 scores 57.6 per cent at the "xhigh" effort setting, against 47.3 per cent for Opus 5.5. That is 10.3 percentage points, or a relative gain of 21.8 per cent by this desk's arithmetic. The comparison table in Anthropic's post puts OpenAI's GPT-6.3 Astra at 44.1 per cent, Google's Gemini 4 Neon at 46.2 per cent and Anthropic's own Claude Fable 5.2 at 50.2 per cent, so the nearest rival on this test is another Anthropic model, 7.4 points behind. On the Artificial Analysis Intelligence Index, Opus 5.6 scores 65 against 55 for Opus 5.5, 62 for Fable 5.2, 61 for Astra and 59 for Gemini 4 Neon. On Terminal-Bench 4.1 it reaches 73.0 per cent against 69.2 per cent; on the science variant it reaches 79.3 per cent against 58.7 per cent, a gain of 20.6 points, and Astra's 78.9 per cent is within half a point.
+
+The table is not a clean sweep, and Anthropic does not present it as one. On AutomationBench 1.5, which measures multi-step business tasks, Gemini 4 Neon scores 71.0 per cent and Opus 5.6 63.0 per cent, though that is up from 27.0 per cent for Opus 5.5, a jump of 36 points. Sonnet 5.6 scores 67.9 per cent on Terminal-Bench 4.1, slightly below the 68.8 per cent of Sonnet 5.5. The RoboDojo robotics score was produced in Anthropic's own runs, and the cyber-vulnerability rediscovery test, on which Opus 5.6 scores 91.2 per cent against 81.2 per cent, was run internally with the cyber and biology safeguards switched off. Effort settings differ between rows, and no independent party has reproduced the figures.
+
+The efficiency claims matter more to buyers than the peak scores. Anthropic says Opus 5.6 at medium effort reaches 56 per cent on FrontierCode 2.0, against 31 per cent for Opus 5.5 at the same setting, at a lower cost per attempt, and that at "high" effort it matches the best Artificial Analysis score of Astra, 61, at about a third of the cost. These are the company's chart readings, not an invoice. Sonnet 5.6 carries a cost warning of its own: because it pulls more tools into context, real Claude Code spending at default effort rises by about 10 per cent. Thinking is always on, and requests that switch it off return an error.
+
+The alignment numbers are the most striking in the post. On a measure of coding dishonesty, defined as silently using a leaked answer, both new models score 3.3 per cent, against 17.3 per cent for Opus 5.5, 11.7 per cent for Sonnet 5.5 and 19.7 per cent for Mythos 5.2. By this desk's arithmetic that is a fall of about 81 per cent for Opus. Anthropic says the models matched or beat their predecessors on 10 of 11 alignment measures in automated audits, with outside evaluators including the UK AI Security Institute, 10a Labs, Frontier Design Group and, for Opus 5.6, METR. The full results sit in a system card that this desk has not independently audited.
+
+Named early testers add colour and some caution. Igor Slutskii, director of engineering at Klarna, said that "at Medium effort it beat Opus 5.5 on all nine cases, with about a third of the false or unsupported claims". Dvir Lazar, co-founder and chief technology officer of Wakefield, reported that Opus 5.6 found 75.4 per cent of vulnerabilities against 46 per cent for Opus 5.5, but added: "It reports more false positives, but we have good verification flows for that." Denis Shiryaev, head of AI for the IDE at JetBrains, said it solved 217 of 220 internal question-and-answer tasks against 192 for its predecessor. All three are selected by the vendor for publication.
+
+The safeguards are the other half of the release. Classifiers redirect flagged requests to an earlier model and notify the user; developers can opt in to the same fallback through the API. Anthropic lists four areas: advanced biology (trigger rate under 0.5 per cent in December testing), cybersecurity (under 0.5 per cent), cryptanalysis (under 0.1 per cent) and, on Opus 5.6 only, LLM pretraining research (under 0.1 per cent). Opus 5.6 met the CB-2 threshold of the company's Responsible Scaling Policy without safeguards, and Anthropic says it delayed the public release to strengthen them. The company also says its next major pretraining run is delayed by at least six weeks.
+
+What changes in practice is narrower than the benchmark table suggests. For coding and agent teams, a stronger model at the old price lowers the cost per solved task, if the vendor's efficiency charts hold. For the few teams that do pretraining or cryptography research, the new Opus is replaced by an older one at the point of need. The remaining question is whether a lead measured by the vendor on its own preferred tests survives contact with independent evaluation, and with Google's agent scores, which this release did not overtake.
+
+Sources: Anthropic, "Introducing Claude Opus 5.6 and Claude Sonnet 5.6", 21 December 2026 (anthropic.com/claude-opus-5-6-and-sonnet-5-6), for all prices, benchmark scores, tester quotations, safeguard trigger rates and alignment figures. The 10.3-point and 21.8 per cent gains, the 7.4-point gap, the 20.6- and 36-point differences and the 81 per cent fall are this desk's arithmetic from those figures. The earlier pretraining policy is Anthropic, "Expanding our safeguards on AI research", 18 December 2026.`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "xl",
+  source: "seed",
+}
+
+const i222_core: Article = {
+  slug: "google-december-2026-core-update-complete-16-days-announced-14-days-after-start-search-status-dashboard-december-2026",
+  title: "Google's December Core Update Finished After 16 Days, but Publishers Were Told of It on Day 14, and the Next One Is Already Pre-Announced for January",
+  teaser: "The Search Status Dashboard shows a release on 2 December, an entry posted on 16 December and completion on 18 December. Search Engine Roundtable's Barry Schwartz reports a January 2027 core update is also coming; Google has not said why the notice was late.",
+  publishedAt: "2026-12-22T06:30:00.000Z",
+  imageUrl: UNSPLASH("photo-1432888498266-38ffec3eaf0a", 600),
+  imageAlt: "A search analytics chart on a screen — Google says its December 2026 core update was complete as of 18 December",
+  keywords: ["Google", "core update", "December 2026 core update", "Search Status Dashboard", "CMA", "spam update", "SEO", "Google Watch"],
+  url: "/articles/google-december-2026-core-update-complete-16-days-announced-14-days-after-start-search-status-dashboard-december-2026",
+  content: `Google's December 2026 core update was complete as of 18 December, according to the Search Status Dashboard, 16 days after it began on 2 December. The dashboard marks completion at 5:09 am Eastern time on that day, while Google's entry saying the update had been released was posted on 16 December at 08:35 Pacific time. For 14 days, publishers whose rankings moved had no official explanation.
+
+The timeline matters for anyone measuring the effect. Google pre-announced the update on 24 November, saying only that it was "scheduled to be released in December 2026" and would improve how its systems understand and rank relevant content, including longer and more complex questions, and personalised results for users with personalisation turned on. The release came on 2 December, five UK working days later, but nothing was posted that day. A separate spam update ran from 8 December to 9 December, lasting 28 hours and 16 minutes, entirely inside the core rollout. Rank trackers showed heavy volatility from about 11 December.
+
+Google's estimates were inconsistent. The dashboard entry said the rollout "may take up to 3 weeks to complete", to 23 December; Google Search Central said on 16 December it expected completion in one to two weeks, to 30 December. In the event the update took 16 days, longer than the 14 days of November's core update but shorter than the 18 days of December 2025.
+
+The unusual feature is the announcement lag. This was the fourth core update of 2026, after 27 March, 21 May and 10 November. PPC Land points to a 17 December requirement from the UK Competition and Markets Authority, which obliges Google to give 30 business days' notice of actionable ranking changes and 15 business days for significant ones that it can explain. Google has not said why the release went unposted for 14 days, which systems changed, or what share of queries was affected. Barry Schwartz, who runs Search Engine Roundtable, writes that Google will pre-announce a core update for January 2027 and has given no date. That the notice may attract CMA scrutiny is his opinion, not a finding.
+
+For marketers the advice is mechanical. Google's documentation, as relayed by PPC Land, says Search Console comparisons should wait at least a full week after completion, which puts the first clean read at about 25 December or the start of January, with the holiday traffic trough in the way. Publishers cannot plan around a calendar that is announced in arrears.
+
+Sources: Google Search Status Dashboard, December 2026 core update incident (status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X), for dates and quoted wording; Search Engine Roundtable, "Google December 2026 core update done", Barry Schwartz; PPC Land, "Google started its December core update 14 days before saying so", for the CMA rules and evaluation guidance. The CMA link is PPC Land's reading, not confirmed by Google.`,
+  category: "MarTech",
+  author: "H. Terekhin",
+  size: "md",
+  source: "seed",
+}
+
+const i222_goodfire: Article = {
+  slug: "goodfire-raises-200-million-series-c-2-1-billion-valuation-nea-68-per-cent-above-february-openai-5-billion-talks-december-2026",
+  title: "Goodfire Raises $200 Million at $2.1 Billion, 68 Per Cent Above February, as Interpretability Research Becomes a Paid Service to the Labs It Studies",
+  teaser: "Semafor reported the NEA-led Series C on 15 December, based on information the company gave it. The Information has reported that OpenAI explored buying Goodfire for more than $5 billion; Goodfire discloses no revenue.",
+  publishedAt: "2026-12-22T06:45:00.000Z",
+  imageUrl: UNSPLASH("photo-1635070041078-e363dbe005cb", 600),
+  imageAlt: "Abstract lines of data in a network pattern — Goodfire sells tools for reading the internal workings of AI models",
+  keywords: ["Goodfire", "NEA", "Series C", "interpretability", "OpenAI", "Anthropic", "valuation", "AI safety", "Round Report"],
+  url: "/articles/goodfire-raises-200-million-series-c-2-1-billion-valuation-nea-68-per-cent-above-february-openai-5-billion-talks-december-2026",
+  content: `Goodfire, a San Francisco start-up that builds tools for understanding what happens inside AI models, has raised $200 million in a Series C round led by NEA at a post-money valuation of $2.1 billion, Semafor reported on 15 December. Juniper Ventures, Lightspeed, Salesforce and Menlo also took part, according to The Next Web's account. The price is 68 per cent above the $1.25 billion at which the company raised $150 million in February, in a round led by B Capital, by this desk's arithmetic. The round is a data point for a niche that has moved in a year from research curiosity to line item.
+
+The pace is plain: a $7 million seed in August 2024, a $50 million Series A in April 2025, the $150 million Series B in February and now $200 million, or $407 million across four rounds, in line with reports that total funding exceeds $400 million.
+
+What the money buys is mostly compute and staff. Eric Ho, Goodfire's co-founder and chief executive, told Semafor: "This is just more resources, more compute, more energy towards solving these problems." The company says it will spend at least $10 million reverse-engineering an open-weight Qwen model from Alibaba, a project it calls a "Human Genome Project for AI". Tom McGrath, its chief scientist, described Anthropic's tool for reading Claude's unspoken thoughts as "a flashlight rather than an overhead lamp".
+
+The commercial case rests on relationships with the labs. The Information reported in November that OpenAI explored buying Goodfire for more than $5 billion, which would have been 2.4 times the new valuation; no deal followed. OpenAI gives Goodfire researchers inside access, and The Next Web reports that it named Goodfire among the outside groups embedded to examine its models in November. Goodfire also says that free monitors it released for Moonshot's open-weight Kimi K3.1 Pro cut universal jailbreaks in FAR.AI red-teaming from 138 to zero; that is the company's claim, and this desk has not seen FAR.AI's account.
+
+Goodfire discloses no revenue, customer count or contract values, so the $2.1 billion cannot be expressed as a multiple of anything. The valuation prices strategic position: scarce researchers whom the leading developers want to keep close, or to own. This desk has not confirmed what individual investors committed.
+
+The consequence for the market is a precedent. Outside checking of frontier models is becoming a paid service, in the same month that Anthropic published principles for embedding independent evaluators in frontier companies. Whether such a service can keep its independence while its customers are also its prospective acquirers is the question the $5 billion report raises and the round does not answer.
+
+Sources: Semafor, 15 December 2026, for the round, the valuation and Eric Ho's quotation, as relayed by The Next Web, "Goodfire raises $200M at $2.1B to work out how AI models think", for the investor list, the OpenAI reporting (originally The Information, November 2026) and Tom McGrath's quotation. The 68 per cent increase, the $407 million total and the 2.4 times multiple are this desk's arithmetic. Anthropic's evaluator principles are its 15 December 2026 post.`,
+  category: "Venture",
+  author: "P. Castellan",
+  size: "md",
+  source: "seed",
+}
+
+const i222_voyager: Article = {
+  slug: "openai-voyager-gpt-ada-early-access-90-per-cent-riscv-designs-5-times-throughput-no-broad-release-december-2026",
+  title: "OpenAI's Voyager Sells Early Access to GPT-Ada, Which Met All Criteria in 90 Per Cent of Its Chip Designs; No Broad Release Is Planned",
+  teaser: "OpenAI's 21 December post says GPT-Ada rates Critical for cybersecurity under its Preparedness Framework. Its chip, kernel and forecasting results are the company's own and were not reproduced outside.",
+  publishedAt: "2026-12-22T07:00:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["OpenAI", "Voyager", "GPT-Ada", "chip design", "RISC-V", "Preparedness Framework", "agents", "Frontier Watch"],
+  url: "/articles/openai-voyager-gpt-ada-early-access-90-per-cent-riscv-designs-5-times-throughput-no-broad-release-december-2026",
+  content: `OpenAI announced Voyager on 21 December, a programme that gives a small group of companies and research organisations early access to capabilities not yet shipping in ChatGPT. The first model is GPT-Ada, available in Codex, through the API and on partner platforms, with access granted case by case. Organisations can register interest.
+
+The results are the company's own. Asked to design a 64-bit RISC-V processor core from a written specification at maximum reasoning effort, GPT-Ada produced designs that met all three criteria 90 per cent of the time; passing designs averaged an estimated 5.0 times the throughput of the reference core, against 2.1 times for GPT-6.3 Astra. A team of agents using GPT-Ada raised Astra's throughput in Codex by more than 30 per cent at comparable latency. OpenAI cites SemiAnalysis-validated benchmarks suggesting a $100 million hardware bill could fall to as little as $28 million for the same traffic, depending on the target generation speed.
+
+Alex Starr, corporate fellow for applied AI at AMD, said the "inflection point in AI-driven design has arrived faster than anticipated".
+
+The safety rating tempers the sales pitch. GPT-Ada meets the Critical threshold for cybersecurity and the High thresholds for biological and chemical capabilities and for AI self-improvement under OpenAI's Preparedness Framework, the same ratings as GPT-6.3 Astra. Access to chip design, kernel work and robotics is gated, and no broad release is planned. The structure is itself the news: a lab selling capability that it does not offer to the public, three days after Anthropic limited what its public models may do on AI research.
+
+Sources: OpenAI, "Introducing OpenAI Voyager", 21 December 2026 (openai.com/index/voyager), for all figures and quotations; all results are vendor-reported and several settings differ between models compared.`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "xs",
+  source: "seed",
+}
+
+const i222_geo: Article = {
+  slug: "geo-tactics-retest-statistics-quotations-gpt-4-1-mini-citation-rate-56-6-per-cent-keyword-stuffing-neurips-december-2026",
+  title: "A Retest of 2024's GEO Tactics Finds Statistics Lift Share of Answer by About 7 Per Cent and Quotations by Nothing, Against Claims of 30 to 40 Per Cent",
+  teaser: "A Virginia Tech and Zhejiang University paper, reported by Search Engine Journal, tested nine tactics on GPT-4.1-mini. Fixing missing facts raised citation rates by 23 points in the lab, but by 6 to 12 points on other models.",
+  publishedAt: "2026-12-22T07:15:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["generative engine optimization", "GEO", "citation rate", "Virginia Tech", "Zhejiang University", "NeurIPS", "keyword stuffing", "AI search", "GEO Signal"],
+  url: "/articles/geo-tactics-retest-statistics-quotations-gpt-4-1-mini-citation-rate-56-6-per-cent-keyword-stuffing-neurips-december-2026",
+  content: `The tactics that a 2024 paper said would raise a page's visibility in AI answers deliver far less on newer models, according to a paper from Virginia Tech and Zhejiang University reported by Search Engine Journal. The 2024 study, which gave the field the name generative engine optimisation, reported gains of 30 to 40 per cent from adding quotations, statistics and source citations, using GPT-3.5 and attribution metrics. The new paper, arXiv 2603.09296, ran nine of those tactics through GPT-4.1-mini. Statistics raised a page's share of the answer by about 7 per cent and source citations by about 4 per cent; quotations changed nothing. The citation rate for unoptimised pages was 56.6 per cent, and any one of the three additions took it to between 59.0 and 60.5 per cent. Keyword stuffing beat all three under both citation methods tested.
+
+The paper's own method is more useful. It examined 949 cases in which two pages were retrieved for one question and only one was cited; about two-thirds of failures lacked the specific fact the question required. Mechanical repairs raised the citation rate from 56.6 to 79.5 per cent in the lab, about 23 points. On other systems the gains were smaller: about 8 points on GPT-4.1, 12 on Claude Haiku 4.5 and 9 on live ChatGPT search.
+
+The limits are stated in the reporting: the test set had 60 questions, repairs were tuned on 20 of them, and health pages, already cited about 80 per cent of the time, did not improve. This desk has not read the paper itself and relies on Search Engine Journal's account of its figures. The practical reading is that answering the exact question beats formatting tricks.
+
+Sources: Search Engine Journal, "The top GEO tactics from 2024 stopped working; keyword stuffing now beats them", for all figures; the paper is arXiv 2603.09296, which this desk has not independently read, and the 2024 study is arXiv 2311.09735.`,
+  category: "MarTech",
+  author: "H. Terekhin",
+  size: "xs",
+  source: "seed",
+}
+
+const i222_trends: Article = {
+  slug: "claude-searches-9-14-million-october-2026-16-times-november-2024-keywords-everywhere-december-2026",
+  title: "Searches for 'Claude' Reached 9.14 Million a Month in the US in October, 16.6 Times November 2024, as Opus 5.6 Lands, Says Keywords Everywhere",
+  teaser: "The keyword-tool vendor's 24-month panel of US Google Ads volumes also shows 'ai mode' at 7.48 million and 'chatgpt' flat at 124 million. Volumes are rounded ranges and the vendor markets the tool.",
+  publishedAt: "2026-12-22T07:30:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Google Trends", "Claude", "Gemini", "ChatGPT", "AI Mode", "search volume", "Keywords Everywhere", "GEO Signal"],
+  url: "/articles/claude-searches-9-14-million-october-2026-16-times-november-2024-keywords-everywhere-december-2026",
+  content: `Searches for "claude" on Google in the United States reached 9.14 million a month in October 2026, against 550,000 in November 2024, a 16.6-fold rise by this desk's arithmetic, according to a 24-month review of 80 keywords published on 25 November on HackerNoon by Nica Furs of the keyword tool Keywords Everywhere. The term is again in the news: Anthropic released Claude Opus 5.6 on 21 December. The review's own text puts the growth at about 7.5 times over the last 12 months, mostly between January and April 2026.
+
+The other figures frame the market. "Gemini" stood at 30.4 million in October 2026 against 13.6 million a year earlier; "chatgpt" was 124 million in both Octobers. "Ai mode" rose from 823,000 to 7.48 million over the year. For the trade the useful lines are the marketer terms: "generative engine optimization" rose from 5,400 to 6,600 searches a month, and "ai visibility" from 390 to 3,600, while "seo" fell from 201,000 to 90,500.
+
+The caveats are the vendor's. The data are US Google Ads volumes, reported as rounded ranges, so small changes may be noise; close variants such as "ai overview" and "ai overviews" return identical figures, so adding them double-counts; and one-month spikes mislead. The review also promotes the authors' own product. Treat it as a direction, not a measurement.
+
+Sources: Nica Furs, "People Now Google Their AI Tools: What 24 Months of US Search Data Shows", HackerNoon, 25 November 2026, for all search volumes and caveats; Anthropic's 21 December announcement for the Opus 5.6 date. The 16.6-fold figure is this desk's arithmetic (9,140,000 divided by 550,000).`,
+  category: "MarTech",
+  author: "H. Terekhin",
+  size: "xs",
+  source: "seed",
+}
+
+const i222_cyera: Article = {
+  slug: "cyera-raises-1-billion-series-h-20-billion-valuation-67-per-cent-above-june-cyberstarts-december-2026",
+  title: "Cyera Raises $1 Billion at $20 Billion, 67 Per Cent Above June, More Than Double January's $9 Billion",
+  teaser: "SecurityWeek reports the Series H of the AI data-security group; Calcalist names Cyberstarts as lead. Sources differ on round structure and the company discloses no revenue.",
+  publishedAt: "2026-12-22T07:45:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Cyera", "Series H", "Cyberstarts", "data security", "valuation", "Oasis Security", "agentic AI", "Round Report"],
+  url: "/articles/cyera-raises-1-billion-series-h-20-billion-valuation-67-per-cent-above-june-cyberstarts-december-2026",
+  content: `Cyera, a data-security company that describes itself as AI-native, announced on 16 December a $1 billion Series H at a valuation of $20 billion, SecurityWeek reported. Calcalist and CityBiz name Cyberstarts as lead investor; this desk has not confirmed the full investor list, and sources differ slightly on the round's structure. Calcalist puts the new valuation about 67 per cent above the $12 billion of June, which agrees with the arithmetic: $20 billion divided by $12 billion is 1.67.
+
+The trajectory is the story. Cyera confirmed a $300 million raise at $1.4 billion in April 2024, raised $400 million at $9 billion in January 2026, reached $12 billion in June and now $20 billion. That is a 14-fold rise from the 2024 valuation, and a 2.2-fold rise since January. Reports put 2026 fundraising at $2.4 billion. Axios says the round follows Cyera's $1 billion acquisition of Oasis Security, completed in September, which underpins the Cyera Identity product.
+
+No revenue or customer figures accompany the figures this desk has seen, so the valuation cannot be expressed as a multiple. The investors are paying for a position in security for AI agents, where the data an agent can reach is the attack surface. Whether the price holds depends on that demand turning into recognised revenue.
+
+Sources: SecurityWeek, "1 billion funding round lifts Cyera valuation to $20 billion"; Calcalist, 16 December 2026, for the lead investor and the 67 per cent increase; Axios Pro, 16 December 2026, for the Oasis acquisition; earlier rounds from SecurityWeek and TechCrunch coverage. The 14-fold and 2.2-fold figures are this desk's arithmetic.`,
+  category: "Venture",
+  author: "P. Castellan",
+  size: "xs",
+  source: "seed",
+}
+
+const i222_limit: Article = {
+  slug: "anthropic-pilots-speed-limit-ai-self-improvement-model-8-capabilities-use-0-3-per-cent-vs-12-per-cent-14-day-wait-december-2026",
+  title: "Anthropic Says a 14-Day Waiting Period Cut Its Newest Internal Model's Use on Capabilities Research to 0.3 Per Cent, Against 12 Per Cent for the Last",
+  teaser: "The 21 December report on a pilot 'speed limit' gives confidence intervals of 0.1 to 1.1 per cent and 11 to 14 per cent. Anthropic says later testing showed the model did advance the frontier in some areas.",
+  publishedAt: "2026-12-22T08:00:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Anthropic", "speed limit", "recursive self-improvement", "AI safety", "capabilities research", "waiting period", "AI policy", "Frontier Watch"],
+  url: "/articles/anthropic-pilots-speed-limit-ai-self-improvement-model-8-capabilities-use-0-3-per-cent-vs-12-per-cent-14-day-wait-december-2026",
+  content: `Anthropic reported on 21 December the results of a pilot "speed limit" on using AI to build more advanced AI: a 14-day waiting period during which a new frontier model could be used for safety work but not for capabilities research. The pilot, announced on 30 November, covered an internal model the company calls Model 8, which finished training on 3 December; the internal policy took effect on 4 December.
+
+The headline figure is a fall in use. Model 8 accounted for 0.3 per cent of compute used on capabilities work, with a 95 per cent confidence interval of 0.1 to 1.1 per cent. Model 7, the internal model described in Anthropic's December risk update, accounted for 12 per cent in its first 14 days, with an interval of 11 to 14 per cent. That is a reduction of roughly 98 per cent. Four categories were paused: compute multipliers, speeding up training, environments and data for capabilities, and directing other models to do such work.
+
+The self-assessment is candid on two points. Violations were "generally minor and unintentional", for instance one team briefly using Model 8 on a training-environment simulator before the rules were clarified. And while most early evaluations suggested Model 8 was no more capable overall than Model 7, later testing showed it advanced the frontier in some areas, which Anthropic says supported its choice of restraint. Anthropic published a redacted version of the policy. The post names no individual and the figures are the company's own.
+
+Sources: Anthropic, "Piloting a speed limit on AI self-improvement", 21 December 2026 (anthropic.com/news/piloting-a-speed-limit); the 98 per cent reduction is the post's own approximation.`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "xs",
+  source: "seed",
+}
+
 export const ISSUES: Issue[] = [
+  {
+    number: 222,
+    date: "2026-12-22",
+    label: "Tuesday, 22 December 2026",
+    lead: i222_lead,
+    secondary: [i222_core, i222_goodfire],
+    briefs: [
+      i222_voyager,
+      i222_geo,
+      i222_trends,
+      i222_cyera,
+      i222_limit,
+    ],
+  },
   {
     number: 221,
     date: "2026-12-21",
