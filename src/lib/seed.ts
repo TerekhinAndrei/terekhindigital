@@ -7079,7 +7079,219 @@ Sources: AMD results via Dataconomy and Yahoo Tech, 20 December 2026, relayed by
   source: "seed",
 }
 
+// ─── ISSUE 224 — THURSDAY, 24 DECEMBER 2026 ──────────────────────────────────
+
+const i224_lead: Article = {
+  slug: "google-gemini-titanium-cyber-model-fairwind-beacon-140-chromium-flaws-92-per-cent-sec-bench-pro-vetted-access-december-2026",
+  title: "Google Withholds Gemini Titanium From the Public: A Cyber Model That Found 140 Unknown Chromium Flaws Goes Only to Nine Named Security Partners at $6 and $30 a Million Tokens",
+  teaser: "Google DeepMind's 16 December post says Titanium scores 92.2 per cent on SEC-bench Pro and cut a Wiz exploit chain to 15 minutes. Every figure is Google's own; no independent evaluation has been published.",
+  publishedAt: "2026-12-24T06:00:00.000Z",
+  imageUrl: UNSPLASH("photo-1563986768609-322da13575f3"),
+  imageAlt: "A padlock over a circuit board — Google restricted its Gemini Titanium cybersecurity model to vetted partners",
+  keywords: ["Google DeepMind", "Gemini Titanium", "Fairwind Beacon", "cybersecurity", "CodeMender", "Chromium", "Wiz", "restricted release", "Frontier Watch"],
+  url: "/articles/google-gemini-titanium-cyber-model-fairwind-beacon-140-chromium-flaws-92-per-cent-sec-bench-pro-vetted-access-december-2026",
+  content: `Google has built what it describes as its most capable cybersecurity model and decided that most of its customers should not be allowed to use it. Gemini Titanium, announced by Google DeepMind on 16 December, finds software flaws, tests whether they can be exploited and writes patches. It is available only to approved organisations through a new tier called Fairwind Beacon, at $6 per million input tokens and $30 per million output tokens. Raluca Ada Popa, who leads Gemini Security at Google and wrote the announcement, was reported by VentureBeat as saying there are "no plans right now for it to launch as a mainstream Gemini model". All the performance figures below come from Google's own post; this desk found no independent evaluation of Titanium.
+
+The numbers Google chose to lead with are about discovery. In work inside CodeMender, Google's automated patching tool, the Chrome security team used Titanium to find five times as many verified vulnerabilities as competing models in its class, including 140 previously unknown flaws in Chromium, and says its patches were better than those of other leading models in more than 97 per cent of cases. Google does not say how many patches were compared. Five outside researchers or groups were given 48 hours with the model and reported more than 100 zero-day vulnerabilities, all under responsible disclosure; Google has not published the list.
+
+The benchmark table is long. Titanium scores 92.2 per cent pass@1 on SEC-bench Pro, which tests vulnerability finding, and 63.5 per cent on ExploitBench PLUS for successful arbitrary code execution in Chrome, against 100 per cent on the V8 variant of ExploitBench. On WebExploitBench v1.2 it is 14.6 percentage points ahead of Gemini 4 Neon, Google's previous top model. It scores 99.2 per cent on SRE-Bench, a reverse-engineering test, and heads the public PostExploitBench leaderboard while using 40 per cent fewer tool calls than Neon. In red-teaming tests, where the model is the attacker, it succeeds 65.3 per cent of the time against prompt-injection defences and 58.4 per cent on cyber jailbreaks. These are vendor-selected benchmarks, several of them built or run by Google, and a pass rate says little about how often a model's output is correct in a messy production codebase.
+
+The partner results are more concrete, and also more promotional. Wiz, the cloud-security company, used Titanium in its Red Agent penetration-testing tool. In a single run the model chained a buried JavaScript route through a bypass of an internal proxy allowlist to reach unauthenticated cloud access, going from first clue to full bypass in 15 minutes. Earlier agent efforts totalling more than 370 hours had found no critical issues on the same target. The two figures are not like for like, since one is a single run and the other the sum of many, but the contrast is the one Google wants readers to draw. Mandiant, Google's consulting arm, says the model rebuilt about 99.05 per cent of a standalone program byte for byte from its binary, against under 1 per cent for the previous cyber model, and found every known privilege-escalation path on a nine-computer, 37-vulnerability test network in under two hours, starting with no access. Google's security-operations product scored 85.2 per cent on real customer alerts.
+
+Why restrict it? The post is plain that the same capability serves attackers. Core protections against chemical, biological, radiological and nuclear misuse and against distillation, the copying of a model's behaviour into a rival, remain on across the stack, while cyber-misuse controls can be relaxed for authorised testers. Google reports 0.0 per cent attack success on Gray Swan's first indirect prompt-injection benchmark and 0.3 per cent at 15 attempts on the second, against 2.3 per cent for Neon. Nine companies are named as Beacon partners that tested the model: Armadin, Chainguard, CrowdStrike, Fortinet, Menlo Security, Palo Alto Networks, SentinelOne, Snowflake and Zscaler. Wider access is promised through CodeMender "in the coming weeks"; no date is given beyond that.
+
+The structure is not new. Fairwind, according to coverage of Google's programme post, launched on 2 September with a smaller model, Gemini 3.8 Flash Cyber, and more than 650 partners. VentureBeat reports that rivals run comparable schemes: OpenAI with GPT-6 Cyber and a programme called Daybreak Red, and Anthropic with Claude Mythos 5.2 and its Cyber Verification Program. This desk has not read those programmes' own documents. What is new is the price list. At $6 and $30, output tokens cost five times input tokens, so by this desk's arithmetic a job that reads 1 million tokens of code and writes 100,000 tokens of analysis costs about $9 at list price. Against the cost of a human penetration tester, or of one unpatched Chromium flaw, that is trivial; the constraint on use is eligibility, not price.
+
+Dan Lorenc, chief executive of Chainguard, one of the partners, put the consequence for defenders bluntly, as quoted in coverage of the launch: "The bad news is that we all now have a lot more bugs to fix." That is the practical reading. A model that finds 140 flaws in one of the most heavily fuzzed codebases in the world will find many more in ordinary enterprise software, and patch queues, not discovery, become the bottleneck. Google's own pairing of Titanium with CodeMender, which proposes fixes, is an acknowledgement of that.
+
+For buyers there are three questions to put to any vendor claiming a Titanium-class capability. First, whether results were reproduced outside the vendor's own benchmarks; Titanium has no public result on third-party cyber leaderboards that this desk could find. Second, whether responsible-disclosure timelines will hold when a model can generate zero-days at this rate; the 100-plus found in 48 hours were all disclosed under embargo, and the embargo is the only thing between them and exploitation. Third, who decides eligibility. Access tiers set by the model's maker are a form of private regulation, and the vetting criteria are not published in full.
+
+Restricted releases also shift the competitive picture. If the best defensive and offensive tooling sits behind partner agreements, security vendors that hold access gain an advantage over those that do not, and smaller firms depend on the largest for capability. Google's list of nine launch partners includes some of the biggest names in the field. Customers of excluded vendors should ask when, and on what terms, they will be admitted.
+
+Sources: Google DeepMind, "Gemini Titanium", 16 December 2026 (blog.google, Gemini models), for the pricing, access tier, partner list, benchmark and partner-test figures, Gray Swan results; coverage by Sulat (17 December 2026) relaying VentureBeat for the Popa quotation, the Lorenc quotation and the rival programmes. The $9 job cost and the five-to-one price ratio are this desk's arithmetic. All performance figures are Google's and unverified independently.`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "xl",
+  source: "seed",
+}
+
+const i224_core: Article = {
+  slug: "google-december-2026-core-update-three-week-rollout-search-console-ai-click-data-links-in-ai-overviews-15-per-cent-december-2026",
+  title: "Google's December Core Update Is Due to End Around 23 December Just as Its New AI Click Data Meets a Tracker Showing External Links in AI Overviews at 15 Per Cent",
+  teaser: "Google's Search Status Dashboard dates the update from 2 December and says it may take up to three weeks. Search Engine Roundtable reports a third-party tracker found links in AI Overviews fell from about 71 to 15 per cent by 11 December.",
+  publishedAt: "2026-12-24T06:30:00.000Z",
+  imageUrl: UNSPLASH("photo-1460925895917-afdab827c52f", 600),
+  imageAlt: "A laptop showing analytics charts — Google's December core update and AI click data in Search Console",
+  keywords: ["Google core update", "December 2026 core update", "Search Console", "AI Overviews", "AI Mode", "click-through rate", "Google Search Status Dashboard", "Google Watch"],
+  url: "/articles/google-december-2026-core-update-three-week-rollout-search-console-ai-click-data-links-in-ai-overviews-15-per-cent-december-2026",
+  content: `Google's December 2026 core update, the fourth core update of the year, began on 2 December and, on Google's own estimate, "may take up to 3 weeks" to roll out, which puts its end at about 23 December. The date was recorded on Google's Search Status Dashboard on 16 December. At the time of writing this desk could not find a dashboard entry marking it complete, so publishers checking their rankings should treat any movement as provisional until Google closes the incident.
+
+The update was announced on 24 November, the day the previous core update, which ran from 10 to 24 November, finished. Google says the December update is global, applies to every language, and focuses on longer, more complex queries and on personalised results. A spam update followed on 8 and 9 December and overlapped it, which complicates attribution for any site that moved in that window. By the dashboard's timeline, as compiled by the agency Leadly, Google has confirmed ten ranking updates in 2026: four core, five spam and one affecting Discover. Another core update, pre-announced for January with a focus on freshness, is already scheduled.
+
+The more consequential change for measurement arrived on 1 December, when Search Console began to report clicks and click-through rate from AI Overviews and AI Mode in its performance reports. AI query groups and an AI impression share are due in the following weeks. Google's framing is favourable to itself: it says 50 per cent of sites with daily AI-feature impressions see a higher click-through rate from those features than from Search overall.
+
+Independent data point the other way. Search Engine Roundtable reported that a third-party tracker found external links in AI Overviews had fallen from about 71 per cent of responses to 15 per cent by 11 December. This is a single tracker's figure, whose methodology this desk has not seen, and it measures how often links appear, not how often they are clicked. A separate study by Siege Media, covered in this title on 23 December, found a median click-through rate of 1.07 per cent for AI features across 143 sites, against 1.46 per cent for the rest of web search. The two Google-related statistics are compatible: half of sites can do better on AI features while the median does worse, if the better half gains modestly and the worse half loses a lot.
+
+What should a marketing team do before the year ends? First, do not judge the update until Google marks it complete, and compare like with like: Search Console data for the weeks before 2 December against those after the incident closes, excluding 8 and 9 December if spam is a suspected factor. Second, report AI-feature clicks as their own line; until 1 December that was not possible from Google's own data.
+
+Sources: Google Search Status Dashboard, December 2026 core update entry, via Leadly (UK) and Clicky (UK) summaries read on 24 December 2026, for the start date, three-week rollout window, update timeline and spam update; Search Engine Journal and Search Engine Roundtable headlines as cited by Clicky for the Search Console AI data, Google's 50 per cent claim and the 71 to 15 per cent tracker figure. Siege Media figures from this title's issue of 23 December 2026. Completion of the update was not confirmed at press time.`,
+  category: "MarTech",
+  author: "H. Terekhin",
+  size: "md",
+  source: "seed",
+}
+
+const i224_cognition: Article = {
+  slug: "cognition-raises-3-billion-78-billion-valuation-founders-fund-general-catalyst-1-4-billion-run-rate-december-2026",
+  title: "Cognition Raises More Than $3 Billion at $78 Billion, 63 Per Cent Above September, on a Revenue Run Rate That Has Grown From $900 Million to $1.4 Billion",
+  teaser: "Reuters, as carried by The Star, reports the 3 December round led by Founders Fund, General Catalyst, Lightspeed, Khosla Ventures and Avenir. Revenue figures are the company's own; it has published no audited accounts.",
+  publishedAt: "2026-12-24T06:45:00.000Z",
+  imageUrl: UNSPLASH("photo-1518770660439-4636190af475", 600),
+  imageAlt: "A close view of a circuit board — Cognition, maker of the Devin coding agent, raised over $3 billion at a $78 billion valuation",
+  keywords: ["Cognition", "Devin", "Founders Fund", "General Catalyst", "Lightspeed", "Khosla Ventures", "Avenir", "valuation", "AI coding", "Round Report"],
+  url: "/articles/cognition-raises-3-billion-78-billion-valuation-founders-fund-general-catalyst-1-4-billion-run-rate-december-2026",
+  content: `Cognition, the maker of the Devin software-engineering agent, has raised more than $3 billion at a valuation of $78 billion, Reuters reported on 3 December. Founders Fund, General Catalyst, Lightspeed Venture Partners, Khosla Ventures and Avenir led the round. The valuation is more than 60 per cent above the $48 billion set in September; by this desk's arithmetic, $78 billion over $48 billion is a rise of 62.5 per cent in about three months. Reuters, which cites a Cognition blog post, says the company's revenue run rate has grown from nearly $900 million at the last round to more than $1.4 billion.
+
+The price history is steep. According to secondary coverage of the round, Cognition was valued at about $4 billion in March 2025, $26 billion in May 2026 and $48 billion in September 2026. The funds will go, Reuters says, to building agents that work as "teams of coworkers", to bots that manage an entire area of a company's software, and to securing software as AI models become better at finding vulnerabilities. That last aim places Cognition in the same market as the cyber models discussed elsewhere in this issue.
+
+The multiple is the point for investors. At a $1.4 billion run rate, $78 billion is about 56 times annualised revenue, by this desk's arithmetic. Using the earlier figure of about $900 million against the September valuation of $48 billion gives about 53 times, so the multiple has barely moved while the price has risen by more than 60 per cent: revenue growth, not re-rating, explains the step-up. A run rate is the latest month or week of revenue annualised, and it flatters a business whose usage is rising quickly; it is not audited revenue, and Cognition has not published audited figures.
+
+The company names Nvidia, Goldman Sachs and Mercedes-Benz as customers but does not disclose how much each pays or how concentrated revenue is. For buyers of agent systems, a $3 billion round is a signal of survival, not of product fit. A company with that much capital can subsidise pricing and fund security work for several years. For rivals, the comparison is stark: to justify $78 billion, Cognition must grow revenue several times over before the multiple falls to anything a public-market investor would recognise. For comparison, Ramp, covered in this title on 23 December, was priced at roughly 31 times forward revenue.
+
+Sources: Reuters, "AI startup Cognition valued at $78 billion in $3 billion funding round", 3 December 2026, as carried by The Star (Malaysia) on 4 December 2026, for the amount, valuation, investors, run-rate figures, use of funds and customers. The 62.5 per cent increase and the 56-times and 53-times multiples are this desk's arithmetic. Earlier valuations and the Bloomberg talks figure are from secondary coverage and were not checked against primary documents.`,
+  category: "Venture",
+  author: "P. Castellan",
+  size: "md",
+  source: "seed",
+}
+
+const i224_mistral: Article = {
+  slug: "mistral-5-nano-flash-open-weight-models-nvidia-nemotron-coalition-priced-0-105-and-0-21-per-million-tokens-cohere-north-code-december-2026",
+  title: "Mistral Prices Two New Open-Weight Models at $0.105 and $0.21 per Million Input Tokens, While Cohere Launches a Coding Platform for Regulated Industries",
+  teaser: "TechTarget reports both launches on 17 December. Mistral reports no benchmarks for Nano or Flash; analysts describe them as a Western alternative to Chinese open-weight models.",
+  publishedAt: "2026-12-24T07:00:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Mistral", "Mistral 5 Nano", "Mistral 5 Flash", "Cohere", "North Code", "Nvidia", "Nemotron Coalition", "open-weight models", "Frontier Watch"],
+  url: "/articles/mistral-5-nano-flash-open-weight-models-nvidia-nemotron-coalition-priced-0-105-and-0-21-per-million-tokens-cohere-north-code-december-2026",
+  content: `Mistral released two open-weight, multimodal mixture-of-experts models, Mistral 5 Nano and Mistral 5 Flash, on 17 December, according to TechTarget. Both are built for agentic workflows. Nano is priced at $0.105 per million input tokens and $0.30 per million output tokens; Flash at $0.21 and $0.60. TechTarget lists DeepSeek V4.1 Flash at $0.15 for input, which would put Mistral's Nano below it and Flash above it on that measure. The article gives no benchmark scores for either model, and this desk has found none, so the price is the only comparison available. Pretraining was done alongside Nvidia's Nemotron Coalition.
+
+Nick Patience of the Futurum Group described the models as "a Western alternative to Chinese open-weight models and a much smaller size", and said the pretraining partnership "gives Nvidia a skin in the game as well". Lian Jye Su of Omdia offered a broader reading: "The race is no longer focusing on the model."
+
+The same day Cohere launched North Code, a coding platform for enterprises in regulated fields, in which agents write and review code and look for vulnerabilities. Its selling points are sovereignty, meaning customers can run it in their own cloud account, and a choice of models. Su said Cohere "has established itself as more of a sovereign AI solution provider rather than a pure frontier lab".
+
+The common thread is control, not capability.
+
+Sources: TechTarget, "Google debuts Helium and Titanium as Mistral aims at Chinese vendors", December 2026, for all prices, dates and quotations. No benchmark results were published at press time.`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "xs",
+  source: "seed",
+}
+
+const i224_helium: Article = {
+  slug: "google-gemini-helium-replaces-hydrogen-40-per-cent-of-output-tokens-18-models-in-18-months-december-2026",
+  title: "Google's Gemini Helium Replaces Hydrogen About a Month After Its Launch, Using 40 Per Cent of the Output Tokens, the 18th Model or Variant in 18 Months",
+  teaser: "TechTarget reports the 18 December release; the efficiency claim is Google's own and no benchmark scores were given. A Tekonyx analyst says cost efficiency matters more and more to enterprise CIOs.",
+  publishedAt: "2026-12-24T07:15:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Google", "Gemini Helium", "Gemini Hydrogen", "output tokens", "inference cost", "enterprise AI", "model cadence", "Frontier Watch"],
+  url: "/articles/google-gemini-helium-replaces-hydrogen-40-per-cent-of-output-tokens-18-models-in-18-months-december-2026",
+  content: `Google released Gemini Helium on 18 December, replacing Gemini Hydrogen roughly one month after that model launched, TechTarget reported. Helium is aimed at high-frequency work: scoped edits, bug fixes and multi-step engineering tasks, along with enterprise work such as turning complex material into clearer deliverables. Google says it performs better than Hydrogen while using 40 per cent of the output tokens. No benchmark scores accompanied the announcement, so the claim cannot be tested from the reported material.
+
+The efficiency figure matters because output tokens are the costlier half of a model's bill. If Helium is priced like Hydrogen, which this desk has not been able to confirm, then a task that needed 1,000 output tokens now needs 400, by this desk's arithmetic a 60 per cent saving on that line before any difference in input. If Google has changed the price, the saving will differ.
+
+The cadence is the other story. TechTarget counts about 18 models and variants released by Google in the last 18 months, roughly one a month. A model with a life of weeks forces buyers to treat model choice as a routine procurement task, not an annual decision. Sid Nag, founder of Tekonyx, said cost efficiency is what enterprise chief information officers "care about more and more" as AI spreads through the enterprise.
+
+Sources: TechTarget, "Google debuts Helium and Titanium as Mistral aims at Chinese vendors", December 2026, for the date, replacement of Hydrogen, 40 per cent output-token claim, 18-model count and the Nag quotation. The 60 per cent saving is this desk's arithmetic and assumes unchanged pricing, which is unconfirmed.`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "xs",
+  source: "seed",
+}
+
+const i224_updates: Article = {
+  slug: "google-ten-confirmed-ranking-updates-2026-four-core-five-spam-one-discover-spam-update-8-9-december-december-2026",
+  title: "Google Has Confirmed Ten Ranking Updates in 2026, Four Core, Five Spam and One for Discover; the Longest Ran From 24 September to 8 October",
+  teaser: "The tally is compiled by the UK agency Leadly from Google's Search Status Dashboard. The fastest update was a spam update on 24 and 25 March that took 19.5 hours; a January core update has been pre-announced.",
+  publishedAt: "2026-12-24T07:30:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Google", "core update", "spam update", "Discover update", "Search Status Dashboard", "ranking volatility", "January 2027 core update", "Google Watch"],
+  url: "/articles/google-ten-confirmed-ranking-updates-2026-four-core-five-spam-one-discover-spam-update-8-9-december-december-2026",
+  content: `Google confirmed ten ranking updates in 2026: four core updates, five spam updates and one for Discover, according to a timeline compiled by the UK agency Leadly from Google's Search Status Dashboard. The core updates began on 27 March, which took about 12 days; ran from 21 May to 2 June; from 10 to 24 November; and began on 2 December, with completion unconfirmed. The spam updates ran on 24 and 25 March, 24 to 26 June, 18 to 21 August, 24 September to 8 October and 8 to 9 December. The Discover update ran from 5 to 27 February.
+
+The spread matters more than the count. The March spam update lasted 19.5 hours, the fastest on record according to Leadly; the September-October update lasted two weeks, the longest of the year, so by this desk's arithmetic the slowest was roughly 17 times the duration of the fastest. A site that lost traffic cannot assume which update was responsible when two overlap, as the December spam update did with the core update.
+
+Google has also pre-announced a core update for January, which it says will focus on improving how its systems evaluate content, including freshness. The December update was the first Google pre-announced, according to Leadly, though the agency cites no separate source for that claim.
+
+Sources: Leadly, "Google December 2026 Core Update + 2026 Updates Wrapped", citing Google Search Status Dashboard incident entries; the 17-times ratio (about 14 days against 19.5 hours) is this desk's arithmetic. The pre-announcement claim is unverified.`,
+  category: "MarTech",
+  author: "H. Terekhin",
+  size: "xs",
+  source: "seed",
+}
+
+const i224_doppel: Article = {
+  slug: "doppel-raises-150-million-series-d-1-25-billion-valuation-9yards-capital-total-funding-274-million-december-2026",
+  title: "Doppel Raises $150 Million at $1.25 Billion, Roughly Double Its November 2025 Valuation, to Fight AI-Driven Impersonation Scams",
+  teaser: "Multiple trade outlets report the 15 December Series D led by 9Yards Capital; total funding reaches $274 million. The company has not disclosed revenue in the coverage this desk could read.",
+  publishedAt: "2026-12-24T07:45:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Doppel", "Series D", "9Yards Capital", "social engineering", "deepfakes", "AI security", "valuation", "Round Report"],
+  url: "/articles/doppel-raises-150-million-series-d-1-25-billion-valuation-9yards-capital-total-funding-274-million-december-2026",
+  content: `Doppel, a security company that detects and removes impersonation attacks, raised $150 million in a Series D at a valuation of $1.25 billion, according to multiple outlets reporting the company's announcement of 15 December. 9Yards Capital led the round, and its co-founder and managing partner, David Fisher, will join the board as an observer. The round was oversubscribed, and total funding now stands at $274 million. The money is for international expansion, hiring and platform development against social-engineering attacks that use AI-generated voices, images and messages.
+
+The valuation history is steep. A Series B in May 2025 raised $35 million at $205 million; the Series C in November 2025 valued the company at more than $600 million, and the new price is roughly double that, by this desk's arithmetic, and about six times the May 2025 figure. One outlet puts the company's customer count at 300; this desk has not seen that from a primary source.
+
+Revenue was not disclosed in the coverage reviewed, so no revenue multiple can be calculated and the valuation cannot be judged on fundamentals.
+
+Sources: Trade coverage of Doppel's 15 December 2026 announcement, including Dealroom, Pulse 2.0 and TechFundingNews, for the round, lead investor, valuation, total funding and prior rounds; the doubling and six-times comparisons are this desk's arithmetic. The company's own release was not read.`,
+  category: "Venture",
+  author: "P. Castellan",
+  size: "xs",
+  source: "seed",
+}
+
+const i224_links: Article = {
+  slug: "peec-ai-tracker-external-links-in-google-ai-overviews-15-per-cent-11-december-from-71-per-cent-peak-december-2026",
+  title: "External Links Appeared in 15 Per Cent of Tracked AI Overviews on 11 December, Down From a 71 Per Cent Peak, a Peec AI Tracker Shows",
+  teaser: "Search Engine Roundtable reports the data, run by David Konitzny. It comes from one tracker and does not explain the fall; this desk found no Google statement on it.",
+  publishedAt: "2026-12-24T08:00:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Google AI Overviews", "external links", "Peec AI", "citations", "zero-click", "publishers", "GEO", "GEO Signal"],
+  url: "/articles/peec-ai-tracker-external-links-in-google-ai-overviews-15-per-cent-11-december-from-71-per-cent-peak-december-2026",
+  content: `External links appeared in 15.0 per cent of tracked chats in Google's AI Overviews on 11 December, after a peak of 71 per cent, according to a Peec AI tracker run by David Konitzny and reported by Search Engine Roundtable. An earlier Roundtable report put the share at 51.8 per cent on 20 November, a fall of about 25 percentage points in two months, with noticeable drops around 9 and 30 October. By this desk's arithmetic, the share has since fallen by a further 36.8 points in three weeks, and by 56 points from the peak.
+
+Two caveats apply. The data comes from a single third-party tracker, whose prompt set and sampling this desk has not seen, and it measures how often a link appears, not how often a link is clicked. Roundtable also notes that the result contradicts a September report of far more external links, and this desk found no Google statement confirming or explaining the change.
+
+The reading for marketers is limited but useful. If links are shown less often, being cited inside the answer matters more relative to ranking beneath it, and clicks from AI Overviews should be measured in Search Console, where Google has reported them separately since 1 December.
+
+Sources: Search Engine Roundtable, "Google AI Overviews External Links Drops To 15% After Reaching 70%", 11 December 2026, and an earlier report of 24 November 2026, for all tracker figures. The 36.8-point and 56-point differences are this desk's arithmetic; Peec AI methodology not independently reviewed.`,
+  category: "MarTech",
+  author: "H. Terekhin",
+  size: "xs",
+  source: "seed",
+}
+
 export const ISSUES: Issue[] = [
+  {
+    number: 224,
+    date: "2026-12-24",
+    label: "Thursday, 24 December 2026",
+    lead: i224_lead,
+    secondary: [i224_core, i224_cognition],
+    briefs: [
+      i224_mistral,
+      i224_helium,
+      i224_links,
+      i224_updates,
+      i224_doppel,
+    ],
+  },
   {
     number: 223,
     date: "2026-12-23",
