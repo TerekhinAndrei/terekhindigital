@@ -7277,7 +7277,224 @@ Sources: Search Engine Roundtable, "Google AI Overviews External Links Drops To 
   source: "seed",
 }
 
+// ─── ISSUE 225 — FRIDAY, 25 DECEMBER 2026 ────────────────────────────────────
+
+const i225_lead: Article = {
+  slug: "google-drops-serpapi-lawsuit-three-complaints-december-17-search-scraping-rank-tracking-december-2026",
+  title: "Google Drops Its Scraping Case Against SerpApi After Three Complaints and Two Dismissals, Leaving the Legal Status of Search-Result Data Unsettled",
+  teaser: "A 17 December docket entry, reported by Search Engine Roundtable, ends Google's year-long suit without prejudice. SerpApi calls it an admission; Google says it is keeping its options open.",
+  publishedAt: "2026-12-25T06:00:00.000Z",
+  imageUrl: UNSPLASH("photo-1551288049-bebda4e38f71"),
+  imageAlt: "Analytics dashboards on a screen — Google dropped its lawsuit against SerpApi, a supplier of search-result data",
+  keywords: ["Google", "SerpApi", "SearchGuard", "scraping", "search results data", "rank tracking", "AI search", "litigation", "Google Watch"],
+  url: "/articles/google-drops-serpapi-lawsuit-three-complaints-december-17-search-scraping-rank-tracking-december-2026",
+  content: `Google has abandoned, for now, its attempt to use the courts against a company that sells search results to anyone willing to pay. On 17 December Google LLC filed a notice voluntarily dismissing its action against SerpApi, "including all claims asserted in the Second Amended Complaint", according to the docket as reported by Search Engine Roundtable on 18 December. The dismissal is "without prejudice", which means Google may sue again. It arrives roughly a year after the case began, after two judicial rulings in SerpApi's favour and three attempts by Google to state its claims.
+
+The chronology is short and worth setting out, because the intervals are the story. Google filed the suit in December 2025, alleging that SerpApi circumvented SearchGuard, Google's anti-automation technology, to collect search results by scraping. Later amendments, Roundtable reports, added allegations about copyrighted content and licensing relationships. On 20 July 2026 the court granted SerpApi's motion to dismiss the original complaint but allowed Google to amend. On 9 November it granted the motion again, citing deficiencies in the amended allegations, and again gave Google leave to try once more. Google filed its Second Amended Complaint on 10 December, Docket No. 65. Seven days later it withdrew the whole action, Docket No. 66. By this desk's arithmetic the court took 112 days to rule the second time, after which Google needed 31 days to redraft and then 7 days to conclude that a third pass was not worth pursuing.
+
+Coverage of the dismissal does not name the court, and this desk has not read the filings themselves; the facts above come from Roundtable's account of the docket and should be checked against it. The quotations are public. Julien Khaleghy, SerpApi's founder and chief executive, said: "Its voluntary dismissal is an admission that the case never had merit." A Google spokesperson said: "We are keeping our legal options open as other similar cases continue to move forward in this area." The two statements are what one would expect from the two sides, and neither amounts to a ruling. A voluntary dismissal without prejudice decides nothing about whether bypassing a technical barrier to read publicly displayed results is lawful; it records only that Google chose not to test the question on the pleadings it had.
+
+Why does a dispute between a search engine and a data vendor matter to marketers? Because a good part of the measurement industry stands on the same ground. Rank trackers, share-of-voice dashboards and the newer AI-visibility tools all need to see what a search engine shows to a user, at scale and repeatedly. Some obtain it through licensed feeds, some through scraping vendors, some through their own crawlers. This desk cannot say which tools rely on which method, and none has disclosed it in the coverage reviewed. The point is structural: when the supplier of the raw observation is exposed to legal risk, every product built on it carries a share of that risk, and the buyer rarely sees the contract.
+
+The case also bears on the economics of AI search. Answer engines that retrieve live web results need a source of them. Google has a general interest in controlling access to its results pages, and the SerpApi case was the clearest test of whether it could do so through litigation rather than through technical measures alone. Its first two rounds went badly. Whatever the reason for the withdrawal, which Google has not explained beyond its spokesperson's remark, the outcome leaves the technical contest, SearchGuard against the scrapers, as the main arena. That is a contest Google can win only temporarily, since each countermeasure invites a workaround, and it is expensive for vendors, a cost that tends to pass to customers.
+
+Three practical conclusions follow for a team that buys search data. First, ask suppliers how their results are collected and whether they hold a licence, and put the answer in the contract. A vendor that cannot answer is a continuity risk, even if no court has yet ruled against it. Second, keep a second source for any metric that drives budget, so that the loss of one feed does not erase a year of trend lines. Third, treat the dismissal as neutral news: it removes one threat for one defendant and creates no precedent. Google's spokesperson was explicit that comparable cases are continuing, and the plural suggests that this desk's reading, a pause rather than a surrender, is the sensible one.
+
+One further caution on interpretation. SerpApi's description of the dismissal as an admission is advocacy, and it should be read as such. Courts dismissed Google's claims twice for deficiencies in the pleadings, which is a finding about how the claims were written, not necessarily about whether they could be written better. Equally, Google's silence on its reasons does not support the inference that it has given up on the underlying objective. What can be said with confidence is narrower: as of 17 December there is no live Google suit against SerpApi, the docket records two losses on the motions before that point, and the legal status of scraping search results remains where it stood a year ago, unresolved.
+
+For readers who follow Google Watch, the sequence also shows how the company now chooses to fight. In the same week it disclosed the start date of its December core update, announced a January 2027 core update in advance, and let a year-old lawsuit lapse. Each is a different kind of communication, but together they suggest a company managing its public posture on Search more actively than at any time this year. Whether that extends to a licensing route for result data, which would settle the question commercially, is not something the available coverage addresses, and this desk does not speculate on it.
+
+Sources: Search Engine Roundtable, "Google Drops Lawsuit Against SerpApi", reported 18 December 2026 and citing the docket entries (Docket Nos. 65 and 66) of 10 and 17 December 2026, for the filing history, the quotations from Julien Khaleghy and a Google spokesperson, and the dismissal terms; Search Engine Roundtable recap of 18 December 2026 for the January 2027 core update pre-announcement. The 112-day, 31-day and 7-day intervals are this desk's arithmetic. The court was not named in coverage and the filings were not independently read.`,
+  category: "MarTech",
+  author: "H. Terekhin",
+  size: "xl",
+  source: "seed",
+}
+
+const i225_groq: Article = {
+  slug: "nvidia-groq-license-13-billion-closing-4-billion-deferred-10-k-not-an-acquisition-december-2026",
+  title: "Nvidia's Groq Deal Is a Licence, Not an Acquisition, in Its 10-K, Which Reports a $13.0 Billion Payment at Closing and a Further $4 Billion Due Within a Year",
+  teaser: "Nvidia's annual filing for the year to 25 January 2026 calls the Groq arrangement a non-exclusive licence with nonrefundable payments. Press accounts put the value near $20 billion; the filing's own figures sum to $17 billion.",
+  publishedAt: "2026-12-25T06:30:00.000Z",
+  imageUrl: UNSPLASH("photo-1558494949-ef010cbdcc31"),
+  imageAlt: "Rows of servers in a data centre — Nvidia licensed Groq's inference chip technology and hired part of its staff",
+  keywords: ["Nvidia", "Groq", "license agreement", "10-K", "inference chips", "LPU", "antitrust", "acquihire", "Compute & Capital"],
+  url: "/articles/nvidia-groq-license-13-billion-closing-4-billion-deferred-10-k-not-an-acquisition-december-2026",
+  content: `Nvidia's annual report describes its Groq transaction in the vocabulary of intellectual property, not of mergers. In Item 1A of the 10-K for the fiscal year ended 25 January 2026, filed with the US Securities and Exchange Commission, the company says: "We have entered into an intellectual property license arrangement with Groq, Inc., or Groq, that required significant, nonrefundable payments." Its liquidity discussion attributes the increase in cash used in investing activities partly to "the execution of a non-exclusive license agreement with Groq."
+
+The headline numbers circulating in the press are larger and looser. Several outlets have called the deal a $20.6 billion acquisition; Wikipedia cites roughly $20 billion. This desk could not open the financial-statement notes of the filing in full and relies, for the amounts below, on search extracts of the 10-K's Note 2 and on three secondary summaries that agree with one another. On that basis the filing splits the consideration into $13.0 billion paid at closing and a second payment of $4 billion, which includes imputed interest and falls due within one year. By this desk's arithmetic that is $17 billion in total, about 17 per cent below the $20.6 billion figure in the press, with the gap plausibly explained by employee compensation and other items the filing does not count as licence consideration. A shareholder complaint reportedly puts the licence at $17 billion and adds about $3 billion in restricted stock units for staff who moved over; this desk has not seen the complaint.
+
+The same extracts report that Nvidia booked $14.4 billion of goodwill and a $2.5 billion developed-technology intangible, amortised over five years on a cost-to-recreate basis. If those amounts are right, they sum to $16.9 billion, so about 85 per cent of the booked value sits in goodwill, which is not amortised, rather than in the technology Nvidia says it licensed. The filing states that no customer contracts, existing products or equity interests were acquired. A reader may reasonably ask what the goodwill represents, since goodwill ordinarily arises from a business combination. That is a question for Nvidia's auditors and for the accounting commentary that has followed, not one this desk can answer from the documents available.
+
+The legal framing is the point. Nvidia told the market it was "not acquiring Groq as a company", and Groq has said it continues as an independent company. A licence combined with the hiring of key engineers avoids the merger-review thresholds that an outright purchase would trigger, which is why such arrangements have become common in AI. They have also drawn challenge: a Medium account reports that two former Groq engineers have asked a Delaware court to decide whether a licence plus the team amounts to a sale. This desk has not read the pleading and treats the report as unverified.
+
+For customers of inference hardware the practical effect is uncertain. Groq's language processing unit was among the few credible alternatives to Nvidia's GPUs for low-latency inference; Cerebras, another, listed in May 2026. If Groq's technology is folded into Nvidia's roadmap while Groq remains nominally independent, buyers should ask, in any multi-year contract, which entity will support the existing chips and for how long.
+
+Sources: Nvidia Corporation, Form 10-K for the fiscal year ended 25 January 2026 (SEC), Item 1A and Item 7 for the quoted language; Note 2 figures ($13.0 billion, $4 billion, $14.4 billion, $2.5 billion, five-year life) from search extracts of the filing and FourWeekMBA summaries, not read in full by this desk; press valuation figures from trade coverage; the Delaware report from a Medium article, unverified. The $17 billion total, 17 per cent gap and 85 per cent goodwill share are this desk's arithmetic.`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "md",
+  source: "seed",
+}
+
+const i225_exa: Article = {
+  slug: "exa-raises-500-million-series-d-7-billion-valuation-menlo-ventures-100-million-arr-70-times-december-2026",
+  title: "Exa Raises $500 Million at $7 Billion, 3.2 Times Its Price Seven Months Ago, on a Run Rate That Has Just Passed $100 Million",
+  teaser: "Fortune reported the 9 December Series D first; Menlo Ventures led. At $7 billion the price is about 70 times the revenue the company has disclosed, which is a floor, not a figure.",
+  publishedAt: "2026-12-25T06:45:00.000Z",
+  imageUrl: UNSPLASH("photo-1518770660439-4636190af475", 600),
+  imageAlt: "A close view of a circuit board — Exa, a search engine built for AI agents, raised $500 million at a $7 billion valuation",
+  keywords: ["Exa", "Series D", "Menlo Ventures", "agent search", "valuation", "ARR", "AI search", "Round Report"],
+  url: "/articles/exa-raises-500-million-series-d-7-billion-valuation-menlo-ventures-100-million-arr-70-times-december-2026",
+  content: `Exa, which builds a web search engine for AI agents rather than for people, raised $500 million in a Series D at a $7 billion valuation, announced on 9 December. Fortune reported the round first. Menlo Ventures led; TCV, Tiger Global, Evantic Capital and Sapphire Ventures took part, and one outlet also lists Madrona, which others do not.
+
+The price history is the first thing to read. Seven months earlier Exa raised $250 million in a Series C led by Andreessen Horowitz at $2.2 billion; $7 billion is about 3.2 times that, by this desk's arithmetic. A Series B of $85 million, led by Benchmark in September 2025, valued the company at $700 million, so the valuation has multiplied tenfold in about fifteen months. Total disclosed primary capital across the three rounds named here is $835 million, of which $500 million arrived in the latest.
+
+The second thing to read is revenue. Menlo Ventures said in its investment announcement that Exa recently passed $100 million in annual recurring revenue after growing more than tenfold in each of the last three years. The company reportedly has more than 7,000 customers, including AWS and Vercel, though that count comes from one outlet and this desk has not seen a primary source. Dividing $7 billion by $100 million gives a multiple of about 70; because $100 million is described as a threshold passed, not a measured figure, the true multiple is at or below 70. Still, it is high even by the standard of this year's AI rounds. Cognition, covered here on 24 December, was priced at about 56 times run-rate revenue.
+
+What is the investment case? Exa sells programmatic access to web search for software agents, and the premise is that agents will issue far more queries than people ever did, with different needs: full-page text, semantic matching and structured results rather than ten blue links. If so, the retrieval layer becomes a distinct market, and it matters to anyone whose content must be found by machines. It also sits close to the subject of this title's GEO coverage, since the sources an agent can retrieve determine the sources it can cite.
+
+The caution is concentration of demand. A vendor whose customers are largely AI developers depends on the growth of those developers, and on their willingness to pay for retrieval instead of building or licensing it elsewhere. The coverage reviewed names no customer concentration data and no gross margin. Investors are paying for a growth rate, not for demonstrated unit economics, and the next round will test whether tenfold annual growth can continue from a base of $100 million.
+
+Sources: Menlo Ventures investment announcement, via AI Weekly, Unite.AI, Ventureburn and FourWeekMBA coverage of 9–10 December 2026, for the round, investors, prior rounds, ARR and growth claims; Fortune as the originating report. The 3.2-times, tenfold, $835 million and 70-times figures are this desk's arithmetic. The 7,000-customer count is from a single outlet and unverified. The 56-times Cognition multiple is from this title's Issue 224.`,
+  category: "Venture",
+  author: "P. Castellan",
+  size: "md",
+  source: "seed",
+}
+
+const i225_trends: Article = {
+  slug: "google-year-in-search-2026-no-ai-chatbot-top-ten-trending-searches-liz-reid-agentic-search-december-2026",
+  title: "No AI Product Appears Among Google's Ten Top Trending Searches of 2026, Which Are Led by the FIFA World Cup, as Search Chief Liz Reid Points to 'Agentic' Queries",
+  teaser: "Search Engine Roundtable reproduces Google's Year in Search lists, published 9 December. The AI story is in the commentary, not the rankings.",
+  publishedAt: "2026-12-25T07:00:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Google Trends", "Year in Search 2026", "Liz Reid", "AI Mode", "agentic search", "trending searches", "GEO Signal"],
+  url: "/articles/google-year-in-search-2026-no-ai-chatbot-top-ten-trending-searches-liz-reid-agentic-search-december-2026",
+  content: `Google's Year in Search 2026, summarised by Search Engine Roundtable on 9 December, contains no AI product in its list of the ten top trending searches. The list runs from the FIFA World Cup, Dolly Parton, Knicks vs Spurs, Election results and Hayden Panettiere to Nancy Guthrie, Hantavirus, Iran, Silver price today and Chuck Norris. Roundtable's reproduction of the news list is likewise free of AI products. In the People list, Jensen Huang, Nvidia's chief executive, is tenth.
+
+The absence is informative for anyone using Google Trends as a proxy for AI interest. A trending list rewards queries that grew sharply, and a product already searched by tens of millions of people each month cannot grow as fast as a newcomer. A US analysis cited this week by HackerNoon, based on Keywords Everywhere data, puts monthly navigational searches for "chatgpt" at 124 million, "gemini" at 30.4 million and "claude" at 9.14 million in October 2026; this desk has not reviewed the underlying data. These are large, stable demands that the trending format does not capture. Measuring interest in AI tools therefore needs absolute volumes, not rankings.
+
+The AI content sits in the commentary. Liz Reid, Google's vice president of Search, wrote that people are asking questions in new ways, searching beyond text and "moving from asking to doing: agentic search". Her example was using AI Mode to learn to crochet with her daughter. Google offered no figures in the material Roundtable reproduced, so the claim of a shift to agentic queries cannot be tested from this source.
+
+For marketers the practical reading is modest. The topics people searched most in 2026 were events, people and prices, categories where answers change daily and where fresh, specific content still earns visibility. Teams planning 2027 content should use the lists as a check on seasonality and news demand, not as evidence about AI adoption.
+
+Sources: Search Engine Roundtable, "Google: How & What People Searched In 2026", 9 December 2026, for the lists and the Liz Reid quotations; HackerNoon analysis of 24 months of US search data for the search-volume figures (not independently reviewed). Methodology for ranking terms is not stated in the Roundtable article.`,
+  category: "MarTech",
+  author: "H. Terekhin",
+  size: "xs",
+  source: "seed",
+}
+
+const i225_nemotron: Article = {
+  slug: "nvidia-nemotron-4-super-422-billion-parameters-24-billion-active-five-times-faster-open-weights-early-2027-december-2026",
+  title: "Nvidia Announces Nemotron 4 Super at 422 Billion Parameters, With 24 Billion Active and a Claimed Fivefold Speed-Up, but Ships Nothing Until Early 2027",
+  teaser: "Trade coverage of Nvidia's GTC Washington announcement says open weights are promised and licence terms are not. The speed figure is Nvidia's own comparison with its previous model.",
+  publishedAt: "2026-12-25T07:15:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Nvidia", "Nemotron 4", "open-weight models", "sparse attention", "mixture of experts", "GTC", "Frontier Watch"],
+  url: "/articles/nvidia-nemotron-4-super-422-billion-parameters-24-billion-active-five-times-faster-open-weights-early-2027-december-2026",
+  content: `Nvidia announced its Nemotron 4 family of open models in early December at GTC Washington, D.C., but the models themselves are not yet available. According to trade coverage, the first, Nemotron 4 Super, is due in early 2027. It has 422 billion parameters in total, of which 24 billion are active for any one token, a ratio of about 5.7 per cent by this desk's arithmetic, which is how mixture-of-experts designs keep inference cost down.
+
+Nvidia's headline claim is speed. The company says Nemotron 4 Super Base generated tokens five times faster than Nemotron 3 Ultra Base at a similar intelligence score, and attributes the gain to a sparse-attention technique. Both models are Nvidia's own, the comparison is Nvidia's own, and no independent benchmark has been published for a model that cannot yet be downloaded. A larger Ultra variant is reported at about 2 trillion total parameters and roughly 100 billion active; no release date has been given for Ultra or for a Lightning variant.
+
+Nvidia has confirmed open weights but, according to the coverage reviewed, has not yet published the licence terms. For enterprise buyers the licence matters more than the parameter count: it determines whether the model can be fine-tuned, hosted for third parties or embedded in a product. Until the terms appear, a procurement team can note the roadmap but cannot plan around it.
+
+The announcement also covered open models for financial services, autonomous driving and healthcare. Coverage differs on the details of a Nemotron 3.5 Decision model, and this desk has not resolved the discrepancy. The strategic logic is consistent with Nvidia's position: open models that run best on its own hardware widen the market for its chips.
+
+Sources: Trade coverage of Nvidia's December 2026 GTC Washington, D.C. announcement, including Constellation Research, The New Stack and Wccftech, for parameter counts, the five-times claim, timing and licensing status; Nvidia's newsroom release was not read in full. The 5.7 per cent active ratio is this desk's arithmetic (24 divided by 422).`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "xs",
+  source: "seed",
+}
+
+const i225_perplexity: Article = {
+  slug: "perplexity-35-billion-valuation-nvidia-backing-enterprise-48-per-cent-revenue-52-fortune-100-burn-down-47-december-2026",
+  title: "Perplexity Reaches a $35 Billion Valuation With Nvidia Backing, Says Enterprise Is 48 Per Cent of Revenue and Burn Fell 47 Per Cent; the Amount Raised Is Not Disclosed",
+  teaser: "The figures come from a 14 December post by chief executive Aravind Srinivas, as reported by several outlets. They are unaudited and no round size was given.",
+  publishedAt: "2026-12-25T07:30:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Perplexity", "Nvidia", "valuation", "enterprise revenue", "AI search", "Aravind Srinivas", "Round Report"],
+  url: "/articles/perplexity-35-billion-valuation-nvidia-backing-enterprise-48-per-cent-revenue-52-fortune-100-burn-down-47-december-2026",
+  content: `Perplexity, the AI answer engine, has closed a funding round at a $35 billion valuation with what its chief executive called "substantial backing from NVIDIA", according to a 14 December post by Aravind Srinivas reported by several outlets. He did not disclose the amount raised or the other investors. The previous round valued the company at $20 billion in September 2025, per Forge Global data cited by Indian trade press, so the price has risen 75 per cent in about fifteen months by this desk's arithmetic.
+
+The operating figures are the company's own. Srinivas wrote that enterprise accounts for 48 per cent of revenue, including 52 of the Fortune 100; that revenue is up 4.5 times year on year; that burn is down 47 per cent; that gross margins are up 19 points; and that more than half of revenue is now usage-based. One outlet restates 4.5 times as a 350 per cent increase, which is the same number differently framed.
+
+No dollar revenue figure was given, so no multiple can be calculated and analysts quoted in coverage say profitability cannot be assessed. The mix is nonetheless informative. A shift towards enterprise and usage-based billing moves an answer engine away from consumer subscriptions, which are sensitive to free alternatives from Google and OpenAI, and towards contracts that track consumption. It also raises the stakes for publishers and brands, since enterprise users are the group most likely to rely on cited answers for work.
+
+Sources: Aravind Srinivas, post of 14 December 2026, as reported by Entrepreneur India, Analytics India Magazine and The AI Insider, for all operating figures and the valuation; Forge Global data for the September 2025 valuation. The 75 per cent increase is this desk's arithmetic. All operating figures are unaudited and company-reported.`,
+  category: "Venture",
+  author: "P. Castellan",
+  size: "xs",
+  source: "seed",
+}
+
+const i225_rounds: Article = {
+  slug: "viktor-100-million-2-billion-conduct-100-million-1-35-billion-white-circle-60-million-dst-iconiq-december-2026",
+  title: "Viktor and Conduct Each Raise $100 Million, at $2 Billion and $1.35 Billion, While White Circle Raises $60 Million at a Headline $500 Million",
+  teaser: "A weekly funding roundup from The AI Insider lists the three rounds, led by DST Global, Iconiq and DST Global respectively. No revenue was disclosed for any of them.",
+  publishedAt: "2026-12-25T07:45:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Viktor", "Conduct", "White Circle", "DST Global", "Iconiq", "Series B", "Series A", "Round Report"],
+  url: "/articles/viktor-100-million-2-billion-conduct-100-million-1-35-billion-white-circle-60-million-dst-iconiq-december-2026",
+  content: `Three AI companies announced rounds of $60 million or more in the week of 14 to 20 December, according to The AI Insider's weekly funding roundup. Viktor, which sells AI employees as agents, raised a $100 million Series B at $2 billion, led by DST Global with Accel, Balderton and QuantumLight participating. The company says more than 80,000 businesses use its agents; no revenue was given.
+
+Conduct raised $100 million at $1.35 billion in a round led by Iconiq. The roundup gives no stage, product description or revenue for the company, and this desk has not found a primary source that does.
+
+White Circle raised a $60 million Series A led by DST Global, with BOND and QuantumLight participating, at what the roundup calls a headline valuation of $500 million. The qualifier matters: "headline" valuations can include structure that makes the effective price lower, and the roundup does not say which applies here.
+
+Two points of comparison. Viktor's 80,000-business figure is the only usage number across the three, and without revenue it cannot be converted into a multiple. And all three valuations sit well below the multi-billion marks reported this month for Cognition, Exa and Perplexity, a reminder that the market's extremes are not its median.
+
+Sources: The AI Insider, "Funding Pulse", 21 December 2026, for amounts, valuations, investors and the 80,000-business claim. Company announcements were not read. The Cognition, Exa and Perplexity comparisons draw on this title's Issue 224 and today's Issue 225.`,
+  category: "Venture",
+  author: "P. Castellan",
+  size: "xs",
+  source: "seed",
+}
+
+const i225_splitt: Article = {
+  slug: "martin-splitt-leaves-google-after-eight-years-search-relations-leadership-changed-december-2026",
+  title: "Martin Splitt Leaves Google After Eight Years, Saying the Search Organisation No Longer Feels Like Home, as the Company Pre-Announces a January Core Update",
+  teaser: "Search Engine Roundtable and Search Engine Journal report his farewell post of about 17 December. Google has not said who will take over his topics, according to one secondary report.",
+  publishedAt: "2026-12-25T08:00:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Martin Splitt", "Google Search Relations", "Googlebot", "core update", "January 2027 core update", "Google Watch"],
+  url: "/articles/martin-splitt-leaves-google-after-eight-years-search-relations-leadership-changed-december-2026",
+  content: `Martin Splitt, a member of Google's Search Relations team since April 2018 and its best-known explainer of how Googlebot renders pages, is leaving the company after eight years, according to Search Engine Roundtable and Search Engine Journal. He announced the move in a post on his personal site around 17 December, saying that leadership and the Search organisation at Google have changed, not in a negative way, and that he no longer feels at home in the new way of working. A German report says he wants to return to hands-on development; a Brazilian outlet says his next step is not public. Neither is a primary source.
+
+The departure matters to practitioners because of what Search Relations produces: documentation, office hours and the informal clarifications that site owners use to interpret ranking changes. Google has not said who will take over his topics, according to the Brazilian report, and this desk found no Google statement on the point.
+
+The timing coincides with a busy week for Google's Search communications. The December core update finished on 18 December after 16 days, at 5:09 am Eastern, according to Google's status incident as reported by Roundtable. Google disclosed the December start date only on 16 December, two days before completion, and then pre-announced a January 2027 core update, with no scope or dates given. For teams planning around updates, the practical lesson is that official channels are giving less notice, not more, so measurement baselines should be set before an update is announced.
+
+Sources: Search Engine Roundtable, "Martin Splitt Leaves Google After 8 Years After Not Feeling At Home Anymore", and Search Engine Journal, December 2026, for the departure and quoted reasons; Search Engine Roundtable recap of 18 December 2026 for the core update completion time, the 16-day length and the January pre-announcement. Details of his next steps are from secondary reports and unverified.`,
+  category: "MarTech",
+  author: "H. Terekhin",
+  size: "xs",
+  source: "seed",
+}
+
+
 export const ISSUES: Issue[] = [
+  {
+    number: 225,
+    date: "2026-12-25",
+    label: "Friday, 25 December 2026",
+    lead: i225_lead,
+    secondary: [i225_groq, i225_exa],
+    briefs: [
+      i225_nemotron,
+      i225_trends,
+      i225_perplexity,
+      i225_rounds,
+      i225_splitt,
+    ],
+  },
   {
     number: 224,
     date: "2026-12-24",
