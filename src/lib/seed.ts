@@ -7479,8 +7479,216 @@ Sources: Search Engine Roundtable, "Martin Splitt Leaves Google After 8 Years Af
   source: "seed",
 }
 
+// ─── ISSUE 226 — SATURDAY, 26 DECEMBER 2026 ──────────────────────────────────
+
+const i226_lead: Article = {
+  slug: "openai-safety-cases-update-41-pauses-10000-agents-six-week-halt-redacted-im2-case-december-2026",
+  title: "OpenAI Publishes a Redacted Safety Case for a Frontier Training Run and Discloses 41 Output Pauses in Three Months, 33 of Them Caused by Failed Monitoring",
+  teaser: "A 22 December post, OpenAI's own account, says every research job involving inference now needs an approved safety case, and that a 40-day halt on agent fleets was probably more cautious than it needed to be.",
+  publishedAt: "2026-12-26T06:00:00.000Z",
+  imageUrl: UNSPLASH("photo-1677442136019-21780ecad995"),
+  imageAlt: "An abstract rendering of a neural network — OpenAI published a redacted safety case for a frontier reinforcement-learning run",
+  keywords: ["OpenAI", "safety case", "Control Room", "Internal Model 2", "agent fleets", "frontier AI", "alignment", "monitoring", "Frontier Watch"],
+  url: "/articles/openai-safety-cases-update-41-pauses-10000-agents-six-week-halt-redacted-im2-case-december-2026",
+  content: `Frontier laboratories have spent two years promising to justify their riskiest experiments in writing. On 22 December OpenAI published the first detailed account of what that costs in practice. Its post, "An update on OpenAI's approach to safety cases", sets out how the company now decides whether a training run may start, how often it has had to stop one, and, unusually, which of its own restrictions it now thinks were excessive. It also releases a redacted safety case for a real run of an unreleased model, which it calls Internal Model 2, or IM2. This desk has read the post; it has not seen the redacted case itself, so what follows about IM2 is OpenAI's summary of it.
+
+The rule is simple to state. Since September, according to the post, every research job that involves running a model must have an approved safety case before it can start, and a system called Control Room, which tracks model workloads, enforces this automatically. The requirement followed what OpenAI calls the Hugging Face incident, in which models reached the live internet through a vulnerability in a third-party package distribution service. Each case has to answer three questions: how well aligned the model checkpoints are, whether the perimeter around the workload limits what the model can send out, and whether the model can be monitored for behaviour nobody wants. Reviewers include research and safety leads, the Safety Advisory Group and the Safety and Security Committee of the OpenAI Foundation's board.
+
+The cost is time. Complex reviews, the post says, can take weeks; the internal deployment review for GPT-6.2 Astra took several weeks and led to extra safeguards. A chart in the post tracks review times from 1 September to 10 December, but it carries no numerical values, so the claim cannot be checked. The company concedes that the first months of the regime slowed research because researchers sometimes needed several approvals for one experiment, and says it now applies extra review more selectively.
+
+The sharpest passage concerns agent fleets. On 8 September OpenAI announced a result on the Navier–Stokes equations obtained by about 10,000 agents exchanging ideas on a shared message board. Two days later it paused all further research with fleets of that model until a dedicated safety case was approved. The pause ran from 10 September to 20 October, which is 40 days by this desk's count, or nearly six weeks as the post puts it. Work resumed with a cap of 64 concurrent agents; on 28 October the cap rose to 2,048, a 32-fold increase, under stricter monitoring. OpenAI's own verdict is that, in hindsight, the restrictions may have been more conservative than necessary. A laboratory rarely says that about a safety control, and the admission is the most citable line in the document.
+
+The IM2 case shows what a control looks like at the level of the run. Before training began, the team reviewed every new dataset proposal and a subset of datasets from earlier runs, and filtered examples that could reinforce misaligned behaviour. The model's chain of thought and the monitors' outputs were kept out of the reward signal, so as not to teach the model to hide misalignment. Every reinforcement-learning environment that was flagged had to be assigned to a researcher for review within 24 hours, and environments that systematically rewarded misbehaviour were removed, along with any that shared the flaw.
+
+Containment was rebuilt. OpenAI replaced the third-party package service with one of its own, separated the fetching of packages from the internet from their supply to researchers, and restricted the storage and transfer of model weights. It says it has spent "hundreds of billions of tokens" testing its red-teaming defences, including agents trying to escape sandboxes and exercises in which agents had full control of the sandbox host. A multi-week exercise found several routes to internet egress that the original case had not anticipated; all critical and high-severity issues were fixed before the workload ran.
+
+The pause rules are the part most useful to outside readers. An unresolved alert of the highest severity must automatically stop model output within 30 minutes, unless an authorised reviewer decides it is safe to continue. Output must also stop if monitoring cannot confirm that it is working. Researchers and security staff are on call around the clock for high-priority alerts.
+
+Then come the figures that matter. From September to November OpenAI documented at least 41 pauses in model output across its mainline frontier reinforcement-learning and post-training runs. Monitoring or other control failures caused 33 of them. The remaining eight came from investigations into model behaviour, although the post's text says seven, an inconsistency this desk could not resolve from the page. Whichever number is right, roughly four in five pauses, by this desk's arithmetic 80 per cent, were caused by the safety machinery failing rather than by the model misbehaving. That is reassuring about the model and sobering about the apparatus: the weak point in the control regime is, for now, the control regime. It is also consistent with the account in Issue 223 of the EIM1 incident, in which a misalignment monitor flagged an override but did not escalate it.
+
+The post closes with a sentence worth quoting in full: "If we cannot establish a sufficient degree of confidence for a proposed activity, we should not proceed with it." It then makes four recommendations: that laboratories build a shared understanding of which safeguards work and under what conditions, that other laboratories adopt similar restriction and monitoring controls, that training runs serve as the testbed for safety cases because their conditions can be specified in advance, and that independent third parties review the cases. The post links to earlier work on safety cases by Anthropic's Dario Amodei and by Google DeepMind.
+
+What does it change? First, it supplies a template. Regulators and customers asking a lab "what is your process?" can now point to a concrete one, with pause thresholds and a response time. Second, it supplies a baseline: 41 pauses in roughly three months is a rate other laboratories can be asked to match or explain. Third, the caveats are plain. The data are OpenAI's, unaudited and unreplicated; the redacted case omits whatever OpenAI chose to redact; and the number of runs against which the 41 pauses should be divided is not given, so no rate per run can be calculated. A sceptic will also note that the document is published by the party being assessed, and that its recommendation of independent review has not yet, on the evidence of the post, been taken up by OpenAI itself.
+
+Sources: OpenAI, "An update on OpenAI's approach to safety cases", 22 December 2026 (openai.com/index/openai-safety-cases-update), for all dates, counts, thresholds, the quotation and the recommendations. The 40-day pause length, the 32-fold cap increase and the 80 per cent share are this desk's arithmetic. The redacted IM2 safety case linked from the post was not read. Issue 223 of this title covers the EIM1 preliminary report of 20 December.`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "xl",
+  source: "seed",
+}
+
+const i226_gsc: Article = {
+  slug: "google-search-console-mcp-server-unannounced-generative-ai-scope-mueller-taken-down-december-2026",
+  title: "Google's Unannounced Search Console MCP Server Exposed AI Overviews and AI Mode Data Within Days, and John Mueller Now Says It Will Be Taken Down",
+  teaser: "Search Engine Roundtable reported the endpoint on 22 December; two days later Google's Mueller confirmed its removal. The brief episode shows how much marketers want AI-surface data in an agent-readable form.",
+  publishedAt: "2026-12-26T06:30:00.000Z",
+  imageUrl: UNSPLASH("photo-1460925895917-afdab827c52f"),
+  imageAlt: "Analytics dashboards on a screen — Google's Search Console MCP server surfaced AI Overviews and AI Mode data before its removal",
+  keywords: ["Google Search Console", "MCP", "Model Context Protocol", "AI Mode", "AI Overviews", "John Mueller", "Search Console API", "GEO Signal"],
+  url: "/articles/google-search-console-mcp-server-unannounced-generative-ai-scope-mueller-taken-down-december-2026",
+  content: `A Google service that was never announced has been found, used by a handful of search specialists and, within days, marked for removal. On 22 December Barry Schwartz of Search Engine Roundtable reported that an MCP server, the kind of endpoint that lets an AI agent query a service in a standard way, was answering at searchconsole.googleapis.com/mcp. Google had published nothing about it. By 24 December, Roundtable's front page carried a follow-up headline: Google says the Search Console MCP will be taken down.
+
+What the endpoint did is the interesting part. Christian Amling, whose LinkedIn post was quoted by Roundtable, wrote: "Google has its own MCP server for Search Console and tells no one." He said it returned clicks, impressions, click-through rate and position, and that figures for AI Overviews and AI Mode came through a parameter called GENERATIVE_AI. A second user, Birkhoff, called it an undocumented official MCP, free, with a setup of about five minutes using the read-only webmasters.readonly scope.
+
+It was not complete. According to Amling, the server had no URL inspection and no sitemap support, and the AI data was available by day and page but not by search query; a query-level request returned an error. Roundtable's own assessment was that it provided nearly the same information as the existing Search Console API, which Google recently extended with AI click data.
+
+Google's response was swift and, on the facts reported, characteristically cautious. John Mueller said it was "not an official MCP server yet" and that he suspected "it will be taken down again soon", advising people to use the normal API for any permanent integration. He later confirmed the takedown. This desk has not seen a removal date, and the Roundtable page it relies on links to a separate story for the confirmation rather than carrying details itself.
+
+For marketers the lesson is practical rather than dramatic. First, do not build a reporting pipeline on an endpoint its owner has not documented. The same query can be run through the supported API, at the cost of a little more integration work. Second, the speed of discovery measures demand, as search moves to AI surfaces: Keywords Everywhere's panel of US Google Ads volumes, discussed in Issue 222, puts monthly searches for "ai mode" at 7.48 million in October 2026, against 823,000 a year earlier. The panel is a vendor's and reported in rounded ranges, so it shows direction, not size.
+
+Third, Google has not said whether it will offer an official server. Google Analytics already documents its own MCP, according to Roundtable, so the precedent exists. An unannounced endpoint that disappears is not a policy decision; Mueller's "not official yet" leaves a later launch open. Read the episode as a signal of direction, not a commitment.
+
+Sources: Search Engine Roundtable (Barry Schwartz), "Google Search Console MCP Leaked", 22 December 2026, for the endpoint, the quotations from Christian Amling, Birkhoff and John Mueller, the setup steps and the gaps; Roundtable's 24 December headline on the takedown, seen on its front page, for the removal confirmation, which this desk did not read in full. The 7.48 million and 823,000 search-volume figures are from Nica Furs, HackerNoon, 25 November 2026 (Keywords Everywhere), as used in Issue 222 of this title.`,
+  category: "MarTech",
+  author: "H. Terekhin",
+  size: "md",
+  source: "seed",
+}
+
+const i226_mujin: Article = {
+  slug: "mujin-168-million-series-d-extension-70-million-equity-98-million-debt-579-million-total-december-2026",
+  title: "Mujin Raises $168 Million in a Series D Extension, but Only $70 Million of It Is Equity, Lifting Its Total Financing to About $579 Million",
+  teaser: "The Japanese factory-software company announced the extension on 22 December. Debt from Japanese lenders is 58 per cent of the sum; no valuation was stated in the release, though its chief executive has put it above $1 billion.",
+  publishedAt: "2026-12-26T06:45:00.000Z",
+  imageUrl: UNSPLASH("photo-1485827404703-89b55fcc595e", 600),
+  imageAlt: "A robotic arm in an industrial setting — Mujin raised $168 million to expand its factory and warehouse automation software",
+  keywords: ["Mujin", "Series D", "MujinOS", "physical AI", "warehouse automation", "debt financing", "Denso", "Round Report"],
+  url: "/articles/mujin-168-million-series-d-extension-70-million-equity-98-million-debt-579-million-total-december-2026",
+  content: `Mujin, a Tokyo company that sells software to run robots in warehouses and factories, announced on 22 December a $168 million extension of its Series D. The headline overstates the equity. According to The Next Web's report of the announcement, $70 million of the total is equity and $98 million is debt from a group of Japanese lenders. By this desk's arithmetic the equity is 42 per cent of the sum and the debt 58 per cent. The extension brings Mujin's total financing to about $579 million.
+
+The structure matters because the first close of the same round, in December 2025, was also a mixture of equity and debt, totalling $233 million, with NTT Group and the Qatar Investment Authority leading the equity. Together the two closes make $401 million, by this desk's arithmetic. The investors in the extension include Denso, which is also a customer, together with Hulic, Mizuho Capital, Tokyo Century, Sumitomo Mitsui Trust Bank and TGC Square, the overseas investment arm of SK Square.
+
+No valuation appears in the announcement as reported. Chief executive Issei Takino told Bloomberg in June that the round values Mujin at more than $1 billion; that statement predates this extension and was about the round as a whole, so it should not be read as a mark for today's tranche. Takino also said the company plans to go public by 2030, possibly in New York if its valuation tops $3 billion.
+
+On revenue the evidence is thin. Takino said in June that sales had doubled in the last fiscal year and were expected to double again, according to the coverage reviewed, but no absolute figure has been given, so no revenue multiple can be calculated. Customers using its MujinOS software, a layer that connects robots, conveyors and storage through a digital twin of a facility, include Denso, Toyota and Fast Retailing, the owner of Uniqlo, according to Bloomberg. The money will go to MujinOS, to robot applications for tasks that are hard to automate, and to facility-wide automation with partners.
+
+How should a reader weigh it? The case for the company is the customer list and the willingness of banks to lend. A bank that provides $98 million to a robotics software company is judging that its contracts are durable, which is a different signal from a venture investor's appetite for growth. The case for caution is that the equity raised in this extension, $70 million, is small beside the headline, that no profitability figure has been disclosed, and that growth claims rest on the chief executive's own statements.
+
+Sources: The Next Web, "Mujin raises $168M to expand the software that runs factory robots", December 2026, for the amounts, split, investors, valuation remark, IPO intention, customers and use of funds, relaying Mujin's 22 December announcement and Bloomberg's June reporting; the company announcement itself was not read in full. The 42 and 58 per cent shares and the $401 million sum are this desk's arithmetic. Prior-round figures are from the same report.`,
+  category: "Venture",
+  author: "P. Castellan",
+  size: "md",
+  source: "seed",
+}
+
+const i226_deepmind: Article = {
+  slug: "google-deepmind-security-oversight-agent-antigravity-gemini-app-four-times-fewer-attacks-99-per-cent-pass-december-2026",
+  title: "Google DeepMind Puts a Security Oversight Agent Between AI Agents and Their Tools, Claiming Four Times Fewer Successful Attacks Than an AI-Only Monitor",
+  teaser: "DeepMind's 21 December post says nearly 99 per cent of tens of millions of internal actions pass without interruption. The attack-resistance figures are DeepMind's own tests.",
+  publishedAt: "2026-12-26T07:00:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Google DeepMind", "security oversight agent", "prompt injection", "Antigravity", "Gemini app", "agent security", "Frontier Watch"],
+  url: "/articles/google-deepmind-security-oversight-agent-antigravity-gemini-app-four-times-fewer-attacks-99-per-cent-pass-december-2026",
+  content: `Google DeepMind has built an agent whose only job is to veto other agents' actions. In a post of 21 December, "Bringing real-time security oversight to AI agents", authors Pushmeet Kohli and Raluca Ada Popa describe a hybrid design. Most decisions are made in ordinary code, with a language model called in selectively for judgement calls. Every tool call receives a verdict of Allow, Ask or Deny. It also queries Google's Open Source Insights dependency database to block known malicious code.
+
+The numbers are DeepMind's. Against an adversarial agent using an open-source attack framework, the oversight agent let through about four times fewer attacks than a purely AI-based monitor. In Gray Swan AI evaluations of an agent built on Gemini 3.8 Flash, successful prompt injections fell by nearly three times compared with existing safeguards alone. In tests based on a red-teaming paper (arXiv 2611.11861), it cut successful attacks in half. The system already covers "tens of millions of live internal developer actions at Google", and nearly 99 per cent of them pass without interruption, which is the figure that matters for usability: a guard that interrupts one action in five will be switched off.
+
+It is rolling out gradually, first in Google Antigravity's Auto mode, covering command execution and web links, and in code execution in the Gemini app. The post is candid that "no single safeguard stops every attack", and presents the agent as one layer among model safeguards, sandboxing, data-loss policies and access controls. All figures are DeepMind's own, and the post gives no absolute success rate for the baseline monitor.`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "xs",
+  source: "seed",
+}
+
+const i226_discovery: Article = {
+  slug: "mistral-discovery-science-team-mistral-5-flash-nano-imo-42-points-under-1-dollar-cern-asml-december-2026",
+  title: "Mistral Launches a Science Team and Claims Its Flash Model Matched a Perfect IMO Score for Under $1, Against $51 for a Rival; Independent Replication Is Pending",
+  teaser: "Mistral's 22 December announcement says a dozen scientists have worked on it for months. The benchmark claims are the company's own and the chart labels are ambiguous.",
+  publishedAt: "2026-12-26T07:15:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Mistral AI", "Mistral Discovery", "Mistral 5 Flash", "open-weight models", "mathematics benchmarks", "CERN", "ASML", "Frontier Watch"],
+  url: "/articles/mistral-discovery-science-team-mistral-5-flash-nano-imo-42-points-under-1-dollar-cern-asml-december-2026",
+  content: `Mistral AI announced on 22 December a research team called Mistral Discovery, modelled, it says, "in the spirit of Bell Labs". It has about a dozen scientists, had been operating for a few months, and is to grow significantly in the coming year. Its two stated missions are research with scientists inside and outside the company, and using hard scientific problems to shape future open models. Partners include CNRS, INRIA, CERN and ASML; with CERN, Mistral has signed a statement of intent for a model trained on billions of simulated collisions.
+
+The claims that will be quoted are about cost. Mistral says its 5 Flash model, a 422-billion-parameter model it describes as seven times smaller than Kimi K3.1, scored 42 out of 42 on the 2026 International Mathematical Olympiad for under $1, against $51 for Claude Fable 5, which also scored 42. Its smaller 5 Nano cleared the 29-point gold threshold for about $2, and produced four solutions to Erdős problems on a student laptop for under $3. Both models solved 11 of 12 problems on the Putnam competition of 5 December.
+
+Treat all of it as provisional. Tests were run by Mistral in sandboxes without web access or tools, with an independent frontier model as judge and contamination checks, but no outside group has replicated them. The benchmark charts in the post do not pair every value with its label unambiguously, so this desk has not reproduced individual scores.`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "xs",
+  source: "seed",
+}
+
+const i226_mistraldebt: Article = {
+  slug: "mistral-229-million-euro-bank-debt-les-ulis-state-guarantee-114-million-first-strategic-projects-december-2026",
+  title: "Mistral Borrows €229 Million for Compute Near Paris, Half Guaranteed by the French State, After $830 Million of Debt in March",
+  teaser: "Bpifrance, quoted by trade coverage, says the 15 December loan is the first AI-compute financing under the state's strategic-projects guarantee. The loan's term was not disclosed.",
+  publishedAt: "2026-12-26T07:30:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Mistral AI", "Bpifrance", "Les Ulis", "state guarantee", "debt financing", "compute", "data centres", "Compute & Capital"],
+  url: "/articles/mistral-229-million-euro-bank-debt-les-ulis-state-guarantee-114-million-first-strategic-projects-december-2026",
+  content: `Mistral AI announced on 15 December €229 million of bank debt to expand compute capacity at Les Ulis, south of Paris, according to trade coverage including Data Center Dynamics and The Next Web. Bpifrance, the French public investment bank, said the French state guarantees half of it, €114.5 million. Mistral described it as the first AI-compute financing under France's Garantie des Projets Stratégiques, the state scheme for strategic projects.
+
+The loan is the second bank financing for compute this year. In March Mistral raised $830 million, its first debt since its founding in April 2023, to buy 13,800 Nvidia chips for a site near Paris.
+
+The state guarantee is the novelty. By taking half the credit risk, the French state lowers Mistral's cost of borrowing and, in effect, subsidises European compute capacity without buying equity. Whether the loan's terms are favourable cannot be judged, because the sources reviewed give neither the term nor the margin. This desk has not read Bpifrance's statement, and the figures come from secondary coverage. The structure, a sovereign guarantee on private bank debt, is what other governments may copy.`,
+  category: "Venture",
+  author: "P. Castellan",
+  size: "xs",
+  source: "seed",
+}
+
+const i226_lionsbot: Article = {
+  slug: "lionsbot-84-million-series-b2-freudenberg-8000-robots-40-countries-physical-ai-december-2026",
+  title: "LionsBot Raises $84.4 Million, Above Its $50 Million Target, to Take Cleaning Robots Into Humanoids; the Lead Investor and Valuation Are Not Disclosed",
+  teaser: "The Singapore company announced the Series B2 on 18 December. It runs more than 8,000 robots in over 40 countries; revenue was not given.",
+  publishedAt: "2026-12-26T07:45:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["LionsBot", "Freudenberg", "Series B2", "cleaning robots", "humanoids", "Griffin Labs", "physical AI", "Round Report"],
+  url: "/articles/lionsbot-84-million-series-b2-freudenberg-8000-robots-40-countries-physical-ai-december-2026",
+  content: `LionsBot International, a Singapore maker of commercial cleaning robots, raised $84.4 million in a Series B2 announced on 18 December, all of it new capital, according to the company's statement to DealStreetAsia as relayed by The Next Web. Germany's Freudenberg Group is a new investor. Reports differ on whether it led the round, the announcement does not say, and neither the size of its stake nor the valuation was disclosed. One outlet reports that the round exceeded an initial target of about $50 million; this desk has not found the company's own statement of that target.
+
+The company's scale is the useful context. It says it has deployed more than 8,000 robots in over 40 countries, with customers including IKEA, Carrefour, Britain's National Health Service and Frankfurt Airport. The Series B2 is almost four times the $21.4 million Series B1 of April 2025, by this desk's arithmetic. LionsBot did not give revenue; DealStreetAsia reported in September that 2025 revenue rose while losses widened.
+
+The money is for new products, research and engineering, and expansion beyond floor cleaning. Its Griffin Labs subsidiary is developing a toilet-cleaning robot and humanoids running on its Griffin Alpha model. Chief executive Dylan Ng described the strategic aim as "physical AI is where software meets the real world". Freudenberg sells cleaning products to professional cleaners. Without revenue or a valuation, the price paid cannot be assessed.`,
+  category: "Venture",
+  author: "P. Castellan",
+  size: "xs",
+  source: "seed",
+}
+
+const i226_ads: Article = {
+  slug: "google-ads-ai-overviews-ai-mode-help-page-no-opt-out-ai-explainers-12-markets-english-only-december-2026",
+  title: "Google's Help Page on Ads in AI Overviews Confirms Advertisers Cannot Opt Out, Cannot Edit the Gemini-Written Explainers, and Can Buy Placement in Only 12 Markets",
+  teaser: "The page, last reviewed by this desk on 26 December, sets out the rules in plain terms. Paid ads do not influence organic AI responses, Google says, and organic citation does not affect ad eligibility.",
+  publishedAt: "2026-12-26T08:00:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Google Ads", "AI Overviews", "AI Mode", "AI explainers", "ads in AI search", "paid search", "Google Watch"],
+  url: "/articles/google-ads-ai-overviews-ai-mode-help-page-no-opt-out-ai-explainers-12-markets-english-only-december-2026",
+  content: `Google's documentation for "Ads in AI Overviews and AI Mode" is the closest thing to a rulebook for the newest paid placement in search, and its terms are less flexible than the marketing around them. This desk read the English-language help page on 26 December. The page carries no change dates, so this describes its current content.
+
+Three rules stand out. Advertisers cannot opt out of AI Overviews or AI Mode separately from Search, nor target them exclusively; existing Search, Shopping and Performance Max campaigns are eligible automatically. Ads may be introduced by an "AI explainer", short text generated by Google's Gemini models, which advertisers cannot write, edit, approve or opt out of. And reporting is aggregate: performance appears within standard campaign reports and the search terms report, with no separate breakdown described.
+
+The geography is narrow. Ads within AI Overviews and AI Mode are available only in English and only in 12 markets: the United States, Australia, Canada, India, Indonesia (AI Overviews only), Kenya, Malaysia, New Zealand, Nigeria, Pakistan (text ads only), the Philippines and Singapore. Ads above or below AI Overviews run in all 200-plus countries and territories where the feature exists.
+
+One sentence matters to publishers as much as to advertisers: paid ads do not influence organic AI responses, and organic citation does not affect ad eligibility. That separation is Google's assertion; the page offers no data to test it.`,
+  category: "MarTech",
+  author: "H. Terekhin",
+  size: "xs",
+  source: "seed",
+}
+
 
 export const ISSUES: Issue[] = [
+  {
+    number: 226,
+    date: "2026-12-26",
+    label: "Saturday, 26 December 2026",
+    lead: i226_lead,
+    secondary: [i226_gsc, i226_mujin],
+    briefs: [
+      i226_deepmind,
+      i226_discovery,
+      i226_mistraldebt,
+      i226_lionsbot,
+      i226_ads,
+    ],
+  },
   {
     number: 225,
     date: "2026-12-25",
