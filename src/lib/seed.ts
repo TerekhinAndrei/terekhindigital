@@ -7674,7 +7674,224 @@ One sentence matters to publishers as much as to advertisers: paid ads do not in
 }
 
 
+// ─── ISSUE 227 — SUNDAY, 27 DECEMBER 2026 ────────────────────────────────────
+
+const i227_lead: Article = {
+  slug: "openai-gpt-6-2-cyber-82-7-per-cent-exploitbench-plus-daybreak-red-select-customers-december-2026",
+  title: "OpenAI's GPT-6.2 Cyber Reaches Code Execution in 82.7 Per Cent of Chrome Exploit Tests, Against 63.5 Per Cent for Google's Titanium, but Only Select Customers May Use It",
+  teaser: "OpenAI's 21 December post, its own account, says the model can also patch compiled firmware without source code. The benchmark and vulnerability claims are self-reported and heavily redacted.",
+  publishedAt: "2026-12-27T06:00:00.000Z",
+  imageUrl: UNSPLASH("photo-1677442136019-21780ecad995"),
+  imageAlt: "An abstract rendering of a neural network — OpenAI introduced GPT-6.2 Cyber, a model restricted to select security customers",
+  keywords: ["OpenAI", "GPT-6.2 Cyber", "Daybreak", "ExploitBench", "Gemini Titanium", "cybersecurity", "vulnerability research", "Satya Nadella", "Frontier Watch"],
+  url: "/articles/openai-gpt-6-2-cyber-82-7-per-cent-exploitbench-plus-daybreak-red-select-customers-december-2026",
+  content: `The frontier laboratories now compete on how well their models attack software, and on how carefully they ration access to that skill. On 21 December OpenAI introduced GPT-6.2 Cyber, which it calls its "strongest model for finding exploits, patching the associated bugs, and red-teaming the robustness of its own patches". It is not generally available. It goes to select customers of Daybreak Red, one of two tiers in OpenAI's trusted-access programme for security work, and some of those customers reach it through Amazon Bedrock. The post gives no price.
+
+The headline figure comes from ExploitBench Plus, a test of arbitrary code execution against the Chrome browser. OpenAI reports that GPT-6.2 Cyber succeeded in 82.7 per cent of cases. Google's Gemini Titanium, the cyber model Google released on 16 December and covered in Issue 224 of this title, scored 63.5 per cent, and Anthropic's Claude Mythos 5.2 scored 36.5 per cent. By this desk's arithmetic OpenAI's model leads Titanium by 19.2 percentage points and is about 2.3 times as successful as Mythos 5.2. OpenAI adds that it used more than five times fewer output tokens than the Gemini model, which matters because a cheaper attempt can be repeated more often. The benchmark is run by its own authors' choice of rivals and settings; no outside group has reproduced the table.
+
+Two other results speak to robustness. On ExploitGym, a suite that adds standard defences such as address-space randomisation and stack canaries, GPT-6.2 Cyber's success rate fell from 78.3 per cent to 75.4 per cent, a drop of 2.9 points, whereas its predecessor GPT-6 Cyber lost 13.7 points under the same hardening. On RemoteExploitBench, at maximum reasoning effort, GPT-6.2 Cyber completed all of the tasks while the general-purpose GPT-6.3 Astra completed none, because it refused every one. That last pair is the clearest evidence in the post that the access tiers are doing what they are designed to do: the specialist model complies where the general model declines. OpenAI also says each of its models found Windows kernel vulnerabilities carrying more than $1 million in estimated bounties in a test called DeepBinary.
+
+The vulnerability findings are described, not shown. OpenAI lists exploitable chains in a popular operating system and a hardware security device, remote flaws in a router and a popular mobile phone, a root compromise of an enterprise wireless access point reachable from guest Wi-Fi, and a network appliance in which six kernel and userspace flaws chained into remote root without credentials. It says it found an authentication bypass on an internet-facing firewall in about two hours. Details are redacted and the six-flaw case was disclosed privately to the vendor. A router firmware patch written by the model was, the post says, verified on the physical device, where the original exploit then failed. The model can analyse and patch compiled binaries without source code, including firmware, and can build its own emulators.
+
+Named customers supply the endorsements. Thai Duong, chief executive of Calif, called it "by far the best model we've used for long, complex exploit development tasks". Gavin Kliger of Cathedral called it "the most performant cyber model we have ever evaluated". Intel and NETGEAR are quoted as planning to apply the firmware analysis to their products. These are vendors and users with an interest in the product, which is why the benchmark table carries more weight than the testimonials.
+
+The restrictions are as important as the capability. OpenAI says it has added tighter account security, better misuse monitoring and controls that block high-risk activity even for approved users, aimed at three risks: compromised accounts, models used for attack, and capabilities copied into less protected models. It has added safeguards against using its models to break modern and post-quantum cryptography, which it concedes can cause false positives for legitimate mathematics and security research. A larger Daybreak Blue group is invited to test GPT-6 Astra and GPT-6.1 Sol with fewer refusals, and a Daybreak for Cryptography pilot is planned for the new year. Anthropic, for its part, said on the same day that improved classifiers for its Cyber Verification Program's Defense Access tier cut false positives by at least 60 per cent, according to The Hacker News.
+
+The economics of the contest were put bluntly by Satya Nadella, Microsoft's chief executive, in a LinkedIn essay on 20 December. "AI models are finding vulnerabilities everywhere," he wrote, "and things are getting broken faster than they can be fixed." He argued that each advance in capability raises defence spending for everyone, "imposing a permanent tax on the world", and called for security teams to receive the most powerful tools early. OpenAI's tiered release is one answer to that request; it is also a commercial product, so the incentive to describe the tiers generously is plain.
+
+What does it change in practice? First, buyers of security services now have a published, if self-reported, scoreboard on which three laboratories can be ranked, and the gap on this test is wide. Second, the defensive value depends on patching, not discovery: the model's claimed ability to patch binaries and verify the fix is the feature to test, because finding bugs faster only helps if vendors can ship fixes faster. Third, the access model is the policy. Whoever holds a Red account holds an exploit-development capability, and the post's own list of risks, compromised accounts first, is the place a failure would begin.
+
+Sources: OpenAI, "Introducing GPT-6.2 Cyber", 21 December 2026 (openai.com/index/introducing-gpt-6-2-cyber), for all benchmark figures, access tiers, vulnerability descriptions and customer quotations. The 19.2-point gap and the 2.3-fold ratio are this desk's arithmetic. The Hacker News (Ravie Lakshmanan), 22 December 2026, for the Anthropic classifier figure and the Gemini Titanium dating context. CNBC, 21 December 2026, reporting Satya Nadella's LinkedIn essay of 20 December, for the Nadella quotations. The system card was not read.`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "xl",
+  source: "seed",
+}
+
+const i227_chatgpt: Article = {
+  slug: "openai-chatgpt-search-ranking-help-page-relevance-recency-intent-memory-personalization-december-2026",
+  title: "OpenAI Says ChatGPT Search Ranks Pages on Relevance, Recency and Intent, and Personalises Queries With Memory, Location and Connected Apps",
+  teaser: "Search Engine Roundtable flagged the new help page on 24 December. For marketers measuring AI citations, its main message is that one answer is not one ranking.",
+  publishedAt: "2026-12-27T06:30:00.000Z",
+  imageUrl: UNSPLASH("photo-1460925895917-afdab827c52f", 600),
+  imageAlt: "Analytics dashboards on a screen — OpenAI's help page describes how ChatGPT Search ranks and personalises web results",
+  keywords: ["ChatGPT Search", "OpenAI", "ranking", "personalization", "Memory", "generative engine optimization", "AI citations", "GEO Signal"],
+  url: "/articles/openai-chatgpt-search-ranking-help-page-relevance-recency-intent-memory-personalization-december-2026",
+  content: `OpenAI has published the closest thing yet to a ranking policy for ChatGPT Search, and it is short. A help-centre article titled "ChatGPT search recommendation, ranking, and personalization", reported by Barry Schwartz of Search Engine Roundtable on 24 December, says the product turns a user's prompt and conversation context into one or more search queries, then ranks the results on three stated factors. This desk read the page itself on 27 December.
+
+The factors are relevance, how closely a page matches the subject of the search; recency, how current the information is, which OpenAI says matters most for topics such as train delays or election results; and intent, how well a result serves the user's goal, for instance a step-by-step guide for a "how to" question as against an application form for "where to apply". The page adds that ChatGPT search may work with other providers, whose own ranking systems can affect the order of related links in the Sources panel. It does not name those providers, list further signals or give weights.
+
+The more consequential section is on personalisation. When Memory is on, ChatGPT can use remembered information to decide what to search for and how to present the answer. Memory can draw on up to five kinds of material, depending on plan, region and settings: past chats, saved memories, custom instructions, files in a Library or Space, and connected apps. The page's example is that Memory might turn "What should I cook tonight?" into a search for vegetarian recipes. Turning Memory off stops it shaping searches but, the page says, does not delete past chats or stop ranking, and four influences remain: earlier messages in the same chat, custom instructions, connected apps and location, which can come from the prompt, device permissions or an estimate based on the IP address. Only a Temporary Chat set to "Unpersonalized" switches off Memory, custom instructions and plugins for the conversation.
+
+For anyone who tracks brand citations in AI answers, three practical points follow. First, a citation rate measured from one logged-in account, in one place, is a sample from that account's distribution, not a market-wide figure. A defensible measurement uses clean sessions, stated locations and repeated runs, and reports the spread. Second, recency and intent are weights a publisher can address in content design: dated pages and pages that match the form of the question are better placed than undated, generic ones. That is an inference from OpenAI's wording, not a tested result, and the page gives no evidence of how large the effects are. Third, the page says nothing on how ads are separated from organic results or how publishers are treated beyond the Sources panel, although it links to separate articles on shopping, plugins and ads and privacy controls, which this desk did not read.
+
+Note the gap between disclosure and verification. OpenAI describes the factors; nobody outside the company can check them. The sensible stance for a marketing team is to treat the three factors as a hypothesis to test with controlled prompts, and to be sceptical of any vendor that claims a single stable ranking position inside a personalised system.
+
+Sources: OpenAI Help Center, "ChatGPT search recommendation, ranking, and personalization" (help.openai.com/en/articles/20001763), read 27 December 2026, for all descriptions of factors, Memory and residual personalisation; Search Engine Roundtable (Barry Schwartz), "OpenAI On How ChatGPT Search Ranks Web Results With Personalization", 24 December 2026, for the date of discovery, seen as a headline only. The practical recommendations are this desk's analysis.`,
+  category: "MarTech",
+  author: "H. Terekhin",
+  size: "md",
+  source: "seed",
+}
+
+const i227_plaud: Article = {
+  slug: "plaud-73-million-series-a-valuation-above-1-billion-280-million-2025-revenue-560-million-2026-projection-december-2026",
+  title: "Plaud Raises $73 Million at a Valuation Above $1 Billion; Its Chief Executive Projects $560 Million of 2026 Sales, Twice 2025's $280 Million, All Unaudited",
+  teaser: "Inc. reported the Series A on 21 December on the strength of an interview with Nathan Xu. The lead investor is not named, and about two-thirds of revenue is hardware.",
+  publishedAt: "2026-12-27T06:45:00.000Z",
+  imageUrl: UNSPLASH("photo-1485827404703-89b55fcc595e", 600),
+  imageAlt: "A robotic arm in an industrial setting — Plaud, maker of AI recording devices, raised a $73 million Series A",
+  keywords: ["Plaud", "Series A", "AI note-taking", "Nathan Xu", "Granola", "AI hardware", "Vertex Ventures", "Carbide Ventures", "Round Report"],
+  url: "/articles/plaud-73-million-series-a-valuation-above-1-billion-280-million-2025-revenue-560-million-2026-projection-december-2026",
+  content: `Plaud, a San Francisco company that sells pocket recorders which transcribe and summarise meetings, has raised $73 million in a Series A and says it is worth more than $1 billion. The facts come from an interview its chief executive, Nathan Xu, gave to Inc., published on 21 December and summarised the next day by secondary outlets; there is no company press release in the sources this desk reviewed. Investors named are Vertex Ventures and Carbide Ventures. The lead was not named in the interview coverage, although one research site credits Carbide, so that point is unresolved.
+
+The revenue figures are the company's and are unaudited. Plaud's sales were $70 million in 2024 and $280 million in 2025, a fourfold rise, and Xu projects about $560 million for 2026, which has not been booked. By this desk's arithmetic the projected growth is therefore a doubling, half the earlier pace. A valuation of at least $1 billion is at least 3.6 times 2025 revenue and at least 1.8 times the projection. Those multiples are floors, because the valuation is given only as "more than $1 billion", and they are low beside venture-backed software, because roughly two-thirds of revenue is hardware, which carries costs that software does not. The rest comes from subscriptions, including a $100-a-year Pro tier and a $240-a-year Unlimited tier.
+
+The scale of the user base is the other piece of evidence. Plaud reports more than 3 million users, of whom over 8,000 are business customers, mostly small ones, and about 640 employees. It says over 200,000 users have enabled an integration that lets outside AI agents read their recordings and transcripts. That figure fits Xu's stated strategy: "The entire bet is about winning the in-person enterprise agentic workflows." In other words the device is a capture point and the value lies in what agents do with the transcript. Xu says the company plans to go public in 2028. He told The Wall Street Journal in September 2025 that it was already worth more than $1 billion, so the new round confirms the mark rather than raising it, and a Chinese outlet had reported a figure near $2 billion in May, according to secondary coverage this desk could not verify.
+
+The risks are visible in the same article. California makes it a crime to record a confidential conversation without all parties' consent, and requirements differ across states and countries, which complicates use by travelling teams. Corporate security teams may block devices that capture client calls. Competitors are also bundling the function: Granola raised $125 million at a $1.5 billion valuation in March 2026, while Zoom, Microsoft and Google include meeting summaries in products customers already pay for.
+
+How to weigh it? The case for Plaud is a large and fast-growing base and a hardware margin that, if sustained, funds the subscription layer. The case against is slowing growth, a thin disclosure record and legal exposure that falls on users rather than on Plaud. The Series A label, for a company reporting $280 million of annual sales, is a curiosity: it implies the company has raised little outside capital, which is consistent with its crowdfunded origin before the first product shipped in 2023.
+
+Sources: Inc. (Aaron Mok), 21 December 2026, as summarised by Entrepreneur Loop, 22 December 2026, for the round, revenue, user figures, quotation, IPO plan, consent issues and competitors; the Inc. article itself could not be fetched by this desk. Lead-investor and May valuation points come from search listings of Sacra and 36Kr coverage and are unverified. The 3.6 and 1.8 multiples and the doubling are this desk's arithmetic.`,
+  category: "Startups",
+  author: "P. Castellan",
+  size: "md",
+  source: "seed",
+}
+
+const i227_nadella: Article = {
+  slug: "nadella-linkedin-essay-permanent-tax-ai-cyber-defense-costs-three-proposals-december-2026",
+  title: "Nadella Says AI Is Imposing a 'Permanent Tax' on Cyber Defence, and Asks Frontier Laboratories to Price Defensive Tools Near Cost",
+  teaser: "The Microsoft chief executive's 20 December LinkedIn essay, reported by CNBC, makes three proposals. CNBC adds that requests to breach-recovery firms nearly tripled.",
+  publishedAt: "2026-12-27T07:00:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Satya Nadella", "Microsoft", "cybersecurity", "AI policy", "defensive AI", "frontier labs", "AI Policy Desk"],
+  url: "/articles/nadella-linkedin-essay-permanent-tax-ai-cyber-defense-costs-three-proposals-december-2026",
+  content: `Satya Nadella, Microsoft's chief executive, has argued that every advance in AI capability raises what everyone else must spend on defence. In an essay posted on LinkedIn on Sunday 20 December, and reported by CNBC the following day, he compared AI-driven attacks with fires that are cheap to start and costly to put out, and said the effect is "a permanent tax on the world". He also wrote that "right now we are losing time in a multiplicative way".
+
+His diagnosis is that AI models are finding vulnerabilities everywhere and "things are getting broken faster than they can be fixed". Some of the best defensive tools, he warned, are dual-use and can enable attacks as readily as they prevent them. CNBC adds one datum of its own: requests to firms that help companies recover from cyberattacks have nearly tripled as attacks have surged. The article gives no baseline period, so the size of the increase cannot be placed.
+
+Nadella makes three proposals. First, give security teams early access to the most powerful AI tools. Second, price defensive AI near its actual running cost, so that each new model release does not make staying secure more expensive. Third, make systems harder to breach and quicker to defend, including by isolating networks and using AI to respond fast without adding new risks. He also wrote that he wished frontier laboratories "put more of their effort into defensive advances, such as verification by design".
+
+The timing is notable. The first proposal matches the tiered access OpenAI described for GPT-6.2 Cyber the next day (see today's lead); the second has no counterpart in that announcement, which stated no price. CNBC also recalled that Bill Gates, in an interview aired on 11 December, expects AI-powered cyberattacks to occur weekly over the next year, and that Gates and Microsoft's president, Brad Smith, have urged Congress to pass AI safety legislation including powers to block releases that fail standards. Microsoft sells security products, so the call for cost-priced defensive tools is also an argument about the market it competes in.
+
+Sources: CNBC, "Microsoft's Nadella says AI cyberattacks raise defense costs", 21 December 2026, for all quotations and figures, reporting Satya Nadella's LinkedIn post of 20 December; the essay itself was not read.`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "xs",
+  source: "seed",
+}
+
+const i227_aisi: Article = {
+  slug: "openai-says-uk-aisi-zero-energy-range-solved-12-of-12-runs-expected-unsolved-until-end-2027-december-2026",
+  title: "OpenAI Says Its Astra Models Solved a UK AI Security Institute Cyber Range 12 of 12 Times; Institute Had Expected It to Stay Unsolved Until End-2027",
+  teaser: "The claim sits in OpenAI's 21 December GPT-6.2 Cyber post and describes a test run with safeguards disabled. The institute's own statement was not read.",
+  publishedAt: "2026-12-27T07:15:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["UK AI Security Institute", "AISI", "Zero Energy", "OpenAI", "GPT-6.2 Astra", "cyber range", "evaluations", "Frontier Watch"],
+  url: "/articles/openai-says-uk-aisi-zero-energy-range-solved-12-of-12-runs-expected-unsolved-until-end-2027-december-2026",
+  content: `A single paragraph in OpenAI's GPT-6.2 Cyber post may matter more to regulators than the headline benchmark. OpenAI says that on the UK AI Security Institute's "Zero Energy" cyber range, with safeguards disabled, GPT-6.2 Astra solved the range in 12 of 12 runs and GPT-6 Astra in 11 of 11. An older model, GPT-5.6 Sol, solved it in none of 12. The post adds that the institute had expected the range to remain unsolved until the end of 2027.
+
+Taken at face value, the result is a measure of how fast the ceiling is moving: a test designed to stay hard for about two years was cleared by two successive models, and an older model's zero shows how quickly the difference arrived. The numbers are small. Twelve and eleven runs are enough to show consistency, not to estimate a rate with any precision, and a clean sweep says little about how the models would do on a range built to be harder.
+
+Three caveats apply. The figures are OpenAI's report of an evaluation, and this desk did not read a statement from the institute that confirms the numbers or the expectation about 2027. Safeguards were disabled for the test, so it measures the underlying capability, not what a customer can obtain from the product. And the post does not describe the range's tasks, so the claim cannot be compared with other ranges.
+
+The practical point is for policy. Government evaluators draw up ranges to give notice of capabilities before they arrive; a range solved a year ahead of its authors' expectation suggests that planning horizons built on the old pace are too long. OpenAI's own response, as described in the post, is restricted access for its most capable cyber model, not a change in what it trains.
+
+Sources: OpenAI, "Introducing GPT-6.2 Cyber", 21 December 2026, for all figures and the stated institute expectation. The institute's own publication on the range was not read.`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "xs",
+  source: "seed",
+}
+
+const i227_trends: Article = {
+  slug: "us-google-searches-chatgpt-ads-27100-perplexity-823000-keywords-everywhere-december-2026",
+  title: "US Searches for 'ChatGPT Ads' Reached 27,100 a Month in October, 6.2 Times a Year Earlier, While 'Perplexity' Fell 63 Per Cent, Says Keywords Everywhere",
+  teaser: "The vendor's panel of Google Ads volumes, published in November, gives absolute numbers where trending lists give ranks. It is a vendor's data in rounded ranges.",
+  publishedAt: "2026-12-27T07:30:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Google search volume", "ChatGPT ads", "Perplexity", "AI visibility", "Keywords Everywhere", "search trends", "GEO Signal"],
+  url: "/articles/us-google-searches-chatgpt-ads-27100-perplexity-823000-keywords-everywhere-december-2026",
+  content: `This desk could not reach Google's live Trends feed on 27 December, so the trending-term check for this issue rests on a published dataset instead. Keywords Everywhere, a keyword-research vendor, pulled US Google Ads search volumes for 80 terms from November 2024 to October 2026, and its analysis was republished by HackerNoon on 25 November. Three terms in it bear on the stories in this issue.
+
+"chatgpt ads" was searched about 27,100 times a month in October 2026, against 4,400 in October 2025 and 390 in November 2024. That is 6.2 times the level of a year earlier, by the vendor's table. It coincides with OpenAI's moves to sell advertising in ChatGPT and sits beside the finding that Google's own ads in AI Overviews cannot be opted out of (Issue 226). "ai visibility", the vocabulary of brand tracking in AI answers, rose from 390 to 3,600, about 9.2 times.
+
+Perplexity moved the other way. Searches for "perplexity" were 823,000 in October 2026, down from 2.24 million a year earlier, a fall of 63 per cent by this desk's arithmetic, after a peak in October 2025. "chatgpt" itself was flat at about 124 million.
+
+The caveats are the vendor's own. Google Ads reports volume in rounded ranges, so small changes can be noise; many of the terms are navigational, meaning people searching a name in order to open the app; close variants may be grouped; and the table shows only three snapshots, not the months between. The publisher also sells the tool it promotes, and the article contains an internal inconsistency about "ai mode" volumes that this desk could not resolve. Treat the figures as direction, not size.
+
+Sources: Keywords Everywhere analysis, "People Now Google Their AI Tools: What 24 Months of US Search Data Shows", republished by HackerNoon, 25 November 2026, for all volumes; the 6.2-fold, 9.2-fold and 63 per cent figures are from or computed from its table. Data not independently reviewed.`,
+  category: "MarTech",
+  author: "H. Terekhin",
+  size: "xs",
+  source: "seed",
+}
+
+const i227_pickle: Article = {
+  slug: "pickle-73-million-series-a-altos-hongshan-korea-monthly-users-25-fold-1-million-december-2026",
+  title: "Pickle Raises $73 Million Series A for a Personal AI Agent, Saying Korean Monthly Users Grew More Than 25-Fold to Over 1 Million in Under Two Months",
+  teaser: "The round was announced on 22 December with Altos Ventures and HongShan among investors. Valuation and revenue were not disclosed, and reports differ on who led.",
+  publishedAt: "2026-12-27T07:45:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Pickle", "Series A", "AI agents", "South Korea", "Altos Ventures", "HongShan", "Y Combinator", "NFX", "Round Report"],
+  url: "/articles/pickle-73-million-series-a-altos-hongshan-korea-monthly-users-25-fold-1-million-december-2026",
+  content: `Pickle, a start-up founded by South Koreans that builds a personal AI agent which completes tasks online, announced a $73 million Series A on 22 December. Altos Ventures and HongShan are among the investors, together with DSC Investment, Bass Ventures, Krew Capital and Three Body Partners, and the existing backers Y Combinator and NFX. Coverage differs on spellings of some firms and on whether Altos led; one funding tracker names no lead, so this desk treats the lead as unconfirmed.
+
+The traction claim is the substance. Pickle says that after its beta launched in October, its monthly active users in Korea rose more than 25-fold to over one million in under two months. The company has not disclosed revenue, retention, or how it counts an active user, so the figure shows reach rather than business quality, and no revenue multiple can be calculated. Neither the valuation nor the individual cheques were disclosed.
+
+The money is to improve the agent's capabilities, strengthen data security, and extend partnerships with Korean internet platforms, telecom operators and financial institutions. That list shows the strategy: distribution through domestic incumbents, in a market where a local-language agent has an advantage over global products. Whether consumers pay for such an agent, as opposed to using it free, is the open question the round does not answer.
+
+Sources: Dealroom, Letsdatascience and Pulse 2.0 reports of 22 December 2026, as returned by search listings, for the amount, investors, use of funds and user claim; a funding tracker (Presspool, week of 21 December) for the absence of a named lead. The company's own announcement was not read.`,
+  category: "Startups",
+  author: "P. Castellan",
+  size: "xs",
+  source: "seed",
+}
+
+const i227_coreweave: Article = {
+  slug: "coreweave-4-3-billion-investment-grade-loan-59688-gb300-meta-sofr-300-dalton-december-2026",
+  title: "CoreWeave Closes a $4.3 Billion Investment-Grade Loan at SOFR Plus 300 Basis Points for 59,688 Nvidia GPUs Backed by Meta's Contract",
+  teaser: "The 14 December facility, reported on 15 December, is the company's eighth delayed-draw loan. Its weighted average cost of debt fell from 12.2 per cent at the 2025 IPO to 7.9 per cent.",
+  publishedAt: "2026-12-27T08:00:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["CoreWeave", "Meta", "GB300", "delayed-draw term loan", "Dalton Georgia", "GPU financing", "Morgan Stanley", "Compute & Capital"],
+  url: "/articles/coreweave-4-3-billion-investment-grade-loan-59688-gb300-meta-sofr-300-dalton-december-2026",
+  content: `CoreWeave closed a $4.3 billion investment-grade delayed-draw term loan on 14 December to buy GPUs for its Dalton, Georgia data centre, according to Baxtel's report of 15 December, which relays company and rating-agency material. The loan prices at SOFR plus 300 basis points, an implied yield of 7.4 per cent, and matures in December 2032. Morgan Stanley and Mitsubishi UFJ Financial Group were joint lead arrangers. Fitch rates it A-, Moody's Baa1 and Morningstar DBRS A (low).
+
+Proceeds buy 59,688 Nvidia GB300 GPUs, which by this desk's arithmetic is about $72,000 of debt per chip. Repayment is meant to come from customer-contracted cash flows: Meta's compute contract backs the borrowing, which Baxtel puts at about $21 billion through December 2032 for CoreWeave's expanded agreement, per company filings. Fitch, as cited by Atlanta Tech News, describes three batches of roughly 20,000 GPUs that Meta must accept before payments for each begin. Morningstar DBRS notes payments can fall if service drops below availability requirements. The borrower is a subsidiary structured to be separate from a CoreWeave bankruptcy.
+
+The trend is the point. This is CoreWeave's eighth delayed-draw loan and its second non-recourse investment-grade facility; earlier ones were $8.5 billion in March, $3.1 billion in May and $2.6 billion in August. Its weighted average cost of debt was 7.9 per cent at the end of the third quarter, down from 12.2 per cent at its March 2025 flotation. The loan is part of a package above $9.5 billion announced on 7 December that also includes a $3 billion equity offering and an expected customer prepayment of over $1.5 billion. Brannin McBee, co-founder, called the loan "a clear sign of the confidence lenders have in our business". Note the dependence: investment-grade pricing here rests on one customer's contract, not on CoreWeave's own credit.
+
+Sources: Baxtel, "CoreWeave closes $4.3 billion loan for Meta-backed GPUs in Georgia", 15 December 2026, for all figures and the quotation, which relays Data Center Dynamics, Atlanta Tech News, Fitch and Morningstar DBRS; primary filings were not read. The $72,000 per-GPU figure is this desk's arithmetic.`,
+  category: "Venture",
+  author: "P. Castellan",
+  size: "xs",
+  source: "seed",
+}
+
+
 export const ISSUES: Issue[] = [
+  {
+    number: 227,
+    date: "2026-12-27",
+    label: "Sunday, 27 December 2026",
+    lead: i227_lead,
+    secondary: [i227_chatgpt, i227_plaud],
+    briefs: [
+      i227_nadella,
+      i227_aisi,
+      i227_trends,
+      i227_pickle,
+      i227_coreweave,
+    ],
+  },
   {
     number: 226,
     date: "2026-12-26",
