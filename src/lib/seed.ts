@@ -8459,7 +8459,217 @@ The practical question for companies is whether an injunction of the kind sought
   source: "seed",
 }
 
+// ─── ISSUE 231 — THURSDAY, 31 DECEMBER 2026 ──────────────────────────────────
+
+const i231_lead: Article = {
+  slug: "spacex-anthropic-grok-training-dispute-3-1-billion-a-month-compute-130-trillion-tokens-december-2026",
+  title: "Anthropic's Compute Supplier Is Reported to Have Trained a Rival Chatbot on Its Models, With About $3.1 Billion a Month of Capacity Riding on the Relationship",
+  teaser: "The New York Times reported that SpaceX engineers secretly used Claude to train Grok. Elon Musk, replying on X, called the report 'half-truths and outright lies' while confirming a brief cut-off of access. Yahoo Finance's summary of both sides supplies the numbers; the arithmetic is this title's own.",
+  publishedAt: "2026-12-31T06:00:00.000Z",
+  imageUrl: UNSPLASH("photo-1451187580459-43490279c0fa"),
+  imageAlt: "A network of lights across the globe at night — a dispute between SpaceX and Anthropic over model outputs puts a multibillion-dollar compute contract in focus",
+  keywords: ["Anthropic", "SpaceX", "xAI", "Grok", "distillation", "compute contract", "Tesla", "Elon Musk", "Compute & Capital"],
+  url: "/articles/spacex-anthropic-grok-training-dispute-3-1-billion-a-month-compute-130-trillion-tokens-december-2026",
+  content: `One of Anthropic's largest suppliers of computing power is now in a public dispute over whether it trained a competing chatbot on Anthropic's own models. The New York Times reported that employees of SpaceX had secretly used Anthropic's models to train Grok, the chatbot sold by Elon Musk's companies. Mr Musk answered on X on 30 December. Yahoo Finance's Rani Molla summarised both accounts the same day, and her report is the source for every claim below unless another is named. This desk has not read the Times article itself, and Anthropic's own position is not in the summary reviewed.
+
+The Times account, as summarised, runs as follows. After complaints from Anthropic executives last month, SpaceX shut down projects in which hundreds of workers were training Grok on Anthropic's AI. Tesla employees regained access to Claude within days. Some SpaceX engineers did too, but those who had been training Grok were permanently cut off. Anthropic also gained the right to audit SpaceX's use of its models. If accurate, the audit right is the most consequential detail, because it turns a contractual prohibition into something that can be inspected.
+
+Mr Musk's reply confirms part of the story and contests the rest. He wrote that Tesla signed a long-term deal to use Anthropic's AI "last week", and that a data-ownership dispute had led him to cut off access to Claude at Tesla and SpaceX "briefly". On Grok he wrote: "we train with ~130 trillion tokens", adding that "some microscopic number of Anthropic coding examples is irrelevant". He accused the Times of "half-truths and outright lies". According to Yahoo Finance he did not explicitly deny that SpaceX had used Anthropic's models to train Grok, and he described the dispute over "tainted data" as resolved within days and the relationship with Anthropic as "very positive".
+
+The proportion argument deserves a closer look, because it is the only quantitative defence on offer. A corpus of 130 trillion tokens is 1.3 x 10^14. If Anthropic-generated examples made up one part in a million of it, they would amount to about 130 million tokens; at one part in a thousand, about 130 billion. Mr Musk gave no numerator, so the claim cannot be tested from outside. It also answers a question that the contract dispute does not ask. Yahoo Finance notes that distillation, the training of one model on the outputs of another, is widespread in the industry but violates many companies' terms of service. Under such terms the breach is the use, not its share of the dataset.
+
+The money is why the matter extends beyond a quarrel between two chatbot makers. Anthropic's IPO prospectus said it expected to pay SpaceX roughly $3.1 billion a month for computing power once all contracted capacity had been delivered, which it anticipated in December. Annualised, that is about $37.2 billion a year flowing from a model developer to a company whose own model competes with it. SpaceX shares fell by more than 3% at midday on the report. Neither the summary nor this desk can say what share of SpaceX's revenue the contract represents, so the exposure on the supplier's side is unquantified.
+
+Nor is this the first time the question has been raised about the same group of companies. According to Yahoo Finance, The Information reported in June that xAI had used Claude to train its coding agent, using personal accounts and third-party services to get around earlier restrictions. In April, Mr Musk testified in court that xAI had "partly" used distillation on OpenAI's models to train its own. In July he wrote on X that Anthropic was "obviously currently the leader in AI". Taken together, the dates describe a company that has repeatedly relied on rivals' outputs while praising one of them.
+
+For buyers of frontier-model access, the episode sets out three practical points. First, supplier and competitor can be the same entity, and concentration in compute makes the arrangement hard to unwind: a monthly commitment of $3.1 billion cannot be moved in a week. Second, enforcement of terms against a large customer relies on detection, which is why an audit right matters more than the clause it polices. Third, disclosures of this kind give investors an unusual look at how model developers police use of their outputs.
+
+What to watch is narrow. Anthropic has yet to state its own account in the material reviewed, and the terms of the audit right are not public. The hearing that the House Energy and Commerce Committee announced on 29 December for 9 February 2027 lists Dario Amodei of Anthropic and Mr Musk, as chief executive of SpaceX, among five witnesses; the committee has published no agenda. If the dispute surfaces there, it will do so as a question about how frontier developers treat one another's outputs, an area where the United States has little federal law.
+
+Sources: Yahoo Finance, Rani Molla, 30 December 2026 (account of the New York Times report, Mr Musk's posts on X, Anthropic prospectus figure, SpaceX share move, background reports from The Information and court testimony); House Energy and Commerce Committee Democrats, press release of 29 December 2026 (hearing and witness list). Token-share and annualised-payment arithmetic is this title's own.`,
+  category: "Venture",
+  author: "P. Castellan",
+  size: "xl",
+  source: "seed",
+}
+
+const i231_gemini: Article = {
+  slug: "alphabet-8-k-item-1-05-gemini-4-hydrogen-carbon-code-copied-24-25-december-no-mention-of-weights-december-2026",
+  title: "Alphabet Tells the SEC an Attacker Copied Code From Two Gemini 4 Models on 24–25 December, in a Filing Silent on Model Weights",
+  teaser: "The 8-K, signed on 29 December under Item 1.05, names the models and the entry route, an employee-credential flaw in a testing environment. It leaves out the attacker, the cost and the date materiality was determined.",
+  publishedAt: "2026-12-31T06:30:00.000Z",
+  imageUrl: UNSPLASH("photo-1550751827-4bd374c3f58b", 600),
+  imageAlt: "A padlock icon over lines of code — Alphabet reports to the SEC that an attacker copied code from two Gemini 4 models",
+  keywords: ["Alphabet", "Google", "Gemini 4", "8-K", "cybersecurity incident", "SEC", "model weights", "Frontier Watch"],
+  url: "/articles/alphabet-8-k-item-1-05-gemini-4-hydrogen-carbon-code-copied-24-25-december-no-mention-of-weights-december-2026",
+  content: `Alphabet has told the US Securities and Exchange Commission that an outside attacker obtained copies of code from two of its Gemini 4 models over 24 and 25 December. The disclosure is a Form 8-K filed under Item 1.05, the section titled "Material Cybersecurity Incidents", signed on 29 December by Kent Walker as corporate secretary on behalf of Alphabet. It is a primary document, and its brevity is part of the story.
+
+The filing says Google LLC, a subsidiary of Alphabet, experienced an intrusion into a "standalone cloud testing environment hosting Gemini models". The attacker "exploited a vulnerability involving an employee credential". The material taken was "copies of code from versions of two widely available AI models", which the filing identifies as Gemini 4 Hydrogen and Gemini 4 Carbon. Google's security teams blocked the access. Alphabet states that there are "no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data", that it has seen no indication that other models, including unreleased next-generation ones, were reached, and that products and operations "continue to operate normally". Google is working with law enforcement to identify the attacker.
+
+What the filing leaves out is as informative as what it contains. It does not mention model weights, the numerical parameters that constitute a trained model and are what a copier would most want. "Code" could mean inference scaffolding, evaluation harnesses or serving software, each of which carries a different risk, and the filing does not say which. It does not name the attacker, say how the credential was exposed, put a figure on the cost, or state when Alphabet determined that the incident was material. Because the SEC's rule runs the disclosure clock from the materiality determination and not from discovery, the five calendar days between the first event on 24 December and the signature on 29 December cannot be read as a measure of how quickly Alphabet acted. A holiday weekend sits inside that interval.
+
+The setting is also telling: a testing environment reached through a single employee credential. Credential rotation, short-lived tokens and network segmentation exist to prevent that, and the filing does not say whether any applied.
+
+For enterprise buyers the practical question is narrow. A company that builds on Gemini through Google's cloud has been told there was no access to customer or training data. The filing gives no basis to doubt that, nor any independent confirmation of it. Buyers can reasonably ask Google, in writing, whether weights were within the environment, whether the testing environment held any customer-supplied data, and what changed in credential handling. The answers would convert a short disclosure into something a risk committee can use.
+
+Source: Alphabet Inc., Form 8-K, Item 1.05, report date 24 December 2026, signed 29 December 2026 (all quoted text). The five-day interval is this title's own calculation. This desk could not read the Reuters report of 29 December that other outlets cite, and does not rely on it.`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "md",
+  source: "seed",
+}
+
+const i231_citations: Article = {
+  slug: "arxiv-2610-15382-chatgpt-web-citations-four-settings-gpt-5-2-to-5-5-outside-signals-recover-quarter-of-cited-urls-december-2026",
+  title: "A New Study of ChatGPT Web Finds Outside Signals Recover Only About a Quarter of the URLs It Cites, Which Complicates Every Citation-Tracking Dashboard",
+  teaser: "A paper by Yunxuan Jiang and four co-authors, revised on 12 December and slated for WSDM '27, compares four ChatGPT settings. Set against a Semrush study of 3,981 appearances, it shows two separate gaps in AI-visibility measurement.",
+  publishedAt: "2026-12-31T06:45:00.000Z",
+  imageUrl: UNSPLASH("photo-1551288049-bebda4e38f71", 600),
+  imageAlt: "Charts and metrics on a dashboard — a new academic study questions how well outside tools can predict which pages ChatGPT cites",
+  keywords: ["ChatGPT", "citations", "GEO", "generative engine optimization", "arXiv", "WSDM", "Semrush", "AI visibility", "GEO Signal"],
+  url: "/articles/arxiv-2610-15382-chatgpt-web-citations-four-settings-gpt-5-2-to-5-5-outside-signals-recover-quarter-of-cited-urls-december-2026",
+  content: `Tools that track whether a brand is cited by ChatGPT usually work from outside: they sample prompts, record the links that come back and infer the rest. A paper on arXiv suggests the inference is weaker than vendors tend to imply. "Understanding ChatGPT Citations: Evidence from Production Web Search Across Model Generations", by Yunxuan Jiang, Shiqi Zhang, Anqi Xing, Xiangyu Chang and Xiaokui Xiao, was first posted on 11 October 2026 and revised on 12 December. Its metadata says it is to appear in the proceedings of the 20th ACM International Conference on Web Search and Data Mining (WSDM '27), held in Hong Kong from 15 to 19 February 2027.
+
+The authors study how ChatGPT Web rewrites a query, retrieves candidate pages and chooses which to cite. They compare four settings, spanning GPT-5.2 to GPT-5.5 and covering Instant and Thinking modes, and they analyse citations at three levels: the URL, the hostname and the entity. GPT-5.4 Thinking often runs several rounds of retrieval; the Instant settings mostly run one. In all four settings, pages that are retrieved more often, ranked higher or overlap more with the query are more likely to be cited. Video and forum sites are cited less often.
+
+The measurement result is the one that matters to marketers. The paper tests two outside proxies for what ChatGPT cites: Google Search results, and the OpenAI Responses API. The API offers broader candidate coverage, and its citations match ChatGPT Web's more closely than Google's do. Yet the two proxies combined recover only about a quarter of the URLs that ChatGPT Web actually cites. A supervised model trained on external signals reaches an area under the curve (AUC) above 0.74 for GPT-5.3 and GPT-5.5 at all three levels. An AUC of 0.5 is chance and 1.0 is perfect, so 0.74 is useful but far from decisive: it ranks cited pages above uncited ones more often than not, without being able to say which pages will be cited.
+
+This is the first of two measurement gaps. The second appears in a Semrush study published on 9 June, written with the analyst Kevin Indig. It examined 3,981 domain appearances across 115 prompts in 14 countries and four engines: ChatGPT, Google AI Overviews, Gemini and Google AI Mode. It found that 74.9% of appearances carried a citation but only 38.3% named the brand in the answer text, and that 61.7% were "ghost citations", cited without being named. Those shares are consistent: 61.7% cited only, 13.2% cited and named, and 25.1% named only sum to 100%.
+
+Together the studies describe a stack of approximations. Semrush reports mention rates of nearly 100% for short conversational queries and 2–3% for long structured ones, so the prompt set a vendor chooses can move a headline metric by more than any change in a brand's content.
+
+Buyers of AI-visibility software can ask which model setting is sampled, whether a figure is reported as a point or a range, and whether the tool counts citations, mentions or both. Until vendors answer, a movement of a few points in a visibility index is best read as noise. The paper offers no vendor comparison, and neither does this article.
+
+Sources: Jiang, Zhang, Xing, Chang and Xiao, arXiv 2610.15382v2 (abstract and metadata; v1 11 October, v2 12 December 2026); Semrush, "Why 62% of AI citations don't lead to brand mentions", 9 June 2026, with Kevin Indig (sample, shares and quoted rates). The sum check on the Semrush shares is this title's own.`,
+  category: "MarTech",
+  author: "H. Terekhin",
+  size: "md",
+  source: "seed",
+}
+
+const i231_ads: Article = {
+  slug: "openai-chatgpt-ad-policy-1-8-eviction-unpaid-debt-serious-illness-finance-ad-spend-2-to-13-per-cent-december-2026",
+  title: "OpenAI Widens Its ChatGPT Ad Exclusions to General Talk of Eviction, Unpaid Debt and Serious Illness, as Finance's Share of Ad Spend Rose From 2% to 13%",
+  teaser: "PPC Land's 22 December report on version 1.8 of the policy includes Sensor Tower's US spend data and OpenAI's own wording on what a passing reference does not change. OpenAI did not say what prompted the revision.",
+  publishedAt: "2026-12-31T07:00:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["OpenAI", "ChatGPT ads", "ad policy", "Sensor Tower", "AI search advertising", "GEO Signal"],
+  url: "/articles/openai-chatgpt-ad-policy-1-8-eviction-unpaid-debt-serious-illness-finance-ad-spend-2-to-13-per-cent-december-2026",
+  content: `OpenAI revised its ChatGPT advertising policy on 21 December, according to PPC Land. Version 1.8 clarifies that safeguards on sensitive health, legal and financial topics apply when those subjects are discussed in general terms, and not only when a user discloses a personal problem. The excluded topics include serious illness, eviction, deportation, detention, loss of custody, serious hardship, unpaid debt in collections and lost benefits or financial aid. Everyday questions, such as filing a tax return or renewing a visa, can still carry ads. OpenAI's wording is that "a passing reference alone does not necessarily make a placement inappropriate", and it assesses each placement by "the surrounding context". OpenAI did not say what prompted the change or how many placements it removes.
+
+The commercial context explains the care. PPC Land cites Sensor Tower data for the United States showing that financial services rose from 2% of ChatGPT ad spend in April to 13% in August, and health and wellness from 1% to 5%. Sarah Friar, OpenAI's finance chief, has put ads at a $3 billion annualised pace, though PPC Land notes the figure rests on a single day's sales. Health and finance advertisers are approved case by case in the United States, and legal advertisers must be licensed US professionals.
+
+Source: PPC Land, 22 December 2026, quoting OpenAI's ad policy version 1.8 and Sensor Tower (US data); Sarah Friar's figure as reported there.`,
+  category: "MarTech",
+  author: "H. Terekhin",
+  size: "xs",
+  source: "seed",
+}
+
+const i231_hearing: Article = {
+  slug: "house-energy-commerce-february-9-2027-hearing-altman-amodei-pichai-zuckerberg-musk-pallone-december-2026",
+  title: "Five AI Chief Executives Are Called to a House Hearing on 9 February, With the Committee's Incoming Chairman Promising 'Enforceable Guardrails'",
+  teaser: "The announcement is a 29 December press release from the committee's Democrats. It lists Sam Altman, Dario Amodei, Sundar Pichai, Mark Zuckerberg and Elon Musk, and publishes no agenda or hearing time.",
+  publishedAt: "2026-12-31T07:15:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["House Energy and Commerce", "Frank Pallone", "AI regulation", "hearing", "Sam Altman", "Dario Amodei", "AI Policy Desk"],
+  url: "/articles/house-energy-commerce-february-9-2027-hearing-altman-amodei-pichai-zuckerberg-musk-pallone-december-2026",
+  content: `The House Energy and Commerce Committee will hear from five leaders of frontier AI companies on 9 February 2027, according to a press release dated 29 December from the committee's Democrats. The witnesses are Dario Amodei, chief executive of Anthropic; Sundar Pichai, chief executive of Google and Alphabet; Mark Zuckerberg, chief executive of Meta; Sam Altman, chief executive of OpenAI; and Elon Musk, listed as chief executive of SpaceX. The release does not say why Mr Musk appears under SpaceX and not under xAI or X.
+
+Frank Pallone, who is described as the incoming chairman, is quoted as saying: "The American people want Congress to establish rules of the road for AI, and we are ready to deliver strong, enforceable guardrails." He adds that "Congress has a responsibility to establish governing rules for AI, and I'm hopeful these companies will be a productive part of that process."
+
+Three things are not in the release: a hearing title, a start time and an agenda. Nor does it say whether the executives are appearing voluntarily or under subpoena. Until those details are published, the date is the only firm fact. It follows a year in which, as this title reported on 30 December, US AI regulation came mostly from states and courts.
+
+Source: House Energy and Commerce Committee Democrats, press release "Pallone Announces February 9 Hearing with AI CEOs", 29 December 2026 (witness list, titles and quotations).`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "xs",
+  source: "seed",
+}
+
+const i231_chips: Article = {
+  slug: "export-controls-modernization-act-s-6088-house-331-0-china-shipments-capped-50-per-cent-penalties-1-2-million-december-2026",
+  title: "Congress Passes a Chip Export Bill 331–0 in the House, Capping Shipments to China at 50% of US Volumes and Quadrupling Maximum Fines to $1.2 Million",
+  teaser: "PPC Land's 22 December account of the Export Controls Modernization Act (S. 6088) lists a cloud-rental licence and a two-month deadline for Commerce rules. The bill awaited the president's signature at that date.",
+  publishedAt: "2026-12-31T07:30:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Export Controls Modernization Act", "chip export controls", "China", "Congress", "KLA", "AI Policy Desk", "Compute & Capital"],
+  url: "/articles/export-controls-modernization-act-s-6088-house-331-0-china-shipments-capped-50-per-cent-penalties-1-2-million-december-2026",
+  content: `The House of Representatives passed the Export Controls Modernization Act, S. 6088, by 331 votes to none on 21 December, PPC Land reported on 22 December. The Senate had approved a version by unanimous consent a day earlier. At the time of that report the bill awaited President Donald Trump's signature; this desk has not confirmed whether it has since been signed.
+
+According to PPC Land's summary, the bill bars sales of "restricted" chips to buyers in China and requires individual licences for lower-tier chips. It requires a US licence before China can rent AI chips, so that cloud access above a compute threshold is covered as well as hardware. Shipments to China and Macau are capped at 50% of the quantity shipped for US use. Civil penalties rise from $300,000 to $1.2 million per violation, a fourfold increase. Kill switches and geofencing are excluded. Commerce rules are due within two months, which would be about late February if the bill became law on 21 December.
+
+The market reacted at once: KLA shares fell 5.2% after the vote, according to the same report. The cap is the number to watch, because it ties China's access to US-bound volumes. Details of the thresholds sit in the text of the bill, which this desk has not reviewed.
+
+Source: PPC Land, 22 December 2026, summarising S. 6088 and the votes of 20–21 December. The fourfold ratio and the late-February date are this title's own calculations.`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "xs",
+  source: "seed",
+}
+
+const i231_robbyant: Article = {
+  slug: "robbyant-ant-group-embodied-ai-840-million-series-a-more-than-20-investors-valuation-undisclosed-december-2026",
+  title: "Ant Group's Robotics Unit Robbyant Raises $840 Million in a Series A From More Than 20 Investors, With No Valuation Disclosed",
+  teaser: "Business Review Live, reporting on 29 December from the company's LinkedIn announcement, names no investors. The round is large for a company founded in December 2024.",
+  publishedAt: "2026-12-31T07:45:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Robbyant", "Ant Group", "embodied AI", "Series A", "robotics", "LingBot", "Round Report"],
+  url: "/articles/robbyant-ant-group-embodied-ai-840-million-series-a-more-than-20-investors-valuation-undisclosed-december-2026",
+  content: `Robbyant, a Chinese embodied-AI company that operates under the fintech group Ant Group, has raised $840 million in a Series A round, Business Review Live reported on 29 December. The company, founded in December 2024, announced the round on LinkedIn. It said more than 20 strategic and financial investors took part; the report names none of them, and no valuation was given.
+
+Robbyant says the money will go mainly to developing what it calls embodied-native foundation models and to speeding their commercial deployment. Its LingBot model family covers vision, depth perception, tactile sensing, video generation and robot action. The company is also developing integrated robotics solutions and hardware for services, logistics, retail and industrial work.
+
+Two points qualify the headline. The first is size: $840 million is nearly 17 times the $50 million floor that this title applies to funding rounds, and it is a Series A, which usually denotes a company's first institutional round of scale. The second is the thinness of the disclosure, since the report rests on a single LinkedIn post, with no revenue, headcount, lead investor or valuation. That prevents any calculation of a revenue multiple, which is the check this title applies to rounds of this kind. Readers should treat the figure as the company's own claim until a filing or a named investor confirms it.
+
+Source: Business Review Live, 29 December 2026, paraphrasing Robbyant's LinkedIn announcement. The ratio to $50 million is this title's own.`,
+  category: "Startups",
+  author: "P. Castellan",
+  size: "xs",
+  source: "seed",
+}
+
+const i231_trend: Article = {
+  slug: "google-trends-artificial-intelligence-rank-2-us-26-december-index-100-three-hourly-checks-december-2026",
+  title: "'Artificial Intelligence' Reached No. 2 on Google's US Trending List on 26 December, but Held the Spot for Only Hours, a Tracker Shows",
+  teaser: "Trendoday's log shows the term at No. 3, No. 2 and No. 7 across three hourly checks, each with a Trends value of 100. The site is a third-party tracker, and the cause of the spike is not stated.",
+  publishedAt: "2026-12-31T08:00:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Google Trends", "artificial intelligence", "trending searches", "search interest", "Trendoday", "GEO Signal"],
+  url: "/articles/google-trends-artificial-intelligence-rank-2-us-26-december-index-100-three-hourly-checks-december-2026",
+  content: `This desk's Google Trends check for the issue uses a third-party log, because it could not read Google's live trending page. Trendoday, a tracker, records that "artificial intelligence" appeared on Google's US trending list on 26 December. Its three hourly checks, at 08:43, 09:43 and 10:43 UTC, place the term at No. 3, No. 2 and No. 7. The Google Trends value was 100, the maximum on the index, at all three checks. The 10:43 check was the term's last recorded appearance, so it was on the list for about two hours of the tracker's log, and the site gives it a seven-day list score of 94.
+
+Three cautions apply. Trendoday is not Google, and its rank history depends on when it polls. A value of 100 is relative to the term's own peak within the sampled window, and says nothing about absolute volume. The tracker also lists no related or rising queries for the term and does not say what caused the spike, so this desk draws no conclusion about the cause.
+
+The lesson for GEO is modest: a single day's rank for a generic head term says little, and the longer-term figures in Google's Year in Search review remain a better guide to behaviour.
+
+Source: Trendoday, Google Trends (US) log for "artificial intelligence", 26 December 2026 (ranks, checks and scores); Google, Year in Search 2026, as reported in this title's issue of 30 December.`,
+  category: "MarTech",
+  author: "H. Terekhin",
+  size: "xs",
+  source: "seed",
+}
+
 export const ISSUES: Issue[] = [
+  {
+    number: 231,
+    date: "2026-12-31",
+    label: "Thursday, 31 December 2026",
+    lead: i231_lead,
+    secondary: [i231_gemini, i231_citations],
+    briefs: [
+      i231_ads,
+      i231_hearing,
+      i231_chips,
+      i231_robbyant,
+      i231_trend,
+    ],
+  },
   {
     number: 230,
     date: "2026-12-30",
