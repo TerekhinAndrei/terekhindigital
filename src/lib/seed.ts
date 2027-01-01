@@ -8655,7 +8655,221 @@ Source: Trendoday, Google Trends (US) log for "artificial intelligence", 26 Dece
   source: "seed",
 }
 
+// ─── ISSUE 232 — FRIDAY, 1 JANUARY 2027 ──────────────────────────────────────
+
+const i232_lead: Article = {
+  slug: "anthropic-claude-mythos-amd-mi355x-three-days-versus-six-to-twelve-months-prefill-only-26-billion-seven-buyers-january-2027",
+  title: "Anthropic Says an AI Model Did in Three Days the Chip Bring-Up That Once Took Six to Twelve Months, a Claim That Covers Prefill Only and Rests on Its Own Estimate",
+  teaser: "Tom's Hardware, reading Anthropic's IPO roadshow video and prospectus, reports the three-day figure for AMD's MI355X; coverage dated 29 December carried it again. The arithmetic is this title's own, and the caveats are Tom's Hardware's.",
+  publishedAt: "2027-01-01T06:00:00.000Z",
+  imageUrl: UNSPLASH("photo-1518770660439-4636190af475"),
+  imageAlt: "A computer chip on a circuit board — Anthropic says its Claude Mythos Preview model brought up its software on AMD GPUs in about three days",
+  keywords: ["Anthropic", "AMD", "MI355X", "Claude Mythos Preview", "CUDA", "ROCm", "Nvidia", "compute", "IPO", "Compute & Capital"],
+  url: "/articles/anthropic-claude-mythos-amd-mi355x-three-days-versus-six-to-twelve-months-prefill-only-26-billion-seven-buyers-january-2027",
+  content: `The most valuable number in Anthropic's account of its chip strategy is three days. Anthropic told investors that its Claude Mythos Preview model did the software work needed to run one of its models on AMD's MI355X graphics processors in about three days, with, in the company's words, "basically no human intervention". The same work, Anthropic says, would previously have taken six to twelve months. The claim was first reported by Shane Downing of Tom's Hardware on 16 November, drawing on an IPO roadshow video dated 10 November and the company's amended prospectus. It resurfaced in coverage dated 29 December. Tom's Hardware is the source for every claim below unless another is named; this desk has not read the prospectus itself.
+
+The scope is narrower than the headline. According to Tom's Hardware, the three days cover bringing up prompt processing, known as prefill, for a single Anthropic model on MI355X chips "at a useful level of performance". Anthropic has not said whether decode, the step that generates the reply token by token, was included. Its chart shows two lines at "about 100%" without saying 100% of what. It published no speed comparison with Nvidia hardware. The prospectus carries no number at all, only the sentence: "We can onboard new chip platforms in a fraction of the time it once took." The six-to-twelve-month comparator is labelled in the roadshow material as an estimate based on "historical experience". Tom Brown, Anthropic's co-founder and chief compute officer, said the original effort meant "dozens of engineers".
+
+Even so, the ratio is striking. Six months is about 182 days and twelve months about 365, so three days implies a speed-up of roughly 60 to 120 times. That range is this title's calculation, and it inherits every weakness of the estimate it divides. It compares an exploratory, measured-in-days bring-up of one stage of inference with an engineering programme that presumably included tuning and production hardening. A fair comparison would hold the finish line constant, and the roadshow material does not.
+
+The number matters because software, not silicon, has long kept buyers on Nvidia. CUDA, Nvidia's programming platform, is nearly two decades old. AMD's equivalent is ROCm, with HIP as its programming layer and HIPify as its conversion tool. Porting code between them has been slow, manual work, and an agent that writes most of the kernels, the small programs that run on the chip, would lower the price of leaving. AMD has been making this case for some time. Tom's Hardware quotes Anush Elangovan, AMD's vice-president of AI software, telling EE Times on 1 April that "Claude is better than HIPify because it has web search built in". It also quotes Andrew Dieckman, a corporate vice-president at AMD, who said on 23 July: "I have almost zero conversations with our customers about CUDA at this point in time."
+
+AMD's own earlier research supplies a baseline. On 1 August 2025 its GEAK agent produced correct versions of 19 of 30 expert-written kernels, 63%, at an average of 0.92 times the experts' speed. Anthropic's claim implies a considerable improvement over that baseline, but with no published benchmark the improvement cannot be measured.
+
+The commercial setting explains why Anthropic would want to say it. The company runs models on Nvidia GPUs, AMD GPUs, Google TPUs and AWS Trainium, and manages them, according to the prospectus as quoted by Tom's Hardware, as "one fungible pool of compute". It has an agreement for up to two gigawatts of AMD's Instinct MI450 chips, with the first Helios racks expected in the first half of 2027. Nvidia and AMD are among seven companies buying $26.0 billion of Anthropic stock at the IPO price; the report does not give either firm's share, but the average across seven buyers is about $3.7 billion. A supplier that is also an investor has a stake in the claim being believed, a point that applies equally to AMD's enthusiasm and to Anthropic's.
+
+Nvidia's reply is on record. Jensen Huang told the podcaster Dwarkesh Patel on 15 April that "nobody knows our architecture better than we do", and called Anthropic "a unique instance, not a trend". That is a testable proposition. If Anthropic's result is reproducible, other model developers with large engineering teams should be able to match it, and the evidence would appear as AMD capacity announcements from buyers that have so far been loyal to CUDA.
+
+Tom's Hardware's own conclusion is measured: the CUDA moat is "narrowing, but is not gone". The reason given is that agentic coding still needs real GPUs on which to test code, and AMD has faced a constant shortage of them for this work. A cheaper port does not remove the cost of validation.
+
+What to watch is therefore specific. A published benchmark that states decode as well as prefill would turn the claim into a measurement. So would a second developer reporting a comparable bring-up time on non-Nvidia hardware. Until then, buyers of compute should read three days as what it is, a company's own estimate of one stage of one port, offered to investors at the moment of sale.
+
+Sources: Tom's Hardware, Shane Downing, 16 November 2026 (all quotations, the three-day and six-to-twelve-month figures, the $26.0 billion, the two-gigawatt agreement and the GEAK results). Coverage dated 29 December on Plataforma Media carried the claim again; this desk has not relied on it. The 60-to-120-times range, the 63% share and the $3.7 billion average are this title's own calculations.`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "xl",
+  source: "seed",
+}
+
+const i232_delhi: Article = {
+  slug: "delhi-high-court-snv-aviation-v-abs-tour-and-travels-ai-drafted-judgment-set-aside-1-08-crore-640-seats-judge-in-the-loop-january-2027",
+  title: "Delhi High Court Sets Aside a ₹1.08 Crore Decree Because the Trial Court's Judgment Appeared to Be Written by AI, and Makes 'Judge-in-the-Loop' Mandatory",
+  teaser: "Bar & Bench reported the ruling on 29 December. The ground was one Supreme Court case cited for contradictory propositions; the bench still said judges may use AI for drafting if they verify every line.",
+  publishedAt: "2027-01-01T06:30:00.000Z",
+  imageUrl: UNSPLASH("photo-1589829545856-d10d557cf95f", 600),
+  imageAlt: "A gavel resting on a desk — the Delhi High Court has set aside a commercial court judgment it found was drafted with AI and without proper application of mind",
+  keywords: ["Delhi High Court", "AI in courts", "Judge-in-the-Loop", "Akasa Air", "SNV Aviation", "hallucinated citations", "judiciary", "AI Policy Desk"],
+  url: "/articles/delhi-high-court-snv-aviation-v-abs-tour-and-travels-ai-drafted-judgment-set-aside-1-08-crore-640-seats-judge-in-the-loop-january-2027",
+  content: `The Delhi High Court has overturned a commercial court's award of ₹1.08 crore against SNV Aviation, the operator of Akasa Air, on the sole ground that the judgment appears to have been written with AI and without proper application of mind. Bar & Bench reported the decision in SNV Aviation Pvt Ltd v ABS Tour and Travels on 29 December. The bench of Justices Prathiba M Singh and Dinesh Bhatt sent the suit to another commercial court to be decided afresh from the stage of final arguments, with no further evidence allowed. It did not decide which party breached the contract. The report does not give the date of the High Court's judgment, and this desk could not confirm it.
+
+The underlying dispute is small. ABS Tour and Travels booked 640 Akasa Air seats on Delhi–Goa flights for the 2023–24 Christmas and New Year season in April 2023. The tickets totalled ₹19.30 lakh and the agency paid ₹4.82 lakh, about 25%, in advance. It said the airline cancelled without notice and resold the seats at a profit, and claimed ₹1.08 crore in lost profit, calculated as 640 seats at about ₹17,000 each. The Saket commercial court awarded the full sum. By this title's arithmetic, the booked fare averaged about ₹3,000 a seat, so the claim assumed a resale value roughly 5.6 times the price the agency had contracted to pay. That gap, which the High Court did not examine, is the sort of point a close reading of the award would be expected to address.
+
+The High Court's finding turned on the text of the judgment. The same Supreme Court decision, AT Brij Paul Singh, was cited in one place for the recovery of profits that flow naturally from a breach and in another for compensation limited to proven loss and not conjecture. The bench said the repetition and the differing paraphrases "clearly leads to the conclusion that AI has been adopted", without proper application of mind. Counsel for the agency conceded that some propositions attributed to precedents did not exist, though he argued that the court had given sufficient reasons for the damages.
+
+The guidance is more useful than the outcome. The bench did not ban AI. It said judges may use it for preliminary research and for drafting judgments, but that responsibility for adjudication lies "solely" with the judge. Drawing on the Supreme Court's draft AI regulations and the human-in-the-loop principle, it called "Judge-in-the-Loop" mandatory, and said judicial authorities "cannot abdicate the responsibility of verifying their judgments or orders, to the smallest detail". It suggested that AI could speed up simple, settled categories such as traffic challans and Negotiable Instruments Act cases, and that judges should be trained for this. Pleadings and case documents, it said, should not be uploaded to publicly available AI platforms. A copy of the judgment is to go to judicial officers in all Delhi district courts.
+
+For companies that use AI in regulated or quasi-judicial workflows, the lesson is the verification duty and not the tool. An output that cites authority must be checked against the authority, and the check must be recorded. The court's test was observable from the text alone: no forensic proof of AI use was needed, only inconsistency of the kind a reviewer should have caught.
+
+Source: Bar & Bench, 29 December 2026, reporting SNV Aviation Pvt Ltd v ABS Tour and Travels, Delhi High Court (facts, quotations and directions). The advance share, the average fare and the 5.6 ratio are this title's own calculations; the judgment itself was not reviewed.`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "md",
+  source: "seed",
+}
+
+const i232_mueller: Article = {
+  slug: "google-search-central-year-end-recap-ai-reports-query-groups-100-impressions-five-bands-60-per-cent-no-source-january-2027",
+  title: "Google's Own Search Advocate Says Over 60% of Traffic to Some of His Sites Arrived With No Source, as Its AI Reports Hide Queries Behind Groups and Five-Band Shares",
+  teaser: "PPC Land's account of John Mueller's 22 December recap sets out what Search Console's AI reports show and withhold. The video itself was not reviewed; the design limits are reported by PPC Land, the reach figures by Google.",
+  publishedAt: "2027-01-01T06:45:00.000Z",
+  imageUrl: UNSPLASH("photo-1551288049-bebda4e38f71", 600),
+  imageAlt: "Analytics charts on a screen — Google's Search Console AI reports group queries and give impression share in five bands",
+  keywords: ["Google Search Console", "AI Overviews", "AI Mode", "John Mueller", "query groups", "impression share", "attribution", "dark traffic", "Attribution Desk"],
+  url: "/articles/google-search-central-year-end-recap-ai-reports-query-groups-100-impressions-five-bands-60-per-cent-no-source-january-2027",
+  content: `Publishers trying to measure Google's AI features have a year-end description of what they can and cannot see. John Mueller of Google's Search Relations team published a six-minute recap on the Search Central YouTube channel on 22 December, and PPC Land summarised it. This desk has read that summary and not watched the video, so the design details below are PPC Land's account; the user figures come from Google's own blog.
+
+The scale explains the demand for data. Google says AI Overviews has more than 2.5 billion monthly users and that AI Mode has passed one billion, in a post by Mrinalini Loew, general manager of Search Ecosystem, published on 3 June and updated on 31 August. The same post describes a Search Console control, then in testing, that would let a site opt out of generative AI features; Google says sites that opt out "will not receive traffic or impressions" from them, and that the control would not be a ranking signal elsewhere.
+
+Against that scale, the reporting is coarse. Since 1 December the generative AI reports in Search Console show clicks and click-through rate as well as impressions. They do not show individual queries. Mueller is quoted as saying: "AI searches tend to be longer and more unique, so we can't show them all individually." Instead, similar searches are bundled into groups, and each group carries an impression share in one of five bands of 20 percentage points. Only groups with more than 100 impressions qualify, and the rollout is gradual. The five bands cover the full 0–100% range, so a site can tell that a group of queries is responsible for something like 40–60% of its impressions, but no finer.
+
+The API is narrower still. AI data reached it on 9 December, with figures going back to 18 May 2026, and it excludes individual searches, average position and any split between AI Overviews and AI Mode. PPC Land notes that the documentation combines the two products, so a publisher cannot tell from Google's data which of them sent a click.
+
+The most striking figure is not about Google's tools. Mueller said that on 18 December more than 60% of traffic on some of his own sites arrived with no source. That is a single day on a few sites, stated informally, and it cannot be projected onto other publishers. It nevertheless matches what attribution teams report: visits that analytics platforms cannot assign to a channel, some of them presumably from AI assistants that strip referrers. If the figure is even roughly representative, any report that divides clicks by known sources understates total AI-driven traffic by an unknown margin.
+
+Practitioners can draw three conclusions. First, AI visibility reporting from Google should be treated as a set of ranges, not a series: a shift between two bands is at most a 20-point move. Second, because AI Overviews and AI Mode are not separated, no test of one can be read from the data. Third, a measurement plan should include a count of no-source sessions alongside the Search Console groups, since that residual may be larger than some channels being optimised.
+
+Sources: PPC Land, "Google ends 2026 with more AI search data, the queries stay hidden" (account of Mueller's recap of 22 December 2026, including the quotation and the 60% remark); Google, "New opportunities, control and insights for website owners", Mrinalini Loew, 3 June 2026, updated 31 August (user figures and opt-out control). The band arithmetic is this title's own.`,
+  category: "MarTech",
+  author: "H. Terekhin",
+  size: "md",
+  source: "seed",
+}
+
+const i232_prompts: Article = {
+  slug: "conservation-law-foundation-v-shell-expert-ai-prompts-discoverable-gpt-4o-azure-magistrate-farrish-may-2026-january-2027",
+  title: "A US Court Has Held That an Expert Witness's AI Prompts Are Discoverable, a Ruling Reported as Affirmed by the District Judge on 20 November",
+  teaser: "The dispute, Conservation Law Foundation v. Shell Oil, turns on how an expert used GPT-4o on Shell's documents. Law-firm briefings describe the May order; this desk could not open the November opinion.",
+  publishedAt: "2027-01-01T07:00:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Conservation Law Foundation", "Shell", "expert witness", "AI prompts", "discovery", "GPT-4o", "Rule 26", "AI Policy Desk"],
+  url: "/articles/conservation-law-foundation-v-shell-expert-ai-prompts-discoverable-gpt-4o-azure-magistrate-farrish-may-2026-january-2027",
+  content: `A federal court in Connecticut has ruled that the prompts a testifying expert used with a generative-AI tool are open to discovery, according to law-firm briefings from DLA Piper, Arnold & Porter and others. On 18 May 2026, Magistrate Judge Thomas O. Farrish ordered the plaintiff in Conservation Law Foundation v. Shell Oil Co. to produce the prompts that its expert, Dr Naomi Oreskes, used in preparing her report. She had used OpenAI's GPT-4o, reached through a private Microsoft Azure server, to filter Shell's produced documents down to a relevant subset. The court reasoned that an expert's methodology is "fair ground for discovery" and that the AI-assisted filtering was part of it.
+
+The order was stayed on 3 June while the plaintiff objected. O'Melveny's briefing reports that on 20 November the district judge, Vernon D. Oliver, affirmed it, describing the order as the first of its kind; the case is captioned there as Conservation Law Foundation v. Equilon. The sources reviewed do not fully reconcile the stay with the later ruling, and this desk could not open the opinion or the docket (No. 3:21-cv-00933), so the procedural history should be checked before it is relied on.
+
+The practical point is clear whatever the docket shows. Litigants who use AI to screen documents, draft reports or test arguments should assume that the prompts may have to be handed to the other side. Teams can log prompts, limit tools to approved environments and agree in advance, in stipulations, whether AI materials fall within protected expert notes.
+
+Sources: DLA Piper, "AI prompts may be discoverable" (December 2026); Arnold & Porter, "Court rules expert's AI prompts are fair game under Rule 26" (May 2026); O'Melveny, alert on the affirmance (headline only; the page could not be opened). Dates and names are as those briefings report them.`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "xs",
+  source: "seed",
+}
+
+const i232_plainid: Article = {
+  slug: "entrust-acquire-plainid-estimated-250-million-ai-agent-authorization-about-100-employees-december-2026",
+  title: "Entrust Is to Acquire PlainID, a Maker of Access Controls for AI Agents, at a Price Calcalist Estimates at About $250 Million",
+  teaser: "Calcalist reported the deal on 29 December and supplied the estimate; neither company disclosed terms. The price sits below this title's $500 million threshold for M&A, and the agent-security angle is why it runs.",
+  publishedAt: "2027-01-01T07:15:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Entrust", "PlainID", "AI agents", "authorization", "acquisition", "identity security", "Round Report"],
+  url: "/articles/entrust-acquire-plainid-estimated-250-million-ai-agent-authorization-about-100-employees-december-2026",
+  content: `Entrust, a company focused on identity-centric security, has agreed to acquire PlainID, an Israeli maker of authorization software that decides in real time what users and AI agents may access, Calcalist's Meir Orbach reported on 29 December. The price was not disclosed; Calcalist estimates about $250 million. About 100 PlainID employees, in Israel, the United States and the United Kingdom, will join Entrust to lead a new business unit for securing autonomous agents.
+
+PlainID was founded in 2014 by Oren Ohayon Harel and Gal Helemski. It has raised about $100 million, its largest round being $75 million in December 2021 led by Insight Partners; Viola Ventures and SAP are among its backers. If the estimate is right, the exit is about 2.5 times the capital raised, a modest multiple for a company whose product sits at the centre of a fashionable problem. That is this title's arithmetic on an estimated price and should be treated as an interval, roughly 2 to 3 times.
+
+Tony Ball, Entrust's chief executive, is quoted: "Authorization is what determines, at any given moment, what each agent is permitted to do." The deal is small by the standards of this title, which covers acquisitions above $500 million, but it shows where incumbents expect agent security to be decided: in policy engines that sit between an agent and the systems it touches, and not in the model.
+
+Source: Calcalist (CTech), Meir Orbach, 29 December 2026 (all facts and quotations; the price is Calcalist's estimate). The multiple is this title's own calculation.`,
+  category: "Venture",
+  author: "P. Castellan",
+  size: "xs",
+  source: "seed",
+}
+
+const i232_1x: Article = {
+  slug: "1x-neo-humanoid-first-deliveries-bay-area-friends-family-20000-or-499-a-month-forty-months-teleoperation-dropped-december-2026",
+  title: "1X Begins Delivering Its NEO Home Robot to Friends and Family in the Bay Area, at $20,000 or $499 a Month, and Says It Has Dropped Teleoperation",
+  teaser: "Secondary reports of a 29 December update letter from the chief executive, Bernt Børnich, give no unit count. The price is from a company release in April; the subscription works out to 40 months.",
+  publishedAt: "2027-01-01T07:30:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["1X", "NEO", "humanoid robot", "home robot", "embodied AI", "teleoperation", "Bernt Børnich", "Round Report"],
+  url: "/articles/1x-neo-humanoid-first-deliveries-bay-area-friends-family-20000-or-499-a-month-forty-months-teleoperation-dropped-december-2026",
+  content: `1X has started delivering NEO, its humanoid home robot, to pre-order holders who are friends and family of the company in the San Francisco Bay Area, according to secondary reports of a 29 December update from its chief executive, Bernt Børnich. The company did not say how many units have shipped. AlphaSignal reports that the robot's world model now runs fully onboard and that remote teleoperation, which 1X had earlier said would be needed at first, has been cut from the roadmap; the update does not say how a stuck robot would be recovered. This desk has not seen the letter itself.
+
+Pricing is from a 1X release of 30 April: $20,000 for early access, or $499 a month. Over 40 months the subscription equals the purchase price ($20,000 divided by $499 is about 40.1), which gives a rough guide to the return 1X expects from a robot in service. Reports say deposits stay fully refundable until a unit is ready, that developer units follow in 2027, and that Los Angeles follows the Bay Area; no date is set for general customers.
+
+The claim to watch is autonomy. A home robot with no human fallback must handle failure itself, and a first group of friends and family is a forgiving test. Independent reports from early owners would be a better guide than the company's letter.
+
+Sources: AlphaSignal and Digg summaries of the 29 December update (delivery, onboard model, teleoperation, refunds, timeline); 1X release via GlobeNewswire, 30 April 2026 (price and subscription). The 40-month figure is this title's own calculation.`,
+  category: "Startups",
+  author: "P. Castellan",
+  size: "xs",
+  source: "seed",
+}
+
+const i232_trend: Article = {
+  slug: "keywords-everywhere-us-search-volume-claude-550000-to-9-14-million-chatgpt-124-million-perplexity-down-63-per-cent-january-2027",
+  title: "US Searches for 'Claude' Rose From 550,000 to 9.14 Million a Month in 23 Months, While 'Perplexity' Fell 63% From Its Peak, a Keyword-Tool Analysis Finds",
+  teaser: "The Google Ads volumes, analysed by the authors of Keywords Everywhere and published on HackerNoon on 25 November, are navigational searches, and their authors sell the tool. Google's live Trends page could not be read for 1 January.",
+  publishedAt: "2027-01-01T07:45:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Google Trends", "search volume", "Claude", "ChatGPT", "Gemini", "Perplexity", "Keywords Everywhere", "GEO Signal"],
+  url: "/articles/keywords-everywhere-us-search-volume-claude-550000-to-9-14-million-chatgpt-124-million-perplexity-down-63-per-cent-january-2027",
+  content: `This desk's Google Trends check for the issue could not read Google's live Trending Now page, which returned no list on 1 January. It uses instead a keyword-volume study of the search terms people type to reach AI tools. Nica Furs, writing with the authors of the keyword tool Keywords Everywhere, published it on HackerNoon on 25 November. It uses Google Ads volumes for 80 US keywords from November 2024 to October 2026.
+
+The figures are monthly US searches. "Claude" rose from 550,000 in November 2024 to 1.22 million in October 2025 and 9.14 million in October 2026, about 16.6 times over the period and 7.5 times in the last year. "Gemini" went from 2.24 million to 13.6 million to 30.4 million. "ChatGPT" stood at 124 million in both Octobers, against 45.5 million in November 2024. "Grok" was flat at 2.24 million over the last year. "Perplexity" fell from 2.24 million to 823,000, a drop of about 63%.
+
+Four cautions apply, most of them the authors' own. The terms are largely navigational, brand names typed to reach a site, so they measure demand for the brand and not interest in its content. Google Ads reports volumes in rounded ranges, so small changes may be noise. Only three data points per term are published. The authors sell the tool they analyse.
+
+Source: Nica Furs, HackerNoon, 25 November 2026 (all figures; US Google Ads volumes). The 63% decline is this title's own calculation from the published volumes.`,
+  category: "MarTech",
+  author: "H. Terekhin",
+  size: "xs",
+  source: "seed",
+}
+
+const i232_connected: Article = {
+  slug: "google-connected-apps-ai-mode-gemini-app-public-developer-preview-mcp-ucp-search-central-recap-january-2027",
+  title: "Google Puts 'Connected Apps' for AI Mode and the Gemini App Into Public Developer Preview, Built on Two Open Protocols, According to Its Search Central Recap",
+  teaser: "PPC Land's summary of John Mueller's 22 December video mentions the preview in a single line. Partners, pricing and a general-availability date are not in the report reviewed.",
+  publishedAt: "2027-01-01T08:00:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Google", "Connected Apps", "AI Mode", "Gemini", "MCP", "UCP", "agentic commerce", "GEO Signal"],
+  url: "/articles/google-connected-apps-ai-mode-gemini-app-public-developer-preview-mcp-ucp-search-central-recap-january-2027",
+  content: `Google has opened Connected Apps, a feature for AI Mode and the Gemini app, to developers in public preview, according to PPC Land's summary of John Mueller's Search Central recap of 22 December. The summary says the feature uses the MCP and UCP standards. MCP is the Model Context Protocol, which lets an AI system call outside tools and data; this desk has not confirmed from Google's own documentation what UCP denotes in this context, and does not guess.
+
+The report gives no list of partners, no pricing and no date for general availability, and it gives the preview one line among some twenty items. The video itself was not reviewed.
+
+It matters to marketers for a narrow reason. If AI Mode can call a brand's own application, some of what is now a click to a website becomes a transaction or lookup inside an answer, and the brand's data feed and API become part of its search presence. How Google will credit such interactions in Search Console is unstated, and the tool's AI reports, as this title reports elsewhere in this issue, already omit the split between AI Overviews and AI Mode. Developers who want to test the preview should read Google's documentation directly, since the terms are not in the secondary summary.
+
+Source: PPC Land, "Google ends 2026 with more AI search data, the queries stay hidden" (summary of Mueller's recap of 22 December 2026).`,
+  category: "MarTech",
+  author: "H. Terekhin",
+  size: "xs",
+  source: "seed",
+}
+
 export const ISSUES: Issue[] = [
+  {
+    number: 232,
+    date: "2027-01-01",
+    label: "Friday, 1 January 2027",
+    lead: i232_lead,
+    secondary: [i232_delhi, i232_mueller],
+    briefs: [
+      i232_prompts,
+      i232_plainid,
+      i232_1x,
+      i232_trend,
+      i232_connected,
+    ],
+  },
   {
     number: 231,
     date: "2026-12-31",
