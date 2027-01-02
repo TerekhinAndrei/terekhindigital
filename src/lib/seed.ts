@@ -8855,7 +8855,225 @@ Source: PPC Land, "Google ends 2026 with more AI search data, the queries stay h
   source: "seed",
 }
 
+// ─── ISSUE 233 — SATURDAY, 2 JANUARY 2027 ────────────────────────────────────
+
+const i233_lead: Article = {
+  slug: "nvidia-139-startup-deals-2026-double-2025-67-54-pitchbook-nventures-30-deals-shares-down-40-per-cent-january-2027",
+  title: "Nvidia Struck 139 Startup Deals in 2026, Twice the 2025 Count, While Its Shares Fell About 40% From Their October Peak",
+  teaser: "TechCrunch's updated tracker of Nvidia's investments, using PitchBook counts that exclude its NVentures arm, shows deal volume rising for a third straight year. The multiples are this title's arithmetic; TechCrunch publishes no dollar total.",
+  publishedAt: "2027-01-02T06:00:00.000Z",
+  imageUrl: UNSPLASH("photo-1518770660439-4636190af475"),
+  imageAlt: "A computer chip on a circuit board — Nvidia has become one of the most active investors in the AI companies that buy its chips",
+  keywords: ["Nvidia", "NVentures", "PitchBook", "venture capital", "AI startups", "circular financing", "Crusoe", "Cognition", "Compute & Capital"],
+  url: "/articles/nvidia-139-startup-deals-2026-double-2025-67-54-pitchbook-nventures-30-deals-shares-down-40-per-cent-january-2027",
+  content: `Nvidia has become one of the most prolific investors in the technology industry, and the count says so plainly. According to PitchBook data cited in a TechCrunch tracker updated on 29 December by Amanda Silberling and Marina Temkin, the chip maker took part in 139 startup deals in 2026, against 67 in 2025 and 54 in 2024. The figures exclude deals made through NVentures, Nvidia's venture arm, which TechCrunch counts separately: 30 deals in 2025, compared with one in 2022. TechCrunch is the source for every figure below unless another is named; this desk has not reviewed the PitchBook data itself.
+
+The growth is steep by any measure. Dividing the published counts gives 2.07 times the 2025 total and 2.57 times the 2024 total, an increase of about 107% in a year and 157% in two. Between 2024 and 2025 the count rose by about 24%, so most of the doubling arrived in the latest year. That is this title's arithmetic from the published counts. It assumes that PitchBook's method was the same in all three years, which TechCrunch does not state, and that the 2026 figure is a full-year count, although the tracker was updated before the year closed.
+
+The scale is better captured by the company list than by the count. The tracker says Nvidia has backed more than 100 AI startups. Among the rounds it records in 2026 are a $3 billion round for Cognition at a $78 billion valuation in December, a $3.9 billion Series F for the data-centre developer Crusoe at $30.9 billion in September, a $1.51 billion Series D for Fireworks AI at $17.5 billion in July and a $1.3 billion round for Fal.ai at $16 billion in November. The tracker also lists a €3 billion Series D for Mistral AI in September, about $3.58 billion at TechCrunch's conversion, and a $1.4 billion Series C for Skild AI in January. It records exits too, among them Hugging Face's $12.93 billion sale in September and a $60 billion sale of Cursor in August.
+
+Two cautions belong with these numbers. First, a listing shows that Nvidia took part in a round, not how much it put in. The tracker gives total round sizes, and in the few cases where it names Nvidia's cheque it is far smaller: about $100 million of OpenAI's $6.6 billion round in October 2024, and $150 million of Baseten's $300 million round in January. The aggregate dollar amount Nvidia has invested is not stated, and this desk will not estimate it. Second, the count rewards breadth. A company that writes 139 small cheques looks more active than one that writes a few large ones, and the two have different effects on the market.
+
+The effect that draws scrutiny is circularity. Many of the companies on the list are customers for Nvidia's processors, or for the cloud capacity built from them. Crusoe and Nscale build data centres; Fireworks AI and Baseten sell inference on rented accelerators; Cognition and the model developers buy compute at scale. When a supplier funds its buyers, part of the revenue it later reports was financed by its own capital. The tracker does not make that argument and does not quantify the effect, and this desk has no data on how much of Nvidia's revenue it touches. It is, however, the reason investors watch this count alongside the company's earnings.
+
+The market backdrop adds to the interest. TechCrunch reports that Nvidia's shares fell about 40% from their October peak to the end of 2026, leaving a market capitalisation of roughly $3.4 trillion. A falling share price raises the cost of funding strategic investments in stock, though the tracker does not say how Nvidia pays for them, and a company with that valuation can finance 139 deals from cash flow. The decline does not seem to have slowed the pace in the second half: the largest rounds in the list with Nvidia participation came in July, September, November and December.
+
+The practical reading is for founders and for rival investors. For a startup that buys accelerators, an Nvidia cheque can come with preferential access to scarce supply, though nothing in the tracker says so, and an investor that sells the chips has a different incentive from a financial one. For venture funds, Nvidia's presence raises the entry price of competitive rounds, since a round led by a strategic investor tends to set a valuation that a financial investor must match or pass up. Both points are inferences from the incentives, not findings in the tracker.
+
+What to watch is therefore specific. The next Nvidia quarterly filing may show how large its strategic investment portfolio is, a figure TechCrunch does not have. The 2027 deal count will show whether 2026 was a peak or a new baseline: a count at or above 139 would mean that a 40% fall in the share price did not change the strategy. And if several of the named companies struggle to raise outside money, the circular-financing argument will move from commentary to credit analysis.
+
+Sources: TechCrunch, Amanda Silberling and Marina Temkin, "Nvidia's biggest startup bets since 2023, from AI labs to robots", updated 29 December 2026 (deal counts attributed to PitchBook, NVentures count, round sizes and valuations, the 40% share fall and the $3.4 trillion market capitalisation, exits). The 2.07-times, 2.57-times, 107%, 157% and 24% figures are this title's own calculations. The euro conversion is TechCrunch's.`,
+  category: "Venture",
+  author: "P. Castellan",
+  size: "xl",
+  source: "seed",
+}
+
+const i233_math: Article = {
+  slug: "ai-riemann-hypothesis-claims-openai-tensor-geometry-anthropic-claude-stanford-masullo-three-claimed-proofs-january-2027",
+  title: "Three Claimed Proofs of the Riemann Hypothesis in Three Weeks, Two by AI Systems, Put Mathematicians in an Awkward Position",
+  teaser: "TechCrunch's Connie Loizos reports that OpenAI, an Anthropic researcher using Claude, and a Stanford researcher working without AI have each announced a proof. None has been independently confirmed in the report reviewed.",
+  publishedAt: "2027-01-02T06:30:00.000Z",
+  imageUrl: UNSPLASH("photo-1635070041078-e363dbe005cb", 600),
+  imageAlt: "Mathematical equations on a blackboard — three separate claims of a proof of the Riemann hypothesis have been announced in about three weeks",
+  keywords: ["Riemann hypothesis", "OpenAI", "Anthropic", "Claude", "Stanford", "James Maynard", "Terence Tao", "mathematics", "Frontier Watch"],
+  url: "/articles/ai-riemann-hypothesis-claims-openai-tensor-geometry-anthropic-claude-stanford-masullo-three-claimed-proofs-january-2027",
+  content: `Three separate announcements of a proof of the Riemann hypothesis have reached the public in about three weeks, and two of them involve AI systems, according to Connie Loizos of TechCrunch on 31 December. The hypothesis, a statement about the distribution of the prime numbers, is often described as the biggest unsolved problem in mathematics. This desk has not seen any of the three proofs and cannot assess them; TechCrunch's report does not say that any has been independently verified, and none should be treated as settled.
+
+The sequence, as TechCrunch tells it, runs as follows. An Anthropic researcher announced a proof, produced with Claude, using an approach the article calls very different from the others. Some three weeks later OpenAI reported that agents it ran this autumn to search for breakthroughs in mathematics and computer science had cracked the problem, using a blend of methods it calls "tensor geometry". The approach began with a problem about logic circuits in computer chips, was applied to a major problem in algebra and was then turned on the Riemann hypothesis. Alessandro Masullo, a Stanford researcher, posted a proof on the same day as Anthropic's announcement. A Stanford professor described it as entirely free of AI. TechCrunch mentions some verbal sparring over credit between the companies.
+
+The count is the most striking element, and it is also the reason for caution. Three announcements in about three weeks, by different methods, will test the field's refereeing capacity: each must be checked line by line, and formal verification in a proof assistant, where the argument allows it, takes time. A claim is a starting point for that process, not its conclusion.
+
+The reaction from mathematicians is more interesting than the claims. James Maynard, an Oxford number theorist once sceptical of AI's ability to contribute, now believes the systems are starting to build real theories, according to the article, and finds the resulting mathematics "totally strange". TechCrunch reports that Terence Tao of UCLA compared the latest models in January to a clever student who memorised everything for a test without understanding the concepts; it adds that two years earlier he had suggested AI might never beat its human teachers. The article gives no direct quote from either man, and the paraphrases should be read as TechCrunch's.
+
+On what counts as novelty, Steven Johnson, who works on Google's Gemini Notebook, told the New York Times, as TechCrunch quotes him: "Gutenberg invented the printing press by borrowing the screw press from vineyards and winemaking." His argument is that most ideas are remixes of older ones, and that a useful remix is one that "then you have to see it as a new idea." The article also notes that humans still formulated the major open questions, and that physics and biology will be harder for AI because new ideas there must be tested in the real world.
+
+For readers outside mathematics, the lesson is about evidence. Labs now announce research results with the speed of product launches, and the announcements compete for credit before anyone has checked them. A buyer evaluating an AI vendor's claim of scientific capability should ask whether an independent group has reproduced the result, and whether a formal proof exists. Until the Riemann claims pass that test, the story is one about the pace of announcements, not about a settled theorem.
+
+Source: TechCrunch, Connie Loizos, "AI is coming up with math that even experts find strange", 31 December 2026 (all claims, paraphrases and the Johnson quotation). The three-week interval and the count of three claims are as reported; no proof was reviewed by this desk.`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "md",
+  source: "seed",
+}
+
+const i233_mueller: Article = {
+  slug: "mueller-100000-ai-template-pages-noindex-18000-crawled-not-indexed-robots-txt-block-one-page-indexed-january-2027",
+  title: "A Site With 100,000 AI-Written Pages Has One Indexed Page and 18,000 Stuck in Limbo; Google's Mueller Says Noindex Was Right and the Fix Is Quality",
+  teaser: "Barry Schwartz of Search Engine Roundtable reports John Mueller's answers on Bluesky on 31 December. The site noindexed most pages on 27 October; the 18,000 share and the 65-day interval are this title's arithmetic.",
+  publishedAt: "2027-01-02T07:00:00.000Z",
+  imageUrl: UNSPLASH("photo-1551288049-bebda4e38f71", 600),
+  imageAlt: "Analytics charts on a screen — a webmaster who published 100,000 AI-written pages now has only the home page indexed by Google",
+  keywords: ["John Mueller", "Google", "AI content", "noindex", "robots.txt", "Search Console", "crawled not indexed", "GEO Signal"],
+  url: "/articles/mueller-100000-ai-template-pages-noindex-18000-crawled-not-indexed-robots-txt-block-one-page-indexed-january-2027",
+  content: `A webmaster who put up more than 100,000 template pages carrying similar AI-written text in the spring now has exactly one page in Google's index, the home page, and no manual action against the site. Google's John Mueller answered the webmaster's questions on Bluesky on 31 December, and Barry Schwartz of Search Engine Roundtable reported the exchange the same day. The facts below are from those two sources; this desk has read Schwartz's summary and not verified the site's own data.
+
+The sequence matters. On 27 October the webmaster noindexed almost all of the pages, a directive that tells Google to drop them from the index. Search Console nevertheless still listed about 18,000 of them as "crawled but not indexed", a status meaning that Google has fetched a page and decided not to add it. On 29 November the webmaster blocked Googlebot in robots.txt; the block has since been lifted. Taking the figures as given, 18,000 of 100,000 is about 18%, and the interval from the noindex to Mueller's reply is 65 days, with 33 of those before the robots.txt block. Those are this title's calculations, and "more than 100,000" makes the true share slightly lower.
+
+Mueller's answers are practical. "Returning noindex is great. Making them 404 is also great," he wrote, adding that removal can take months because Google recrawls some pages only rarely. On the robots.txt block he said: "Blocking with robots.txt is also fine, if most of them have already dropped out." He added that crawling 100,000 pages should not burden most sites. He corrected a claim in the thread that noindex does not remove pages: "that's not correct, it does drop them." URL removal tools, he said, are for urgent hiding only, and "those don't drop from the index", so the noindex is still needed.
+
+One point goes beyond Mueller's text, and is standard Google guidance rather than anything in the thread: a robots.txt block stops Googlebot from fetching a page, and so from seeing a noindex on it. That is why the order of operations matters. A site that blocks crawling before the noindex has been processed can leave pages in limbo, and Mueller's phrase "if most of them have already dropped out" is the condition under which the block does no harm.
+
+His advice on quality was short: "Make significant & very visible improvements. Make something awesome." He also joked that Googlebot wants to index "100'000" pages while people struggle to get "1000" indexed, a remark that says little about the method and much about the thin value Google assigns to pages whose only distinction is a swapped keyword.
+
+For publishers and marketers the case is a cleaner data point than most on scaled AI content. Google did not apply a penalty, and none was needed: the pages were fetched and then declined. The cost to the site is the opportunity lost in a year of publishing, not a sanction. Teams that produce templated pages at volume should measure the share that reaches the index within weeks and stop when it is low, because the remedy, as this case shows, takes longer than the mistake.
+
+Sources: Search Engine Roundtable, Barry Schwartz, "Google's John Mueller On Removing AI Content From Your Web Site", 31 December 2026; John Mueller's thread on Bluesky (all quotations, dates and page counts). The 18% share, the 65-day and 33-day intervals are this title's own calculations. The webmaster and the site are not named in the report.`,
+  category: "MarTech",
+  author: "H. Terekhin",
+  size: "md",
+  source: "seed",
+}
+
+const i233_ads: Article = {
+  slug: "openai-chatgpt-ads-policy-bars-instagram-urls-and-redirects-direct-messaging-links-january-2027",
+  title: "OpenAI's ChatGPT Ads Policy Now Bars Links to Instagram, Including Through Redirects, and to Direct Messaging Chats",
+  teaser: "Barry Schwartz of Search Engine Roundtable reports the wording, added to OpenAI's ad policies a few days before 31 December. The report gives no figures on ChatGPT ad spend or advertiser numbers.",
+  publishedAt: "2027-01-02T07:30:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["OpenAI", "ChatGPT Ads", "Instagram", "Meta", "ad policy", "landing pages", "GEO Signal"],
+  url: "/articles/openai-chatgpt-ads-policy-bars-instagram-urls-and-redirects-direct-messaging-links-january-2027",
+  content: `OpenAI has added a line to its ChatGPT advertising policies that closes off one of the commonest destinations in social-era advertising. According to Barry Schwartz of Search Engine Roundtable, writing on 31 December, the policy now says: "Advertiser URLs and ad landing pages may not link to Instagram" and may not link "directly to messaging chats or groups, including through redirects." A help article on creating ads in Ads Manager adds: "Choose a landing page that identifies your business and what you offer," and "Don't use an Instagram URL or a link that redirects people to Instagram." Schwartz says the policy language was added a few days before his report.
+
+The words "including through redirects" carry the weight. A link-in-bio page or a shortened URL that ends on an Instagram profile would fall under the rule as worded, as would a link that opens a chat. This desk reads that as a requirement that the landing page belong to the advertiser; it is an inference from the wording and not a statement by OpenAI. Schwartz's report links to a discussion on X but gives no detail from it, and the report contains no figures on ChatGPT ad spend, pricing, impressions or advertiser numbers.
+
+The practical consequence is for small advertisers whose only web presence is a social profile. They will need a page of their own, or a different channel, before buying ChatGPT placements. The rule also keeps traffic inside an open-web destination that an AI system can evaluate, though OpenAI has not given that as a reason.
+
+Sources: Search Engine Roundtable, Barry Schwartz, "OpenAI Now Prohibits Instagram URLs For ChatGPT Ads", 31 December 2026; OpenAI ad policies (openai.com/policies/ad-policies) and help article "Creating ads in Ads Manager", both as quoted by Schwartz; this desk did not read the policy pages directly.`,
+  category: "MarTech",
+  author: "H. Terekhin",
+  size: "xs",
+  source: "seed",
+}
+
+const i233_googsrc: Article = {
+  slug: "chatgpt-citations-carry-google-googsrc-ai-uk-tag-3-8-per-cent-of-uk-chats-peec-ai-konitzny-trends-check-january-2027",
+  title: "Google's UK 'googsrc=ai-uk' Tag Now Appears in 3.8% of ChatGPT Chats With Sources, Up From Under 0.1% a Month Earlier, Says Peec AI's Konitzny",
+  teaser: "Search Engine Roundtable reports the observation by David Konitzny of Peec AI. The tag is meant to identify Google AI traffic, so filtering on it could misattribute ChatGPT visits. This desk's Trends check found no topic-set term in Google's US feed.",
+  publishedAt: "2027-01-02T08:00:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["ChatGPT", "Google", "googsrc", "AI referrer", "attribution", "Peec AI", "SerpApi", "Google Trends", "GEO Signal"],
+  url: "/articles/chatgpt-citations-carry-google-googsrc-ai-uk-tag-3-8-per-cent-of-uk-chats-peec-ai-konitzny-trends-check-january-2027",
+  content: `Links cited by ChatGPT in the UK have begun to carry a tag that Google uses to mark its own AI results, and the share is rising quickly. Barry Schwartz of Search Engine Roundtable reported on 31 December that Google appends the parameter "googsrc=ai-uk" to its AI links in the UK, a tag seen only in UK Google results. David Konitzny of Peec AI noticed it in ChatGPT and posted on X that it appeared in 3.8% of UK ChatGPT chats with sources, up from under 0.1% a month earlier, a rise of more than 38 times on the figures given. The multiple is this title's arithmetic, and the underlying measurement is Konitzny's; this desk has not seen his data. Glenn Gabe also saw the URLs in Brand Radar and asked how they reached ChatGPT's citations.
+
+The cause is unexplained. Schwartz suggests that OpenAI may still be copying Google's search results, or using SerpApi to scrape Google, and labels both as possibilities. Konitzny's warning is the part that matters to marketers: anyone who filters analytics by the tag to measure Google AI traffic could capture ChatGPT visits as well.
+
+Trends check. Google's US trending feed on 2 January listed ten terms, among them "charlotte flair", "u.s. cuba", "television show" and "c-130", none inside this title's topic set, so no trending-term item is run. The latest volume data for AI-tool searches is the Keywords Everywhere study reported in the previous issue.
+
+Sources: Search Engine Roundtable, Barry Schwartz, "ChatGPT Showing Google's AI Referrer URLs In Search Results", 31 December 2026 (the tag, the 3.8% and under-0.1% figures, attributed to Konitzny on X). Google Trends US trending RSS feed, read 2 January 2027.`,
+  category: "MarTech",
+  author: "H. Terekhin",
+  size: "xs",
+  source: "seed",
+}
+
+const i233_unicorns: Article = {
+  slug: "techcrunch-183-new-us-unicorns-2026-october-23-june-november-8-blue-origin-140-billion-prometheus-41-billion-january-2027",
+  title: "TechCrunch's List of 2026's New US Unicorns Carries 183 Companies, Not the 'Nearly 190' in Its Headline, With October the Busiest Month",
+  teaser: "Jagmeet Singh's year-end list counts 183 venture-backed US companies valued at $1 billion or more, 23 of them in October. The half-year split is this title's sum of TechCrunch's monthly counts.",
+  publishedAt: "2027-01-02T08:30:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["unicorns", "TechCrunch", "Blue Origin", "Prometheus", "Axiom Solutions International", "venture capital", "valuations", "Round Report"],
+  url: "/articles/techcrunch-183-new-us-unicorns-2026-october-23-june-november-8-blue-origin-140-billion-prometheus-41-billion-january-2027",
+  content: `TechCrunch's year-end list of new unicorns for 2026, published on 31 December by Jagmeet Singh, is headlined "Nearly 190" but its body says the list "includes 183 companies", and the monthly tallies in the article add up to 183. The list covers venture-backed startups in the United States that reached a valuation of $1 billion or more during the year.
+
+By month, as listed: January 15, February 19, March 13, April 12, May 16, June 8, July 18, August 16, September 18, October 23, November 8 and December 17. The first half of the year accounts for 83 companies and the second half for 100, a split of about 45% and 55%, both sums this title's own. October was the busiest month and June and November the quietest, at eight each. The article gives no breakdown by sector or state.
+
+The largest entries are far from the typical one. Blue Origin is listed at a valuation of "$140B+" after a Series A of more than $10 billion co-led by Coatue and Jeff Bezos. Prometheus is listed at $41 billion after a $12 billion Series B led by JPMorgan Chase and BlackRock, and Axiom Solutions International at $37.5 billion after a $2 billion Series A led by General Catalyst and Koch Equity Development. Further down the list are TypeSafe AI at $7.5 billion after an $870 million Series A led by Andreessen Horowitz, and humans& at $4.5 billion after a $480 million seed round.
+
+Two cautions apply. A list of unicorns counts valuations, not revenue, and some valuations are estimates: the article attributes Discovery Loop's roughly $10 billion to PitchBook. And the headline and body disagree by up to seven companies, which shows how soft such tallies are. They are useful as a direction of travel, not as a census.
+
+Source: TechCrunch, Jagmeet Singh, "Nearly 190 new unicorns were minted in 2026. Here they are", 31 December 2026 (counts, valuations and investors as listed). The half-year sums and percentages are this title's calculations from the monthly counts.`,
+  category: "Venture",
+  author: "P. Castellan",
+  size: "xs",
+  source: "seed",
+}
+
+const i233_asi: Article = {
+  slug: "faa-warrant-up-to-10-per-cent-air-space-intelligence-875-million-12-year-contract-3-billion-valuation-january-2027",
+  title: "The FAA Holds a Warrant for Up to 10% of Air Space Intelligence, a Startup Valued at $3 Billion, Alongside an $875 Million Contract",
+  teaser: "Connie Loizos of TechCrunch reports the warrant was attached to a 12-year contract awarded in June. The $300 million implied value and the $73 million annual figure are this title's arithmetic.",
+  publishedAt: "2027-01-02T09:00:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["FAA", "Air Space Intelligence", "government equity", "Spark Capital", "air traffic", "Future Ventures", "Round Report"],
+  url: "/articles/faa-warrant-up-to-10-per-cent-air-space-intelligence-875-million-12-year-contract-3-billion-valuation-january-2027",
+  content: `The US Federal Aviation Administration has taken a warrant for up to 10% of Air Space Intelligence, a Boston company whose AI software helps manage air traffic, according to Connie Loizos of TechCrunch on 31 December. The warrant costs nothing upfront and the agency is not obliged to exercise it. It came with a 12-year contract worth roughly $875 million, awarded in June, covering two programmes: SMART, which aims to anticipate problems and reduce delays, and Flow Management Data and Services, which will replace the agency's legacy flight and traffic management software.
+
+The company was valued at $3 billion in a $325 million Series C led by Spark Capital in October. At that valuation, 10% is worth about $300 million, and the contract averages about $73 million a year. Both figures are this title's arithmetic and ignore dilution, the warrant's exercise price and any change in the contract's value, none of which TechCrunch reports.
+
+FAA Administrator Bryan Bedford said the arrangement ensures taxpayers "have an opportunity to share in the future value" created by the technology. Investors are less sure. Steve Jurvetson of Future Ventures said: "The government doesn't know how to pick winners." His colleague Maryanna Saenko said: "I would much rather they buy product over stock." Their concern, in effect, is that a buyer with equity has mixed incentives.
+
+The deal is a small example of a larger pattern in which governments take stakes in private companies they also pay. Whether it lowers the price the agency pays, as the warrant's structure suggests, depends on terms that are not public.
+
+Source: TechCrunch, Connie Loizos, "The government squeezes in one more startup stake before 2027", 31 December 2026 (stake, contract, valuation, round and quotations). The $300 million and $73 million figures are this title's calculations.`,
+  category: "Venture",
+  author: "P. Castellan",
+  size: "xs",
+  source: "seed",
+}
+
+const i233_gemini: Article = {
+  slug: "google-gemini-carbon-neon-cryptanalysis-safeguards-deepmind-nine-company-post-quantum-statement-january-2027",
+  title: "Google Adds Cryptanalysis Safeguards to Its Latest Gemini Models and Concedes They May Refuse Legitimate Requests",
+  teaser: "Anthony Ha of TechCrunch reports Google's 27 December announcement, following the 5 December Anthropic and OpenAI findings on weaknesses in some internet cryptography. Google says the limits will touch a small number of requests.",
+  publishedAt: "2027-01-02T09:30:00.000Z",
+  imageUrl: null,
+  imageAlt: null,
+  keywords: ["Google DeepMind", "Gemini", "cryptography", "post-quantum", "safeguards", "Anthropic", "OpenAI", "AI Policy Desk"],
+  url: "/articles/google-gemini-carbon-neon-cryptanalysis-safeguards-deepmind-nine-company-post-quantum-statement-january-2027",
+  content: `Google said on 27 December that it is adding safeguards to stop its latest Gemini models from being used to "break widely used cryptographic schemes", according to Anthony Ha of TechCrunch. It is also amending its generative AI policy to prohibit explicitly the use of its models to weaken widely used cryptography. The safeguards begin with Carbon and Neon, the newest Gemini models, and are meant to block requests that "weaken hardness assumptions underlying cryptography". Google's own post, on the DeepMind blog, is titled "Dedicated cryptanalysis safeguards for Gemini"; this desk has read TechCrunch's account of it.
+
+Google says the limits should "affect a limited number of very specific requests", and that users should still be able to port code to post-quantum cryptography and secure software with cryptographic libraries. It concedes that Gemini may issue "unnecessary refusals" and promises to keep "refining our safeguards to reduce false positives." The change followed, it says, "extensive discussions with defenders and engagement with the U.S. government."
+
+The background is set out in TechCrunch's earlier reports. On 5 December Anthropic and OpenAI published research on "weaknesses in some of the cryptography that protects the internet", adding that these "aren't an immediate threat to the public." Nine companies, Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI and Oracle, then said they would work to "accelerate the transition" to post-quantum cryptography, and the concern set off a sell-off in bitcoin and other cryptocurrencies. The article names no Google executive and does not say how the safeguards will be tested. Whether the restrictions work will only be visible in refusal rates, which Google has not published.
+
+Source: TechCrunch, Anthony Ha, "Google says it's adding guardrails to prevent Gemini from weakening cryptography", 27 December 2026 (all quotations and background), citing Google DeepMind's blog post "Dedicated cryptanalysis safeguards for Gemini".`,
+  category: "LLMs",
+  author: "A. Pilgrim",
+  size: "xs",
+  source: "seed",
+}
+
 export const ISSUES: Issue[] = [
+  {
+    number: 233,
+    date: "2027-01-02",
+    label: "Saturday, 2 January 2027",
+    lead: i233_lead,
+    secondary: [i233_math, i233_mueller],
+    briefs: [
+      i233_ads,
+      i233_googsrc,
+      i233_unicorns,
+      i233_asi,
+      i233_gemini,
+    ],
+  },
   {
     number: 232,
     date: "2027-01-01",
